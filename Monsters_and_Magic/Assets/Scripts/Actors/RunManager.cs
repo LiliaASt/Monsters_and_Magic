@@ -24,6 +24,7 @@ public class RunManager : MonoBehaviour
         run = new Run(CreateGoal(), selectedHero.StartingAttacks,
             config.levelBaseXp, config.levelGrowth);
         hero.Initialize(selectedHero, run);
+        hero.GetComponent<HeroAnimationPresenter>()?.Bind(selectedHero);
 
         run.Won += HandleWon;
         run.Lost += HandleLost;

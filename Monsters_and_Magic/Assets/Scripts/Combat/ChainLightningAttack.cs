@@ -19,13 +19,13 @@ public class ChainLightningAttack : IAttack
         this.attack = attack;
     }
 
-    public void Tick()
+    public bool Tick()
     {
         cooldownTimer -= Time.deltaTime;
         AttackStats stats = attack.Stats;
 
         if (cooldownTimer > 0f || source.TargetHealth == null || source.DistanceToTarget > stats.range)
-            return;
+            return false;
 
         IDamageable current = source.TargetOrigin.GetComponentInParent<IDamageable>();
         var visited = new HashSet<IDamageable>();
@@ -49,6 +49,7 @@ public class ChainLightningAttack : IAttack
         }
 
         cooldownTimer = stats.cooldown;
+        return true;
     }
 
     private IDamageable FindNext(Vector3 position, HashSet<IDamageable> visited)

@@ -15,4 +15,7 @@ public class HeroConfig : ScriptableObject
 
     [Header("Стартовые заклинания")]
     public AttackDefinition[] startingAttacks = Array.Empty<AttackDefinition>();
+
+    [Header("Визуал")]
+    public RuntimeAnimatorController animator;
 }

@@ -205,8 +205,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameContext
   heroConfigs:
   - {fileID: 11400000, guid: 5eeedc2af99b4a37eac2e73e666e1454, type: 2}
+  - {fileID: 11400000, guid: 607703200b3cf241e98f06b4073f95a8, type: 2}
   startingHeroes:
   - {fileID: 11400000, guid: 5eeedc2af99b4a37eac2e73e666e1454, type: 2}
+  - {fileID: 11400000, guid: 607703200b3cf241e98f06b4073f95a8, type: 2}
   menuScene: MainMenu
   gameScene: Game
 --- !u!4 &969577401

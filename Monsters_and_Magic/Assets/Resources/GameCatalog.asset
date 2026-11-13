@@ -14,9 +14,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GameCatalog
   heroes:
   - {fileID: 11400000, guid: 5eeedc2af99b4a37eac2e73e666e1454, type: 2}
+  - {fileID: 11400000, guid: 607703200b3cf241e98f06b4073f95a8, type: 2}
   locations:
   - {fileID: 11400000, guid: e58ad6c8a2ec1770a8d888a9300ecbfb, type: 2}
   presentation:
     shadowSprite: {fileID: 21300000, guid: 7a582b1f407a77bbaa40c980aebb685e, type: 3}
     shadowScale: 0.32
     xpOrbPrefab: {fileID: 5432337723455302052, guid: 8ed0934c3084867a9b5228c9c498fe53, type: 3}
+  orbs:
+    smallXp: 1
+    mediumXp: 8
+    largeXp: 25
+    smallColor: {r: 0.55, g: 2.4, b: 3.2, a: 1}
+    mediumColor: {r: 0.55, g: 2.8, b: 1.4, a: 1}
+    largeColor: {r: 2.8, g: 0.9, b: 3.4, a: 1}
+    smallScale: 0.26
+    mediumScale: 0.34
+    largeScale: 0.45

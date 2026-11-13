@@ -23,6 +23,8 @@ public class HeroActor : MonoBehaviour, IAttackSource, IDamageable
         ? float.MaxValue
         : Vector2.Distance(Origin.position, TargetOrigin.position);
 
+    public event System.Action Attacked;
+
     private readonly List<IAttack> attacks = new();
     private Rigidbody2D rb;
     private InputAction moveAction;
@@ -129,7 +131,8 @@ public class HeroActor : MonoBehaviour, IAttackSource, IDamageable
 
         target = FindNearestEnemy();
         foreach (IAttack attack in attacks)
-            attack.Tick();
+            if (attack.Tick())
+                Attacked?.Invoke();
     }
 
     private EnemyActor FindNearestEnemy()

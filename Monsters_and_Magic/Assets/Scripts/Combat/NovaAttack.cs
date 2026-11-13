@@ -21,13 +21,13 @@ public class NovaAttack : IAttack
         this.attack = attack;
     }
 
-    public void Tick()
+    public bool Tick()
     {
         cooldownTimer -= Time.deltaTime;
         AttackStats stats = attack.Stats;
 
         if (cooldownTimer > 0f || source.TargetHealth == null || source.DistanceToTarget > radius)
-            return;
+            return false;
 
         var hit = new HashSet<IDamageable>();
 
@@ -42,11 +42,12 @@ public class NovaAttack : IAttack
         }
 
         if (hit.Count == 0)
-            return;
+            return false;
 
         if (castEffect != null)
             VfxEffect.Spawn(castEffect, source.Origin.position);
 
         cooldownTimer = stats.cooldown;
+        return true;
     }
 }

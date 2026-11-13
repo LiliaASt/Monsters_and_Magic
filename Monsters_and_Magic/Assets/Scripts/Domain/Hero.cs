@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using UnityEngine;
 
 public class Hero
 {
@@ -15,6 +16,7 @@ public class Hero
     public float RegenPerSec => config.regenPerSec;
     public float MoveSpeed => config.moveSpeed;
     public IReadOnlyList<AttackDefinition> StartingAttacks => config.startingAttacks;
+    public RuntimeAnimatorController Animator => config.animator;
 
     public Hero(HeroConfig config, HeroState state)
     {

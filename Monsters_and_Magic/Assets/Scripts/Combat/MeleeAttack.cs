@@ -18,16 +18,16 @@ public class MeleeAttack : IAttack
         this.attack = attack;
     }
 
-    public void Tick()
+    public bool Tick()
     {
         cooldownTimer -= Time.deltaTime;
         AttackStats stats = attack.Stats;
 
         if (cooldownTimer > 0f || source.TargetHealth == null)
-            return;
+            return false;
 
         if (source.DistanceToTarget > stats.range)
-            return;
+            return false;
 
         source.TargetHealth.TakeDamage(stats.damage);
 
@@ -35,5 +35,6 @@ public class MeleeAttack : IAttack
             VfxEffect.Spawn(definition.hitEffect, source.TargetOrigin.position);
 
         cooldownTimer = stats.cooldown;
+        return true;
     }
 }
