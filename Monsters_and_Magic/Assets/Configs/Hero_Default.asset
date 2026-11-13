@@ -22,7 +22,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: f20d3c40af8d4a228f2caf6d77d5befe, type: 2}
   - {fileID: 11400000, guid: 66e45559b0024b65aec7dc77cf71412a, type: 2}
   - {fileID: 11400000, guid: 154ea80d08d8490dbafdb6eab270e21f, type: 2}
-  spriteAtlas: {fileID: 4343727234628468602, guid: f9cc1042cd5d5ce5aad8aa2aafc8dada, type: 2}
+  spriteAtlas: {fileID: 4343727234628468602, guid: 4eb9453648c168dc9b7d8ca5cb250be6, type: 2}
   idleFps: 4
   runFps: 10
   castFps: 6
