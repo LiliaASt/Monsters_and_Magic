@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.U2D;
 
 public class Hero
 {
@@ -16,7 +17,10 @@ public class Hero
     public float RegenPerSec => config.regenPerSec;
     public float MoveSpeed => config.moveSpeed;
     public IReadOnlyList<AttackDefinition> StartingAttacks => config.startingAttacks;
-    public RuntimeAnimatorController Animator => config.animator;
+    public SpriteAtlas SpriteAtlas => config.spriteAtlas;
+    public float IdleFps => config.idleFps;
+    public float RunFps => config.runFps;
+    public float CastFps => config.castFps;
 
     public Hero(HeroConfig config, HeroState state)
     {

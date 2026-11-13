@@ -3,21 +3,21 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using UnityEditor;
-using UnityEditor.Animations;
+using UnityEditor.U2D;
 using UnityEditor.SceneManagement;
 using UnityEditor.U2D.Sprites;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.U2D;
 
 /// <summary>
-/// Imports the two 3x3 hero atlases, creates clips and one shared Animator
-/// state machine, then wires the animated hero into the Game scene.
+/// Imports hero sprite atlases and exposes them as Unity SpriteAtlas assets
+/// that HeroConfig references directly.
 /// </summary>
 public static class SetupHeroAnimations
 {
     private const string SourceRoot = "/tmp/game_chars";
     private const string TargetFolder = "Assets/Characters";
-    private const string ControllerPath = TargetFolder + "/HeroAnimator.controller";
     private const float PivotX = 0.5f;
     private const float PivotY = 0.046875f;
 
@@ -31,15 +31,12 @@ public static class SetupHeroAnimations
             string atlasPath = TargetFolder + "/" + character + "_atlas.png";
             CopyAtlasIfNeeded(character, atlasPath);
             ImportAtlas(atlasPath);
-            CreateClips(atlasPath, character);
         }
 
-        AnimatorController controller = CreateAnimatorController();
-        AnimatorOverrideController elf = CreateOverride(
-            controller, "Hero_ElfAnimator", "elf");
-        AnimatorOverrideController wingedMage = CreateOverride(
-            controller, "Hero_WingedMageAnimator", "winged_mage");
-        CreateHeroConfigs(elf, wingedMage);
+        SpriteAtlas elfAtlas = CreateSpriteAtlas("elf", "Elf");
+        SpriteAtlas wingedMageAtlas = CreateSpriteAtlas(
+            "winged_mage", "WingedMage");
+        CreateHeroConfigs(elfAtlas, wingedMageAtlas);
         SetupGameCatalog.Setup();
         ApplyGameContext();
         ApplyGameScene();
@@ -130,216 +127,33 @@ public static class SetupHeroAnimations
         return rects.ToArray();
     }
 
-    private static void CreateClips(string atlasPath, string character)
+    private static SpriteAtlas CreateSpriteAtlas(string character, string assetName)
     {
-        Sprite[] sprites = AssetDatabase.LoadAllAssetsAtPath(atlasPath)
+        string path = TargetFolder + "/" + assetName + ".spriteatlas";
+        SpriteAtlas atlas = AssetDatabase.LoadAssetAtPath<SpriteAtlas>(path);
+
+        if (atlas != null)
+            return atlas;
+
+        Sprite[] sprites = AssetDatabase.LoadAllAssetsAtPath(
+                TargetFolder + "/" + character + "_atlas.png")
             .OfType<Sprite>()
             .ToArray();
 
-        CreateClip(
-            TargetFolder + "/" + character + "_Idle.anim",
-            sprites.Where(sprite => sprite.name.StartsWith("idle")).ToArray(),
-            4f,
-            true);
-        CreateClip(
-            TargetFolder + "/" + character + "_Run.anim",
-            sprites.Where(sprite => sprite.name.StartsWith("run")).ToArray(),
-            10f,
-            true);
-        CreateClip(
-            TargetFolder + "/" + character + "_Cast.anim",
-            sprites.Where(sprite => sprite.name.StartsWith("cast")).ToArray(),
-            6f,
-            false);
-    }
+        if (sprites.Length == 0)
+            throw new InvalidOperationException(
+                "No sprites found for atlas: " + character);
 
-    private static void CreateClip(
-        string path,
-        Sprite[] frames,
-        float fps,
-        bool loop)
-    {
-        if (frames == null || frames.Length == 0)
-            throw new InvalidOperationException("No frames for " + path);
-
-        AnimationClip clip = AssetDatabase.LoadAssetAtPath<AnimationClip>(path);
-
-        if (clip == null)
-        {
-            clip = new AnimationClip();
-            AssetDatabase.CreateAsset(clip, path);
-        }
-
-        var keys = new ObjectReferenceKeyframe[frames.Length + (loop ? 1 : 0)];
-
-        for (int i = 0; i < frames.Length; i++)
-        {
-            keys[i].time = i / fps;
-            keys[i].value = frames[i];
-        }
-
-        if (loop)
-        {
-            keys[frames.Length].time = frames.Length / fps;
-            keys[frames.Length].value = frames[0];
-        }
-
-        AnimationUtility.SetObjectReferenceCurve(
-            clip,
-            EditorCurveBinding.PPtrCurve("", typeof(SpriteRenderer), "m_Sprite"),
-            keys);
-
-        if (!loop)
-            clip.wrapMode = WrapMode.Once;
-
-        EditorUtility.SetDirty(clip);
-    }
-
-    private static AnimatorController CreateAnimatorController()
-    {
-        AnimatorController animator = AssetDatabase.LoadAssetAtPath<AnimatorController>(
-            ControllerPath);
-
-        if (animator == null)
-            animator = AnimatorController.CreateAnimatorControllerAtPath(ControllerPath);
-
-        EnsureParameter(animator, "IsMoving", AnimatorControllerParameterType.Bool);
-        EnsureParameter(animator, "Cast", AnimatorControllerParameterType.Trigger);
-
-        AnimatorStateMachine machine = animator.layers[0].stateMachine;
-        AnimatorState idle = GetOrCreateState(machine, "Idle");
-        AnimatorState walk = GetOrCreateState(machine, "Walk");
-        AnimatorState cast = GetOrCreateState(machine, "Cast");
-
-        idle.motion = LoadClip("elf_Idle");
-        walk.motion = LoadClip("elf_Run");
-        cast.motion = LoadClip("elf_Cast");
-        machine.defaultState = idle;
-
-        SetTransition(idle, walk, AnimatorConditionMode.If, "IsMoving");
-        SetTransition(walk, idle, AnimatorConditionMode.IfNot, "IsMoving");
-
-        AnimatorStateTransition anyToCast = machine.anyStateTransitions.FirstOrDefault(
-            transition => transition.destinationState == cast);
-
-        if (anyToCast == null)
-            anyToCast = machine.AddAnyStateTransition(cast);
-
-        foreach (AnimatorCondition condition in anyToCast.conditions.ToArray())
-            anyToCast.RemoveCondition(condition);
-
-        anyToCast.AddCondition(AnimatorConditionMode.If, 0f, "Cast");
-        anyToCast.duration = 0f;
-        anyToCast.canTransitionToSelf = false;
-
-        AnimatorStateTransition castToIdle = cast.transitions.FirstOrDefault(
-            transition => transition.destinationState == idle);
-
-        if (castToIdle == null)
-            castToIdle = cast.AddTransition(idle);
-
-        castToIdle.duration = 0.05f;
-        castToIdle.hasExitTime = true;
-        castToIdle.exitTime = 0.95f;
-
-        EditorUtility.SetDirty(animator);
-        return animator;
-    }
-
-    private static AnimatorState GetOrCreateState(
-        AnimatorStateMachine machine,
-        string name)
-    {
-        AnimatorState state = machine.states
-            .Select(child => child.state)
-            .FirstOrDefault(candidate => candidate.name == name);
-        return state ?? machine.AddState(name);
-    }
-
-    private static void SetTransition(
-        AnimatorState from,
-        AnimatorState to,
-        AnimatorConditionMode mode,
-        string parameter)
-    {
-        AnimatorStateTransition transition = from.transitions.FirstOrDefault(
-            candidate => candidate.destinationState == to);
-
-        if (transition == null)
-            transition = from.AddTransition(to);
-
-        transition.duration = 0f;
-        transition.hasExitTime = false;
-        foreach (AnimatorCondition condition in transition.conditions.ToArray())
-            transition.RemoveCondition(condition);
-
-        transition.AddCondition(mode, 0f, parameter);
-    }
-
-    private static void EnsureParameter(
-        AnimatorController animator,
-        string name,
-        AnimatorControllerParameterType type)
-    {
-        if (animator.parameters.All(parameter => parameter.name != name))
-            animator.AddParameter(name, type);
-    }
-
-    private static AnimationClip LoadClip(string name)
-    {
-        AnimationClip clip = AssetDatabase.LoadAssetAtPath<AnimationClip>(
-            TargetFolder + "/" + name + ".anim");
-
-        if (clip == null)
-            throw new InvalidOperationException("Missing animation clip: " + name);
-
-        return clip;
-    }
-
-    private static AnimatorOverrideController CreateOverride(
-        AnimatorController baseController,
-        string assetName,
-        string character)
-    {
-        string path = TargetFolder + "/" + assetName + ".overrideController";
-        AnimatorOverrideController overrideController =
-            AssetDatabase.LoadAssetAtPath<AnimatorOverrideController>(path);
-
-        if (overrideController == null)
-        {
-            overrideController = new AnimatorOverrideController(baseController);
-            AssetDatabase.CreateAsset(overrideController, path);
-        }
-
-        overrideController.runtimeAnimatorController = baseController;
-        var overrides = new List<KeyValuePair<AnimationClip, AnimationClip>>();
-        overrideController.GetOverrides(overrides);
-
-        for (int i = 0; i < overrides.Count; i++)
-        {
-            AnimationClip original = overrides[i].Key;
-            AnimationClip replacement = original;
-
-            if (original.name == "elf_Idle")
-                replacement = LoadClip(character + "_Idle");
-            else if (original.name == "elf_Run")
-                replacement = LoadClip(character + "_Run");
-            else if (original.name == "elf_Cast")
-                replacement = LoadClip(character + "_Cast");
-
-            overrides[i] = new KeyValuePair<AnimationClip, AnimationClip>(
-                original,
-                replacement);
-        }
-
-        overrideController.ApplyOverrides(overrides);
-        EditorUtility.SetDirty(overrideController);
-        return overrideController;
+        atlas = new SpriteAtlas();
+        AssetDatabase.CreateAsset(atlas, path);
+        atlas.Add(sprites);
+        EditorUtility.SetDirty(atlas);
+        return atlas;
     }
 
     private static void CreateHeroConfigs(
-        RuntimeAnimatorController elf,
-        RuntimeAnimatorController wingedMage)
+        SpriteAtlas elf,
+        SpriteAtlas wingedMage)
     {
         HeroConfig defaultHero = AssetDatabase.LoadAssetAtPath<HeroConfig>(
             "Assets/Configs/Hero_Default.asset");
@@ -348,7 +162,10 @@ public static class SetupHeroAnimations
             throw new InvalidOperationException("Hero_Default.asset is missing.");
 
         defaultHero.displayName = "Эльф";
-        defaultHero.animator = elf;
+        defaultHero.spriteAtlas = elf;
+        defaultHero.idleFps = 4f;
+        defaultHero.runFps = 10f;
+        defaultHero.castFps = 6f;
         EditorUtility.SetDirty(defaultHero);
 
         string wingedPath = "Assets/Configs/Hero_WingedMage.asset";
@@ -366,7 +183,10 @@ public static class SetupHeroAnimations
         winged.regenPerSec = defaultHero.regenPerSec;
         winged.moveSpeed = defaultHero.moveSpeed;
         winged.startingAttacks = defaultHero.startingAttacks.ToArray();
-        winged.animator = wingedMage;
+        winged.spriteAtlas = wingedMage;
+        winged.idleFps = 4f;
+        winged.runFps = 10f;
+        winged.castFps = 6f;
         EditorUtility.SetDirty(winged);
     }
 
@@ -430,14 +250,8 @@ public static class SetupHeroAnimations
 
         Animator animator = visual.GetComponent<Animator>();
 
-        if (animator == null)
-            animator = visual.gameObject.AddComponent<Animator>();
-
-        animator.runtimeAnimatorController = AssetDatabase.LoadAssetAtPath<
-            RuntimeAnimatorController>(
-                TargetFolder + "/Hero_ElfAnimator.overrideController");
-        animator.applyRootMotion = false;
-        animator.cullingMode = AnimatorCullingMode.AlwaysAnimate;
+        if (animator != null)
+            UnityEngine.Object.DestroyImmediate(animator, true);
 
         HeroAnimationPresenter presenter = hero.GetComponent<HeroAnimationPresenter>();
 
@@ -445,7 +259,7 @@ public static class SetupHeroAnimations
             presenter = hero.gameObject.AddComponent<HeroAnimationPresenter>();
 
         SerializedObject serialized = new SerializedObject(presenter);
-        serialized.FindProperty("animator").objectReferenceValue = animator;
+        serialized.FindProperty("sprite").objectReferenceValue = renderer;
         serialized.FindProperty("actor").objectReferenceValue = hero;
         serialized.ApplyModifiedPropertiesWithoutUndo();
 

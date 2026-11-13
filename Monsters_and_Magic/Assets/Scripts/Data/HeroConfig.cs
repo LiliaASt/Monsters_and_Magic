@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.U2D;
 
 [CreateAssetMenu(fileName = "Hero_Default", menuName = "Monsters and Magic/Hero Config")]
 public class HeroConfig : ScriptableObject
@@ -17,5 +18,10 @@ public class HeroConfig : ScriptableObject
     public AttackDefinition[] startingAttacks = Array.Empty<AttackDefinition>();
 
     [Header("Визуал")]
-    public RuntimeAnimatorController animator;
+    [Tooltip("Sprite atlas containing idle_N, run_N and cast_N frames.")]
+    public SpriteAtlas spriteAtlas;
+
+    [Min(0.1f)] public float idleFps = 4f;
+    [Min(0.1f)] public float runFps = 10f;
+    [Min(0.1f)] public float castFps = 6f;
 }
