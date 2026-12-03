@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 [RequireComponent(typeof(EndScreenView))]
 public class EndScreenController : MonoBehaviour
@@ -19,5 +20,10 @@ public class EndScreenController : MonoBehaviour
     public void OnReturnToMenuClicked()
     {
         GameContext.Instance.Flow.OpenMenu();
+    }
+
+    public void OnRetryClicked()
+    {
+        SceneManager.LoadScene("Game");
     }
 }

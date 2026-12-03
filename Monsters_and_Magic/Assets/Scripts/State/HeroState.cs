@@ -10,4 +10,8 @@ public class HeroState
     public int wins;
     public int deaths;
     public int totalKills;
+
+    public int damageLevel;
+    public int healthLevel;
+    public int attackSpeedLevel;
 }

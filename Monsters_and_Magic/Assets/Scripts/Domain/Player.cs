@@ -10,17 +10,16 @@ public class Player
     public ResourceWallet Resources { get; }
     public IReadOnlyCollection<Hero> Heroes => heroes.Values;
     public Hero SelectedHero => heroes[state.selectedHeroId];
+    public PlayerStatsState Stats => state.stats; // <-- ДОБАВЛЕНО
 
     public Player(
         ProfileState state,
         IReadOnlyDictionary<string, HeroConfig> heroConfigs)
     {
         this.state = state;
-
         heroes = state.heroes.ToDictionary(
             heroState => heroState.id,
             heroState => new Hero(heroConfigs[heroState.id], heroState));
-
         Resources = new ResourceWallet(state.resources);
     }
 

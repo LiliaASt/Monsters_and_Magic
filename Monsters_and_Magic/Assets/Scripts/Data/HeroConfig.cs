@@ -17,6 +17,9 @@ public class HeroConfig : ScriptableObject
     [Header("Стартовые заклинания")]
     public AttackDefinition[] startingAttacks = Array.Empty<AttackDefinition>();
 
+    [Header("Все доступные заклинания (пул для LevelUp)")]
+    public AttackDefinition[] availableAttacks = Array.Empty<AttackDefinition>();
+
     [Header("Визуал")]
     [Tooltip("Sprite atlas containing idle_N, run_N and cast_N frames.")]
     public SpriteAtlas spriteAtlas;
