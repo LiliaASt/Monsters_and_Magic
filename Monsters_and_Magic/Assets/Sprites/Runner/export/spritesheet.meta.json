@@ -1,0 +1,333 @@
+{
+  "version": 2,
+  "columns": 4,
+  "negativeSpacingEnabled": false,
+  "backgroundColor": "transparent",
+  "manualCellSizeEnabled": false,
+  "manualCellWidth": 64,
+  "manualCellHeight": 64,
+  "hueShift": 0,
+  "saturationShift": 0,
+  "brightnessShift": 0,
+  "contrastShift": 0,
+  "sepiaAmount": 0,
+  "invertEnabled": false,
+  "layers": [
+    {
+      "id": "01f3c0d7-85d9-4442-8727-662f74c837f7",
+      "name": "Base",
+      "visible": true,
+      "locked": false,
+      "sprites": [
+        {
+          "id": "beb90374-9c94-4bc4-83ab-b52898b632e6",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (1).png"
+        },
+        {
+          "id": "8e730b8f-cc51-4f63-84cb-f9e159d35893",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (2).png"
+        },
+        {
+          "id": "84e9ab14-ab35-47dc-8afc-f942e2872c08",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (3).png"
+        },
+        {
+          "id": "7c838741-c59d-4db3-b0a1-c0ddbbc7ffcd",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (4).png"
+        },
+        {
+          "id": "2ab9b4f8-31bb-42eb-a91a-3c8908cf97a0",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (5).png"
+        },
+        {
+          "id": "8b4a82cf-563b-465f-b32d-5266465c472c",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (6).png"
+        },
+        {
+          "id": "9f6b598f-2f0e-4a4c-a90e-1a74b0833cc8",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (7).png"
+        },
+        {
+          "id": "95651792-5c56-4963-a5e6-5e0275724887",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (8).png"
+        },
+        {
+          "id": "b3d00351-1b91-4da2-b2c4-591a0913672b",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (9).png"
+        },
+        {
+          "id": "f2ff3867-6e99-456c-9875-c82c8a2abfd7",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (10).png"
+        },
+        {
+          "id": "d8730fb5-dfe0-452f-8b45-bb442736f1c7",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (11).png"
+        },
+        {
+          "id": "65bedb75-9c36-457b-b548-9b05f8f7f04b",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (12).png"
+        },
+        {
+          "id": "3fb15d25-5022-4e1d-b03d-979889debfde",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (13).png"
+        },
+        {
+          "id": "43e12752-f550-4d47-a3a9-35954a887087",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (14).png"
+        },
+        {
+          "id": "9e8b8cd3-2aa0-4501-b2fd-9b138a7bee8b",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (15).png"
+        },
+        {
+          "id": "9dab177a-2188-4239-b92c-5e38f757bea3",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (16).png"
+        },
+        {
+          "id": "29c21f82-016c-4238-8de2-5cbd0b6bf26e",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (17).png"
+        },
+        {
+          "id": "2648991d-0de1-404b-8f10-1f6119e59fd7",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (18).png"
+        },
+        {
+          "id": "143aabf3-4f76-466b-affb-70248a9a06d6",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (19).png"
+        },
+        {
+          "id": "2147bc5a-820d-4a6c-aece-20c815500cd7",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (20).png"
+        },
+        {
+          "id": "1b32b180-d011-4057-9d0d-6a438c2b7816",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (21).png"
+        },
+        {
+          "id": "28efe995-204b-4bd7-a9f0-bf18f2dcbe75",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (22).png"
+        },
+        {
+          "id": "0c64a49e-6673-45d2-ad14-243fb73be8c0",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (23).png"
+        },
+        {
+          "id": "3d58fae8-307d-47e2-a82d-037d464eb35a",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (24).png"
+        },
+        {
+          "id": "2bae7c95-f3a7-4b98-b153-14c473b2cee3",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (25).png"
+        },
+        {
+          "id": "37732b97-68f4-4d11-9bd6-3d713e268f8b",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (26).png"
+        },
+        {
+          "id": "91c16bcd-46b1-4499-a3d1-f73599b192ca",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (27).png"
+        },
+        {
+          "id": "fa7bafcf-9195-4011-b9d0-50e1214dc44a",
+          "width": 576,
+          "height": 576,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "spider (28).png"
+        }
+      ]
+    }
+  ]
+}

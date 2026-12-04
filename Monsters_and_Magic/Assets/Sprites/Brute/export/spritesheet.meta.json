@@ -1,0 +1,300 @@
+{
+  "version": 2,
+  "columns": 4,
+  "negativeSpacingEnabled": false,
+  "backgroundColor": "transparent",
+  "manualCellSizeEnabled": false,
+  "manualCellWidth": 64,
+  "manualCellHeight": 64,
+  "hueShift": 0,
+  "saturationShift": 0,
+  "brightnessShift": 0,
+  "contrastShift": 0,
+  "sepiaAmount": 0,
+  "invertEnabled": false,
+  "layers": [
+    {
+      "id": "cf39e136-a7c2-48c8-abb1-d6ec1f61a3bd",
+      "name": "Base",
+      "visible": true,
+      "locked": false,
+      "sprites": [
+        {
+          "id": "b70df839-f008-4880-9bbf-71bf30aff255",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (1).png"
+        },
+        {
+          "id": "390b55d9-94da-4768-a247-22f3ba4ce061",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (2).png"
+        },
+        {
+          "id": "d1ecc8ce-7c00-4d24-a4aa-8ee1eecea05a",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (3).png"
+        },
+        {
+          "id": "7e2468f0-70b8-4f82-82b1-4ae12d02033f",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (4).png"
+        },
+        {
+          "id": "b1a5dd6b-42ce-42fd-8779-2ded4b2385df",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (5).png"
+        },
+        {
+          "id": "e7528751-7d98-4240-a22f-308e24e70ec7",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (6).png"
+        },
+        {
+          "id": "19ebaae3-564c-4395-b925-276c4b760e08",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (7).png"
+        },
+        {
+          "id": "fa185f76-9094-4946-be18-9517ecb31909",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (8).png"
+        },
+        {
+          "id": "4f832aeb-6611-40fd-aeb4-a11a289018bd",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (9).png"
+        },
+        {
+          "id": "58a52382-6b94-42d7-bf1d-f10259a6eb15",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (10).png"
+        },
+        {
+          "id": "dfd05b7c-bb3b-47be-ba1d-3b5ad4157fe0",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (11).png"
+        },
+        {
+          "id": "0b13aafe-15c0-408f-ac1f-329bdd5f7baf",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (12).png"
+        },
+        {
+          "id": "22031494-2567-4569-8e61-9bee0b6065a0",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (13).png"
+        },
+        {
+          "id": "65d122b0-d4ad-42f9-8b70-228a07f1649a",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (14).png"
+        },
+        {
+          "id": "c1e91d05-a847-4934-b71e-2afb0edbc4d5",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (15).png"
+        },
+        {
+          "id": "0027bd29-854e-4e1f-b18f-adfcf0fa5d29",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (16).png"
+        },
+        {
+          "id": "bdc52086-7ea3-45e2-9bde-aa9941234b1a",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (17).png"
+        },
+        {
+          "id": "b3836d7b-d7fd-4d05-8e4e-d53c610859fa",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (18).png"
+        },
+        {
+          "id": "be069774-b1f3-4d69-ac47-e1973123e393",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (19).png"
+        },
+        {
+          "id": "a19ac368-adc2-4d12-ab77-308880c09896",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (20).png"
+        },
+        {
+          "id": "47a2b1cb-8e47-4691-bd7f-be85e3d1bfe4",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (21).png"
+        },
+        {
+          "id": "c868a103-370a-48f7-bdfa-65f32dae52ee",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (22).png"
+        },
+        {
+          "id": "6f094be1-2a10-4d53-901b-8fb83f0a0187",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (23).png"
+        },
+        {
+          "id": "896ae146-4556-4819-8d6f-ea14c142d950",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (24).png"
+        },
+        {
+          "id": "57a84662-1884-4e5c-8119-b0642941c099",
+          "width": 864,
+          "height": 496,
+          "x": 0,
+          "y": 0,
+          "rotation": 0,
+          "flipX": false,
+          "flipY": false,
+          "name": "dino (25).png"
+        }
+      ]
+    }
+  ]
+}
