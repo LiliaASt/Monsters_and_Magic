@@ -1,26 +1,40 @@
 using UnityEngine;
 
-/// <summary>
-/// Presentation-only subscriber: binds to a Health instance and spawns a
-/// DamagePopup for every hit - the actor stays clean of UI concerns, exactly
-/// like WorldHealthBarController. Must live in its own file: Unity only
-/// creates a serializable script reference for a MonoBehaviour matching the
-/// file name.
-/// </summary>
 public class DamagePopupPresenter : MonoBehaviour
 {
+    [SerializeField] private DamagePopup popupPrefab;
+
     private Health health;
 
     public void Bind(Health value)
     {
-        if (health != null)
-            health.Damaged -= HandleDamaged;
+        if (health == value)
+            return;
 
+        Unsubscribe();
         health = value;
-        health.Damaged += HandleDamaged;
+
+        if (isActiveAndEnabled)
+            Subscribe();
     }
 
-    private void OnDestroy()
+    private void OnEnable()
+    {
+        Subscribe();
+    }
+
+    private void OnDisable()
+    {
+        Unsubscribe();
+    }
+
+    private void Subscribe()
+    {
+        if (health != null)
+            health.Damaged += HandleDamaged;
+    }
+
+    private void Unsubscribe()
     {
         if (health != null)
             health.Damaged -= HandleDamaged;
@@ -28,6 +42,6 @@ public class DamagePopupPresenter : MonoBehaviour
 
     private void HandleDamaged(float amount)
     {
-        DamagePopup.Spawn(transform.position, amount);
+        DamagePopup.Spawn(transform.position, amount, popupPrefab);
     }
 }

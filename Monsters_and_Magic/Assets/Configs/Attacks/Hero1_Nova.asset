@@ -13,9 +13,152 @@ MonoBehaviour:
   m_Name: Hero1_Nova
   m_EditorClassIdentifier: Assembly-CSharp::NovaAttackDefinition
   id: hero1_nova
+  displayName: "Кольцо магии"
+  damageType: 1
+  talents:
+  - id: nova_wide
+    displayName: "Широкая нова"
+    description: "Радиус ледяной новы увеличивается на 17%."
+    icon: {fileID: 21300000, guid: 3278163f35bda62649558d61b45943f2, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    minimumLevel: 1
+    maxRank: 1
+    rarity: 2
+    effect: 0
+    amount: 0.17
+  - id: nova_deep_frost
+    displayName: "Глубокая заморозка"
+    description: "Нова замедляет врагов на 25% дольше."
+    icon: {fileID: 21300000, guid: 3278163f35bda62649558d61b45943f2, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    minimumLevel: 1
+    maxRank: 1
+    rarity: 2
+    effect: 33
+    amount: 0.25
+  - id: nova_wide_follow
+    displayName: "Широкий охват"
+    description: "Нова получает ещё 7% базового радиуса."
+    icon: {fileID: 21300000, guid: 3278163f35bda62649558d61b45943f2, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: nova_wide
+    requiredAttackRank: 2
+    minimumLevel: 1
+    maxRank: 1
+    rarity: 1
+    effect: 0
+    amount: 0.07
+    choiceGroup: nova_wide_follow
+  - id: nova_wide_hold
+    displayName: "Холод у границы"
+    description: "Обморожение от новы длится на 12% дольше."
+    icon: {fileID: 21300000, guid: 3278163f35bda62649558d61b45943f2, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: nova_wide
+    requiredAttackRank: 2
+    minimumLevel: 1
+    maxRank: 1
+    rarity: 1
+    effect: 33
+    amount: 0.12
+    choiceGroup: nova_wide_follow
+  - id: nova_deep_frost_follow
+    displayName: "Устойчивый холод"
+    description: "Нова получает ещё 12% базовой длительности замедления."
+    icon: {fileID: 21300000, guid: 3278163f35bda62649558d61b45943f2, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: nova_deep_frost
+    requiredAttackRank: 2
+    minimumLevel: 1
+    maxRank: 1
+    rarity: 1
+    effect: 33
+    amount: 0.12
+    choiceGroup: nova_deep_frost_follow
+  - id: nova_deep_frost_span
+    displayName: "Разлив холода"
+    description: "Радиус ледяной новы увеличивается на 7%."
+    icon: {fileID: 21300000, guid: 3278163f35bda62649558d61b45943f2, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: nova_deep_frost
+    requiredAttackRank: 2
+    minimumLevel: 1
+    maxRank: 1
+    rarity: 1
+    effect: 0
+    amount: 0.07
+    choiceGroup: nova_deep_frost_follow
+  - id: nova_wide_mastery
+    displayName: "Круг за кругом"
+    description: "Скорость перезарядки новы растёт на 9% за ранг."
+    icon: {fileID: 21300000, guid: 3278163f35bda62649558d61b45943f2, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 18
+    maxRank: 2
+    rarity: 1
+    effect: 32
+    amount: 0.09
+    prerequisiteChoiceGroup: nova_wide_follow
+  - id: nova_deep_frost_mastery
+    displayName: "Ядро холода"
+    description: "Нова получает ещё 12% базовой длительности замедления за ранг."
+    icon: {fileID: 21300000, guid: 3278163f35bda62649558d61b45943f2, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 20
+    maxRank: 2
+    rarity: 1
+    effect: 33
+    amount: 0.12
+    prerequisiteChoiceGroup: nova_deep_frost_follow
   ranks:
   - damage: 6
     range: 2.5
     cooldown: 7
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+    statusChanceBonus: 0
+  - damage: 9
+    range: 2.5
+    cooldown: 6.6
+    statusDurationMultiplier: 1.08
+    statusAmountMultiplier: 1.12
+    statusChanceBonus: 0
+  - damage: 13
+    range: 2.5
+    cooldown: 6.1
+    statusDurationMultiplier: 1.17
+    statusAmountMultiplier: 1.24
+    statusChanceBonus: 0
+  - damage: 17
+    range: 2.5
+    cooldown: 5.6
+    statusDurationMultiplier: 1.26
+    statusAmountMultiplier: 1.38
+    statusChanceBonus: 0
+  - damage: 22
+    range: 2.5
+    cooldown: 5.1
+    statusDurationMultiplier: 1.38
+    statusAmountMultiplier: 1.55
+    statusChanceBonus: 0
+  icon: {fileID: 21300000, guid: 3278163f35bda62649558d61b45943f2, type: 3}
+  statusOnHit: {fileID: 11400000, guid: 9b892facdbff17cea8e43b092a073d87, type: 2}
   radius: 3.5
-  castEffect: {fileID: 7200000000000000405, guid: 7183b01e8d9f40c293a17487cc6761da, type: 3}
+  castEffect: {fileID: 2858980311632204430, guid: e4ae8703f2db7d8a3b313ba4704520db, type: 3}
+  groundEffect: {fileID: 2524981973315907121, guid: 8385bd839defda36fbcc672ced459572, type: 3}

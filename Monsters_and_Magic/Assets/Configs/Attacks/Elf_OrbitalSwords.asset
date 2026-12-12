@@ -1,0 +1,160 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17ab567813c14cce900d7fcd7eb06793, type: 3}
+  m_Name: Elf_OrbitalSwords
+  m_EditorClassIdentifier: Assembly-CSharp::OrbitalAttackDefinition
+  id: elf_orbital_swords
+  displayName: "Круг клинков"
+  talents:
+  - id: orbital_wide
+    displayName: "Широкая орбита"
+    description: "Радиус движения клинков увеличивается на 28%."
+    icon: {fileID: 21300000, guid: a5755300507547db8a17f7c7e71544e4, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 2
+    effect: 17
+    amount: 0.28
+  - id: orbital_swarm
+    displayName: "Стальной рой"
+    description: "В круге появляются два дополнительных клинка."
+    icon: {fileID: 21300000, guid: a5755300507547db8a17f7c7e71544e4, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 2
+    effect: 18
+    amount: 2
+  - id: orbital_wide_follow
+    displayName: "Дальний круг"
+    description: "Широкая орбита получает ещё 12% базового радиуса."
+    icon: {fileID: 21300000, guid: a5755300507547db8a17f7c7e71544e4, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: orbital_wide
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 1
+    effect: 17
+    amount: 0.12
+    choiceGroup: orbital_wide_follow
+  - id: orbital_wide_tempo
+    displayName: "Быстрые касания"
+    description: "Клинки могут повторно поразить цель на 8% быстрее."
+    icon: {fileID: 21300000, guid: a5755300507547db8a17f7c7e71544e4, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: orbital_wide
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 1
+    effect: 32
+    amount: 0.08
+    choiceGroup: orbital_wide_follow
+  - id: orbital_swarm_follow
+    displayName: "Ещё одно лезвие"
+    description: "В стальном рое появляется ещё один клинок."
+    icon: {fileID: 21300000, guid: a5755300507547db8a17f7c7e71544e4, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: orbital_swarm
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 1
+    effect: 18
+    amount: 1
+    choiceGroup: orbital_swarm_follow
+  - id: orbital_swarm_edge
+    displayName: "Острые кромки"
+    description: "Вращающиеся клинки наносят на 9% больше урона."
+    icon: {fileID: 21300000, guid: a5755300507547db8a17f7c7e71544e4, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: orbital_swarm
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 1
+    effect: 34
+    amount: 0.09
+    choiceGroup: orbital_swarm_follow
+  - id: orbital_wide_mastery
+    displayName: "Тяжёлые клинки"
+    description: "Каждый контакт клинка наносит на 10% больше урона за ранг."
+    icon: {fileID: 21300000, guid: a5755300507547db8a17f7c7e71544e4, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 18
+    maxRank: 2
+    rarity: 1
+    effect: 34
+    amount: 0.1
+    prerequisiteChoiceGroup: orbital_wide_follow
+  - id: orbital_swarm_mastery
+    displayName: "Непрерывный круг"
+    description: "Скорость повторных попаданий по одной цели растёт на 9% за ранг."
+    icon: {fileID: 21300000, guid: a5755300507547db8a17f7c7e71544e4, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 18
+    maxRank: 2
+    rarity: 1
+    effect: 32
+    amount: 0.09
+    prerequisiteChoiceGroup: orbital_swarm_follow
+  ranks:
+  - damage: 7
+    range: 1.77
+    cooldown: 0.85
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+    statusChanceBonus: 0
+  - damage: 10
+    range: 1.82
+    cooldown: 0.79
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+    statusChanceBonus: 0
+  - damage: 14
+    range: 1.88
+    cooldown: 0.73
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+    statusChanceBonus: 0
+  - damage: 19
+    range: 1.95
+    cooldown: 0.67
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+    statusChanceBonus: 0
+  - damage: 25
+    range: 2.05
+    cooldown: 0.61
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+    statusChanceBonus: 0
+  icon: {fileID: 21300000, guid: a5755300507547db8a17f7c7e71544e4, type: 3}
+  statusOnHit: {fileID: 0}
+  count: 3
+  angularSpeed: 146
+  contactRadius: 0.24
+  contactSpan: 0.94
+  visualPrefab: {fileID: 8925336043232129037, guid: 643428bbcc8b1b8afa758d5484602540, type: 3}
+  alignVisualWithOrbit: 1

@@ -1,48 +1,17 @@
 using UnityEngine;
 
-public class ProjectileAttack : IAttack
+internal sealed class ProjectileAttack : AimedSpellAttack
 {
     private readonly ProjectileAttackDefinition definition;
-    private IAttackSource source;
-    private AttackInstance attack;
-    private float cooldownTimer;
 
     public ProjectileAttack(ProjectileAttackDefinition definition)
     {
         this.definition = definition;
     }
 
-    public void Initialize(IAttackSource source, AttackInstance attack)
+    protected override void Cast(Transform target, AttackStats stats, AttackImpact impact, Vector3 emitter)
     {
-        this.source = source;
-        this.attack = attack;
-    }
-
-    public bool Tick()
-    {
-        cooldownTimer -= Time.deltaTime;
-        AttackStats stats = attack.Stats;
-
-        if (cooldownTimer > 0f || source.TargetHealth == null)
-            return false;
-
-        if (source.DistanceToTarget > stats.range)
-            return false;
-
-        Projectile instance = Object.Instantiate(
-            definition.prefab,
-            source.Origin.position,
-            source.Origin.rotation);
-
-        instance.Launch(
-            source.Origin,
-            source.TargetOrigin,
-            source.Team,
-            stats.damage,
-            stats.range,
-            definition);
-
-        cooldownTimer = stats.cooldown;
-        return true;
+        Projectile.Spawn(definition, Source, impact, stats.damage, stats.range, Source.Origin.position, emitter, target,
+            attack: Attack);
     }
 }

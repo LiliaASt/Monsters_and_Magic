@@ -31,13 +31,16 @@ public class SpriteFlipper : MonoBehaviour
         if (body == null)
             return;
 
-        float vx = body.linearVelocity.x;
+        Face(body.linearVelocity.x);
+    }
 
-        if (Mathf.Abs(vx) < 0.15f)
+    public void Face(float horizontal)
+    {
+        if (Mathf.Abs(horizontal) < 0.15f)
             return;
 
         Vector3 scale = baseScale;
-        scale.x = Mathf.Abs(baseScale.x) * (vx > 0f ? 1f : -1f);
+        scale.x = Mathf.Abs(baseScale.x) * (horizontal > 0f ? 1f : -1f);
         model.localScale = scale;
     }
 }

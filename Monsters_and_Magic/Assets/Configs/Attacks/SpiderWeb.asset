@@ -1,0 +1,175 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a87a3b4deab35d3b86bb960f43968f0d, type: 3}
+  m_Name: SpiderWeb
+  m_EditorClassIdentifier: Assembly-CSharp::WebAttackDefinition
+  id: spider_web
+  displayName: "Паутина"
+  talents:
+  - id: web_reach
+    displayName: "Длинная нить"
+    description: "Паутина действует на 20% дальше за ранг."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 0
+    amount: 0.2
+  - id: web_wide
+    displayName: "Широкая сеть"
+    description: "При попадании сеть опутывает и ближайших врагов."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 2
+    effect: 30
+    amount: 1.65
+  - id: web_split
+    displayName: "Ловчие нити"
+    description: "При попадании две маленькие сети летят к соседним врагам."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 2
+    effect: 5
+    amount: 2
+  - id: web_wide_follow
+    displayName: "Нити по краям"
+    description: "Радиус широкой сети увеличивается ещё на 0,65."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: web_wide
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 1
+    effect: 30
+    amount: 0.65
+    choiceGroup: web_wide_follow
+  - id: web_wide_hold
+    displayName: "Цепкие волокна"
+    description: "Широкая сеть держит врагов на 18% дольше."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: web_wide
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 1
+    effect: 33
+    amount: 0.18
+    choiceGroup: web_wide_follow
+  - id: web_split_follow
+    displayName: "Третья петля"
+    description: "При попадании разлетается ещё одна малая сеть."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: web_split
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 1
+    effect: 5
+    amount: 1
+    choiceGroup: web_split_follow
+  - id: web_split_weight
+    displayName: "Тяжёлые сети"
+    description: "Малые сети наносят ещё 12% базового урона."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: web_split
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 1
+    effect: 6
+    amount: 0.12
+    choiceGroup: web_split_follow
+  - id: web_wide_mastery
+    displayName: "Крепкие сети"
+    description: "Паутина получает ещё 12% базовой длительности обездвиживания за ранг."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 22
+    maxRank: 2
+    rarity: 1
+    effect: 33
+    amount: 0.12
+    prerequisiteChoiceGroup: web_wide_follow
+  - id: web_split_mastery
+    displayName: "Плотные нити"
+    description: "Малые сети получают ещё 8% урона основной сети за ранг."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 18
+    maxRank: 2
+    rarity: 1
+    effect: 6
+    amount: 0.08
+    prerequisiteChoiceGroup: web_split_follow
+  ranks:
+  - damage: 2
+    range: 2.65
+    cooldown: 6.5
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+  - damage: 3
+    range: 3.2
+    cooldown: 5.7
+    statusDurationMultiplier: 1.25
+    statusAmountMultiplier: 1
+  - damage: 4
+    range: 3.8
+    cooldown: 5
+    statusDurationMultiplier: 1.5
+    statusAmountMultiplier: 1
+  - damage: 6
+    range: 4.4
+    cooldown: 4.3
+    statusDurationMultiplier: 1.75
+    statusAmountMultiplier: 1
+  - damage: 7
+    range: 4.65
+    cooldown: 4.05
+    statusDurationMultiplier: 1.85
+    statusAmountMultiplier: 1
+  icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+  statusOnHit: {fileID: 11400000, guid: d1968409ec9c5d5e89739586d2f6a0c4, type: 2}
+  prefab: {fileID: 1140000000000000000, guid: 72500c00773b4f1d8ae12a051dd1cad4, type: 3}
+  motion: 0
+  impact: 0
+  duration: 0.82
+  speed: 8.8
+  maxDistance: 6.7
+  maxLateralOffset: 0
+  aimSeconds: 0.54
+  minimumRange: 0.62
+  enemyInitialCooldown: 5.5
+  playerAimSeconds: 0.32
+  playerMinimumRange: 0.18
+  playerStatusDurationMultiplier: 1.5
+  statusDurationTrigger: {fileID: 11400000, guid: a0ebd898191745879d36bbd5cf53bded, type: 2}

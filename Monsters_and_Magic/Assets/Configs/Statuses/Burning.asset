@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c397f93e46a49c2abe2a90894c073af, type: 3}
+  m_Name: Burning
+  m_EditorClassIdentifier: Assembly-CSharp::StatusEffectConfig
+  id: burning
+  displayName: "\u0413\u043E\u0440\u0435\u043D\u0438\u0435"
+  kind: 0
+  isPositive: 0
+  duration: 3.2
+  applicationChance: 0.7
+  tickInterval: 0.75
+  amountPerTick: 2
+  stunChancePerTick: 0.25
+  stunDuration: 0.2
+  icon: {fileID: 21300000, guid: 72a60261778a54bca7b6e4e707004892, type: 3}
+  activeVfx: {fileID: 3996656839869150580, guid: 1df6a215091c1790aa866c9bb0c24a19, type: 3}
+  stunVfx: {fileID: 0}

@@ -1,0 +1,1326 @@
+fileFormatVersion: 2
+guid: fac99fc2fd9a7f9cd94e39d509d4c1b9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 970930571429669622
+    second: FireballIcon_0
+  - first:
+      213: 5975259993409142441
+    second: FireballIcon_1
+  - first:
+      213: -1067434589984454019
+    second: FireballIcon_2
+  - first:
+      213: 950713858805832124
+    second: FireballIcon_3
+  - first:
+      213: -3288172872432033783
+    second: FireballIcon_4
+  - first:
+      213: 8770336541681021523
+    second: FireballIcon_5
+  - first:
+      213: -1801945693864928734
+    second: FireballIcon_6
+  - first:
+      213: 687489406636545671
+    second: FireballIcon_7
+  - first:
+      213: 5296305342744328590
+    second: FireballIcon_8
+  - first:
+      213: 6395284118600175563
+    second: FireballIcon_9
+  - first:
+      213: -2119613060843936124
+    second: FireballIcon_10
+  - first:
+      213: -4738123868414343772
+    second: FireballIcon_11
+  - first:
+      213: -6089073165459225466
+    second: FireballIcon_12
+  - first:
+      213: -7798998311506680015
+    second: FireballIcon_13
+  - first:
+      213: -6975099353343482478
+    second: FireballIcon_14
+  - first:
+      213: -2571128043110998371
+    second: FireballIcon_15
+  - first:
+      213: 7030969056028870155
+    second: FireballIcon_16
+  - first:
+      213: 5030309899803977601
+    second: FireballIcon_17
+  - first:
+      213: -9134071783236710999
+    second: FireballIcon_18
+  - first:
+      213: 1399748984613567327
+    second: FireballIcon_19
+  - first:
+      213: 3766151242858126383
+    second: FireballIcon_20
+  - first:
+      213: 3422421533022852710
+    second: FireballIcon_21
+  - first:
+      213: -3480948469763707169
+    second: FireballIcon_22
+  - first:
+      213: 8815082666445301586
+    second: FireballIcon_23
+  - first:
+      213: 109194297304323702
+    second: FireballIcon_24
+  - first:
+      213: 5472144266946794454
+    second: FireballIcon_25
+  - first:
+      213: -7133897487541809132
+    second: FireballIcon_26
+  - first:
+      213: 8774900570389312342
+    second: FireballIcon_27
+  - first:
+      213: -6238822142812267355
+    second: FireballIcon_28
+  - first:
+      213: 3153975251819242690
+    second: FireballIcon_29
+  - first:
+      213: 890264829264678808
+    second: FireballIcon_30
+  - first:
+      213: 8940498060488514856
+    second: FireballIcon_31
+  - first:
+      213: -8837225762913664246
+    second: FireballIcon_32
+  - first:
+      213: -5977781433757858656
+    second: FireballIcon_33
+  - first:
+      213: -3825436095502399641
+    second: FireballIcon_34
+  - first:
+      213: 6019314277527531394
+    second: FireballIcon_35
+  - first:
+      213: 4261727692782032157
+    second: FireballIcon_36
+  - first:
+      213: 1273671889271377323
+    second: FireballIcon_37
+  - first:
+      213: -2069826250818918770
+    second: FireballIcon_38
+  - first:
+      213: -452787512093534106
+    second: FireballIcon_39
+  - first:
+      213: -4138713640241713348
+    second: FireballIcon_40
+  - first:
+      213: -8144495982110798902
+    second: FireballIcon_41
+  - first:
+      213: -4227007095329928306
+    second: FireballIcon_42
+  - first:
+      213: -1792787911828498342
+    second: FireballIcon_43
+  - first:
+      213: 1970503228052409603
+    second: FireballIcon_44
+  - first:
+      213: -6852532314481146560
+    second: FireballIcon_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FireballIcon_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1241
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fae1a3e530797d00800000000000000
+      internalID: 970930571429669622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_1
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 1160
+        width: 94
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae31c34e436ce250800000000000000
+      internalID: 5975259993409142441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_2
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1076
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a030b55e5bf21f0800000000000000
+      internalID: -1067434589984454019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_3
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 988
+        width: 92
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9992da73d913d00800000000000000
+      internalID: 950713858805832124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 795
+        width: 73
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900ec9aa1301e52d0800000000000000
+      internalID: -3288172872432033783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_5
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 922
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352768f0e9e76b970800000000000000
+      internalID: 8770336541681021523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_6
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 843
+        width: 122
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ad2a440f33ef6e0800000000000000
+      internalID: -1801945693864928734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_7
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 897
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7865a6d09f37a8900800000000000000
+      internalID: 687489406636545671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_8
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 909
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e897740f5a1408940800000000000000
+      internalID: 5296305342744328590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_9
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 907
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf4cdea50d90c850800000000000000
+      internalID: 6395284118600175563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_10
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 885
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4866e1fb62f9592e0800000000000000
+      internalID: -2119613060843936124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_11
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 889
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a50d51027dce3eb0800000000000000
+      internalID: -4738123868414343772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_12
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 857
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6848071a7344f7ba0800000000000000
+      internalID: -6089073165459225466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_13
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 843
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137e5c64b5464c390800000000000000
+      internalID: -7798998311506680015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_14
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 688
+        width: 109
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295a7e20818733f90800000000000000
+      internalID: -6975099353343482478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_15
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 798
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ed25ecaa4815cd0800000000000000
+      internalID: -2571128043110998371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_16
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 720
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b064d53da15039160800000000000000
+      internalID: 7030969056028870155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_17
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 698
+        width: 37
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18762ffb3304fc540800000000000000
+      internalID: 5030309899803977601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_18
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 671
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9adc1478b124d3180800000000000000
+      internalID: -9134071783236710999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_19
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 684
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5bfa9a0948ec6310800000000000000
+      internalID: 1399748984613567327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_20
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 666
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c54f8f99e044430800000000000000
+      internalID: 3766151242858126383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_21
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 626
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66699736042ee7f20800000000000000
+      internalID: 3422421533022852710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_22
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 635
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde6b424fcf21bfc0800000000000000
+      internalID: -3480948469763707169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_23
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 502
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257ec271bf6755a70800000000000000
+      internalID: 8815082666445301586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_24
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 457
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676925682afe38100800000000000000
+      internalID: 109194297304323702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_25
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 443
+        width: 37
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3dd07d736f0fb40800000000000000
+      internalID: 5472144266946794454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_26
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 420
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410d407380e4ffc90800000000000000
+      internalID: -7133897487541809132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_27
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 425
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6537d6dc395b6c970800000000000000
+      internalID: 8774900570389312342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_28
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 399
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac55d8d0504b69a0800000000000000
+      internalID: -6238822142812267355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_29
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 341
+        width: 58
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c42f03f7cb25cb20800000000000000
+      internalID: 3153975251819242690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_30
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 369
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f4858352bda5c00800000000000000
+      internalID: 890264829264678808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_31
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 323
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d9c720e97031c70800000000000000
+      internalID: 8940498060488514856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_32
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 335
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03c9918dfddb5580800000000000000
+      internalID: -8837225762913664246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_33
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 124
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a400f72577aa0da0800000000000000
+      internalID: -5977781433757858656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_34
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 125
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7674f90a32259eac0800000000000000
+      internalID: -3825436095502399641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_35
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 126
+        width: 45
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28f27779176e88350800000000000000
+      internalID: 6019314277527531394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_36
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 136
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15d7b9c1c2b42b30800000000000000
+      internalID: 4261727692782032157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_37
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 119
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: badcb68c5ddfca110800000000000000
+      internalID: 1273671889271377323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_38
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 115
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86e825cdff7643e0800000000000000
+      internalID: -2069826250818918770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_39
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 122
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6689eee182067b9f0800000000000000
+      internalID: -452787512093534106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_40
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 95
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f245e3fd55096c0800000000000000
+      internalID: -4138713640241713348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_41
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 54
+        width: 48
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb80bf3e00f8fe80800000000000000
+      internalID: -8144495982110798902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_42
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 103
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8bcdc34177a655c0800000000000000
+      internalID: -4227007095329928306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_43
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 85
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5819dd84ecbe17e0800000000000000
+      internalID: -1792787911828498342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_44
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 79
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d03d8ee32a85b10800000000000000
+      internalID: 1970503228052409603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireballIcon_45
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 17
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 045477f8a2ae6e0a0800000000000000
+      internalID: -6852532314481146560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FireballIcon_0: 970930571429669622
+      FireballIcon_1: 5975259993409142441
+      FireballIcon_10: -2119613060843936124
+      FireballIcon_11: -4738123868414343772
+      FireballIcon_12: -6089073165459225466
+      FireballIcon_13: -7798998311506680015
+      FireballIcon_14: -6975099353343482478
+      FireballIcon_15: -2571128043110998371
+      FireballIcon_16: 7030969056028870155
+      FireballIcon_17: 5030309899803977601
+      FireballIcon_18: -9134071783236710999
+      FireballIcon_19: 1399748984613567327
+      FireballIcon_2: -1067434589984454019
+      FireballIcon_20: 3766151242858126383
+      FireballIcon_21: 3422421533022852710
+      FireballIcon_22: -3480948469763707169
+      FireballIcon_23: 8815082666445301586
+      FireballIcon_24: 109194297304323702
+      FireballIcon_25: 5472144266946794454
+      FireballIcon_26: -7133897487541809132
+      FireballIcon_27: 8774900570389312342
+      FireballIcon_28: -6238822142812267355
+      FireballIcon_29: 3153975251819242690
+      FireballIcon_3: 950713858805832124
+      FireballIcon_30: 890264829264678808
+      FireballIcon_31: 8940498060488514856
+      FireballIcon_32: -8837225762913664246
+      FireballIcon_33: -5977781433757858656
+      FireballIcon_34: -3825436095502399641
+      FireballIcon_35: 6019314277527531394
+      FireballIcon_36: 4261727692782032157
+      FireballIcon_37: 1273671889271377323
+      FireballIcon_38: -2069826250818918770
+      FireballIcon_39: -452787512093534106
+      FireballIcon_4: -3288172872432033783
+      FireballIcon_40: -4138713640241713348
+      FireballIcon_41: -8144495982110798902
+      FireballIcon_42: -4227007095329928306
+      FireballIcon_43: -1792787911828498342
+      FireballIcon_44: 1970503228052409603
+      FireballIcon_45: -6852532314481146560
+      FireballIcon_5: 8770336541681021523
+      FireballIcon_6: -1801945693864928734
+      FireballIcon_7: 687489406636545671
+      FireballIcon_8: 5296305342744328590
+      FireballIcon_9: 6395284118600175563
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -13,4 +13,7 @@ MonoBehaviour:
   m_Name: RunRewards
   m_EditorClassIdentifier: Assembly-CSharp::RunRewardProvider
   rules:
+  - {fileID: 11400000, guid: b8844ce8957d4699a5a94d1f9205c62b, type: 2}
+  - {fileID: 11400000, guid: c24435ad14f4489881c1dc1a894c9ac5, type: 2}
   - {fileID: 11400000, guid: 6d1cba8fb6214b1bb37771848bfe4a0b, type: 2}
+  defeatHint: Кристаллы с врагов и за время

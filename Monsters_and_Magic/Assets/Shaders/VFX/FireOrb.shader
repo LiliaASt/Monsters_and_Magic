@@ -34,6 +34,7 @@ Shader "Monsters and Magic/VFX/Fire Orb"
             #pragma fragment frag
 
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
+            #include "VfxValueNoise.hlsl"
 
             CBUFFER_START(UnityPerMaterial)
                 half4 _HotColor;
@@ -78,15 +79,9 @@ Shader "Monsters and Magic/VFX/Fire Orb"
             float ValueNoise(float2 p)
             {
                 float2 i = floor(p);
-                float2 f = frac(p);
-                float2 u = f * f * (3.0 - 2.0 * f);
-
-                float a = Hash22(i).x;
-                float b = Hash22(i + float2(1.0, 0.0)).x;
-                float c = Hash22(i + float2(0.0, 1.0)).x;
-                float d = Hash22(i + float2(1.0, 1.0)).x;
-
-                return lerp(lerp(a, b, u.x), lerp(c, d, u.x), u.y);
+                float4 corners = float4(Hash22(i).x, Hash22(i + float2(1.0, 0.0)).x,
+                                        Hash22(i + float2(0.0, 1.0)).x, Hash22(i + float2(1.0, 1.0)).x);
+                return VfxInterpolateValueNoise2D(frac(p), corners);
             }
 
             float Fbm(float2 p)

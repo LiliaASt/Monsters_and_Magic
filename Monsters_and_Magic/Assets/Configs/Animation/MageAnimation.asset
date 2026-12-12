@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15afbe0142464d5185abc6f86d3427cc, type: 3}
+  m_Name: MageAnimation
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteAnimationProfile
+  atlas: {fileID: 4343727234628468602, guid: 4eb9453648c168dc9b7d8ca5cb250be6, type: 2}
+  idleFps: 3
+  runFps: 16
+  castFps: 24
+  deathFps: 18
+  spellReleaseFrame: 6
+  spellReleaseOffset: {x: 0.701389, y: 0.642361}
+  runningCastWaists:
+  - {x: -0.0451388889, y: 0.371527778}
+  - {x: -0.0833333333, y: 0.371527778}
+  - {x: -0.100694444, y: 0.371527778}
+  - {x: -0.0659722222, y: 0.371527778}
+  - {x: -0.0729166667, y: 0.371527778}
+  - {x: -0.0833333333, y: 0.371527778}
+  - {x: -0.0694444444, y: 0.371527778}
+  runningSpellReleaseOffset: {x: 0.815972222, y: 0.270833333}

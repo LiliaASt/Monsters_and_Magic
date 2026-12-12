@@ -1,4 +1,6 @@
 using System;
+using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 /// <summary>
@@ -20,6 +22,9 @@ public class GameCatalog : ScriptableObject
 
         [Tooltip("XP orb dropped by enemies if their own prefab is unset.")]
         public XPOrb xpOrbPrefab;
+
+        [Tooltip("Ground warning material for enemies preparing an attack.")]
+        public Material enemyAttackWarningMaterial;
     }
 
     [Serializable]
@@ -46,6 +51,11 @@ public class GameCatalog : ScriptableObject
     [Header("Content")]
     public HeroConfig[] heroes = Array.Empty<HeroConfig>();
     public LocationConfig[] locations = Array.Empty<LocationConfig>();
+    public EnemyActor enemyTemplate;
+    public ResourceConfig[] resources = Array.Empty<ResourceConfig>();
+    public RunStatUpgrade[] runStatUpgrades = Array.Empty<RunStatUpgrade>();
+
+    public IEnumerable<HeroConfig> StartingHeroes => heroes.Where(hero => hero != null && hero.availableFromStart);
 
     [Header("Shared presentation")]
     public PresentationSettings presentation = new PresentationSettings();

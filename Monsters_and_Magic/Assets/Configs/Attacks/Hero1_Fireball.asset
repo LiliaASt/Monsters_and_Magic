@@ -13,28 +13,152 @@ MonoBehaviour:
   m_Name: Hero1_Fireball
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileAttackDefinition
   id: hero1_fireball
+  displayName: "Огненный шар"
+  damageType: 1
+  talents:
+  - id: fireball_wide
+    displayName: "Широкий взрыв"
+    description: "Радиус взрыва увеличивается на 25%."
+    icon: {fileID: 21300000, guid: 8f66eec7d60cec5869ed2fa1928db329, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 2
+    effect: 20
+    amount: 0.25
+  - id: fireball_ignite
+    displayName: "Вспышка горения"
+    description: "Один горящий враг на краю взрыва задевает цели за его пределами и наносит им 50% урона."
+    icon: {fileID: 21300000, guid: 8f66eec7d60cec5869ed2fa1928db329, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 2
+    effect: 21
+    amount: 0.5
+  - id: fireball_wide_follow
+    displayName: "Дальний жар"
+    description: "Широкий взрыв получает ещё 10% базового радиуса."
+    icon: {fileID: 21300000, guid: 8f66eec7d60cec5869ed2fa1928db329, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: fireball_wide
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 1
+    effect: 20
+    amount: 0.1
+    choiceGroup: fireball_wide_follow
+  - id: fireball_wide_tempo
+    displayName: "Частые вспышки"
+    description: "Огненный шар восстанавливается на 8% быстрее."
+    icon: {fileID: 21300000, guid: 8f66eec7d60cec5869ed2fa1928db329, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: fireball_wide
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 1
+    effect: 32
+    amount: 0.08
+    choiceGroup: fireball_wide_follow
+  - id: fireball_ignite_follow
+    displayName: "Жар вспышки"
+    description: "Вторичная вспышка добавляет ещё 18% от урона основного взрыва."
+    icon: {fileID: 21300000, guid: 8f66eec7d60cec5869ed2fa1928db329, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: fireball_ignite
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 1
+    effect: 21
+    amount: 0.18
+    choiceGroup: fireball_ignite_follow
+  - id: fireball_ignite_sustain
+    displayName: "Тлеющий жар"
+    description: "Горение от огненного шара длится на 16% дольше."
+    icon: {fileID: 21300000, guid: 8f66eec7d60cec5869ed2fa1928db329, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: fireball_ignite
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 1
+    effect: 33
+    amount: 0.16
+    choiceGroup: fireball_ignite_follow
+  - id: fireball_wide_mastery
+    displayName: "Частые взрывы"
+    description: "Скорость перезарядки огненного шара растёт на 9% за ранг."
+    icon: {fileID: 21300000, guid: 8f66eec7d60cec5869ed2fa1928db329, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 20
+    maxRank: 2
+    rarity: 1
+    effect: 32
+    amount: 0.09
+    prerequisiteChoiceGroup: fireball_wide_follow
+  - id: fireball_ignite_mastery
+    displayName: "Жар вспышки"
+    description: "Вторичная вспышка добавляет ещё 12% от урона основного взрыва."
+    icon: {fileID: 21300000, guid: 8f66eec7d60cec5869ed2fa1928db329, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 22
+    maxRank: 1
+    rarity: 1
+    effect: 21
+    amount: 0.12
+    prerequisiteChoiceGroup: fireball_ignite_follow
   ranks:
+  - damage: 8
+    range: 9
+    cooldown: 2.5
+    statusDurationMultiplier: 0.9
+    statusAmountMultiplier: 0.8
+    statusChanceBonus: 0
   - damage: 10
-    range: 14
-    cooldown: 1
+    range: 9
+    cooldown: 2.35
+    statusDurationMultiplier: 0.9
+    statusAmountMultiplier: 0.88
+    statusChanceBonus: 0.01
+  - damage: 12
+    range: 9
+    cooldown: 2.2
+    statusDurationMultiplier: 0.95
+    statusAmountMultiplier: 0.96
+    statusChanceBonus: 0.02
   - damage: 15
-    range: 14
-    cooldown: 0.9
-  - damage: 20
-    range: 14
-    cooldown: 0.8
-  - damage: 25
-    range: 14
-    cooldown: 0.7
-  - damage: 30
-    range: 14
-    cooldown: 0.6
+    range: 9
+    cooldown: 2.05
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1.04
+    statusChanceBonus: 0.03
+  - damage: 18
+    range: 9
+    cooldown: 1.9
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1.12
+    statusChanceBonus: 0.04
+  icon: {fileID: 21300000, guid: 8f66eec7d60cec5869ed2fa1928db329, type: 3}
+  statusOnHit: {fileID: 11400000, guid: 27d2a160d5b50cc3a90388e0f57d39e3, type: 2}
   prefab: {fileID: 1140000000000000000, guid: 17c27d04e7034c6bb1694d8dfc6e78b2, type: 3}
   motion: 0
-  impact: 3
+  impact: 2
   duration: 2.2
   speed: 4.5
-  maxDistance: 16
+  maxDistance: 9
   maxLateralOffset: 0.15
   speedOverLifetime:
     serializedVersion: 2
@@ -121,8 +245,7 @@ MonoBehaviour:
   returnAt: 0.5
   returnSpeed: 12
   maxHits: 1
-  explosionRadius: 2.2
-  pierceDamage: 8
-  explosionDamage: 10
+  explosionRadius: 1.75
+  pierceDamage: 0
   flightEffect: {fileID: 3322167979851603914, guid: 73f2b5ef2ed9bbe0a8e012b5dc00a421, type: 3}
   hitEffect: {fileID: 8786184433641865776, guid: e292737679c31bd1e87080453927b84d, type: 3}

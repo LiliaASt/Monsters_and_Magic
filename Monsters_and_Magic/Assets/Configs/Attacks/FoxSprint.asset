@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1b9b030980f4664ba81c359d532226a, type: 3}
+  m_Name: FoxSprint
+  m_EditorClassIdentifier: Assembly-CSharp::MovementAttackDefinition
+  id: fox_sprint
+  displayName: "Прямой рывок"
+  description: "Рывок сквозь врагов с толчком."
+  ranks:
+  - damage: 0
+    range: 7
+    cooldown: 4.4
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+  icon: {fileID: 21300000, guid: 882b604b55f24170b574446edaa59987, type: 3}
+  statusOnHit: {fileID: 0}
+  motion: 0
+  knockbackSpeed: 4.5
+  passThroughCreatures: 1
+  rushSpriteMaterial: {fileID: 2100000, guid: 7c7866fa9c345fa3981b59d836583fca, type: 2}
+  charge:
+    minRange: 0.9
+    maxRange: 7
+    anticipation: 0.5
+    duration: 1.55
+    speed: 11.5
+    recovery: 0.34
+    distance: 7.5
+    cooldown: 4.4
+    cooldownStagger: 1.65
+    warningHalfWidth: 1.2
+    warningMaterial: {fileID: 2100000, guid: 328c556bb2d95648eb2632828e5dbafc, type: 2}

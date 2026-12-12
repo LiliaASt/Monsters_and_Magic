@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6486be88abf39cdfdbd447392a76410c, type: 3}
+  m_Name: Enemy_Spider
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  displayName: "Паук"
+  dangerLevel: 2
+  description: "Преследует героя и кусает вблизи. Иногда убегает за край поля зрения и возвращается."
+  prefab: {fileID: 2967719575439786096, guid: da5a2f125c735d838c90a598bc6726f6, type: 3}
+  maxHealth: 5
+  moveSpeed: 3.1
+  movement: 7
+  preferredDistance: 0.5
+  leadSeconds: 0.6
+  sidestep:
+    enabled: 1
+    cooldownRange: {x: 4, y: 9}
+    speed: 7.4
+    offscreenPadding: 0.09
+  attacks:
+  - definition: {fileID: 11400000, guid: d2d63664055b556da73ebb7bb5aa4cac, type: 2}
+    rank: 1
+  xpReward: 2
+  xpOrbCountOverride: 1

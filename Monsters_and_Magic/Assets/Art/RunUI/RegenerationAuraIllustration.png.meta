@@ -1,0 +1,2340 @@
+fileFormatVersion: 2
+guid: a0ad19db21ee9542da0f9a9e5d0ad35b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8733854294510457260
+    second: RegenerationAuraIllustration_0
+  - first:
+      213: 6266184565794980032
+    second: RegenerationAuraIllustration_1
+  - first:
+      213: -7767016816296005496
+    second: RegenerationAuraIllustration_2
+  - first:
+      213: -8042688803286682418
+    second: RegenerationAuraIllustration_3
+  - first:
+      213: 8797154843180462583
+    second: RegenerationAuraIllustration_4
+  - first:
+      213: 8660828126391420167
+    second: RegenerationAuraIllustration_5
+  - first:
+      213: 3231691541133686684
+    second: RegenerationAuraIllustration_6
+  - first:
+      213: -1953355466161651108
+    second: RegenerationAuraIllustration_7
+  - first:
+      213: -1660123307443725445
+    second: RegenerationAuraIllustration_8
+  - first:
+      213: 1554491115361768024
+    second: RegenerationAuraIllustration_9
+  - first:
+      213: -1235444850155743971
+    second: RegenerationAuraIllustration_10
+  - first:
+      213: 9155058272625341147
+    second: RegenerationAuraIllustration_11
+  - first:
+      213: 6055093709349944410
+    second: RegenerationAuraIllustration_12
+  - first:
+      213: 3518691218002266934
+    second: RegenerationAuraIllustration_13
+  - first:
+      213: -6864442379735981971
+    second: RegenerationAuraIllustration_14
+  - first:
+      213: -3385514057411840400
+    second: RegenerationAuraIllustration_15
+  - first:
+      213: 7427052690229064144
+    second: RegenerationAuraIllustration_16
+  - first:
+      213: -4964651431283178214
+    second: RegenerationAuraIllustration_17
+  - first:
+      213: 869976562836292881
+    second: RegenerationAuraIllustration_18
+  - first:
+      213: -798801879770990198
+    second: RegenerationAuraIllustration_19
+  - first:
+      213: 5126975402498409391
+    second: RegenerationAuraIllustration_20
+  - first:
+      213: 2195254877367083025
+    second: RegenerationAuraIllustration_21
+  - first:
+      213: 1678653522512017458
+    second: RegenerationAuraIllustration_22
+  - first:
+      213: 6422723274227201046
+    second: RegenerationAuraIllustration_23
+  - first:
+      213: 2164309000754479436
+    second: RegenerationAuraIllustration_24
+  - first:
+      213: 6476591762422181864
+    second: RegenerationAuraIllustration_25
+  - first:
+      213: -8774431742065319072
+    second: RegenerationAuraIllustration_26
+  - first:
+      213: -6271427979620819761
+    second: RegenerationAuraIllustration_27
+  - first:
+      213: -8052596580925986124
+    second: RegenerationAuraIllustration_28
+  - first:
+      213: -5064335367341061204
+    second: RegenerationAuraIllustration_29
+  - first:
+      213: -4054697201826832410
+    second: RegenerationAuraIllustration_30
+  - first:
+      213: -8662633170850381212
+    second: RegenerationAuraIllustration_31
+  - first:
+      213: 8540694934022787606
+    second: RegenerationAuraIllustration_32
+  - first:
+      213: -138835202592789599
+    second: RegenerationAuraIllustration_33
+  - first:
+      213: 1957874072108655481
+    second: RegenerationAuraIllustration_34
+  - first:
+      213: 2057942464701667841
+    second: RegenerationAuraIllustration_35
+  - first:
+      213: -7235382031282712209
+    second: RegenerationAuraIllustration_36
+  - first:
+      213: 2313365510748995475
+    second: RegenerationAuraIllustration_37
+  - first:
+      213: -668040028088291
+    second: RegenerationAuraIllustration_38
+  - first:
+      213: 603270725173250113
+    second: RegenerationAuraIllustration_39
+  - first:
+      213: -7630642464113970326
+    second: RegenerationAuraIllustration_40
+  - first:
+      213: -4939035567577148109
+    second: RegenerationAuraIllustration_41
+  - first:
+      213: -8118357474259189553
+    second: RegenerationAuraIllustration_42
+  - first:
+      213: -3691009170044387891
+    second: RegenerationAuraIllustration_43
+  - first:
+      213: 5307666718668334466
+    second: RegenerationAuraIllustration_44
+  - first:
+      213: 6710769489018796857
+    second: RegenerationAuraIllustration_45
+  - first:
+      213: 7263446984466176480
+    second: RegenerationAuraIllustration_46
+  - first:
+      213: 5357976602574374209
+    second: RegenerationAuraIllustration_47
+  - first:
+      213: -8193809000181348936
+    second: RegenerationAuraIllustration_48
+  - first:
+      213: 3298441539505793743
+    second: RegenerationAuraIllustration_49
+  - first:
+      213: -2530444652307446939
+    second: RegenerationAuraIllustration_50
+  - first:
+      213: -4253845324951584925
+    second: RegenerationAuraIllustration_51
+  - first:
+      213: 5978757698511729069
+    second: RegenerationAuraIllustration_52
+  - first:
+      213: 5181080064495900823
+    second: RegenerationAuraIllustration_53
+  - first:
+      213: -3785992555931868284
+    second: RegenerationAuraIllustration_54
+  - first:
+      213: -7780081445803367550
+    second: RegenerationAuraIllustration_55
+  - first:
+      213: -3250628389690743507
+    second: RegenerationAuraIllustration_56
+  - first:
+      213: 7284431480898096202
+    second: RegenerationAuraIllustration_57
+  - first:
+      213: 2592953623512424705
+    second: RegenerationAuraIllustration_58
+  - first:
+      213: -8800236808063628795
+    second: RegenerationAuraIllustration_59
+  - first:
+      213: 8545523117719661218
+    second: RegenerationAuraIllustration_60
+  - first:
+      213: -7840570122612037271
+    second: RegenerationAuraIllustration_61
+  - first:
+      213: 1647979356076807867
+    second: RegenerationAuraIllustration_62
+  - first:
+      213: -2303246397263135634
+    second: RegenerationAuraIllustration_63
+  - first:
+      213: -5349208515018462433
+    second: RegenerationAuraIllustration_64
+  - first:
+      213: 5109578093252697450
+    second: RegenerationAuraIllustration_65
+  - first:
+      213: 7425439261212824659
+    second: RegenerationAuraIllustration_66
+  - first:
+      213: 8281666568620364663
+    second: RegenerationAuraIllustration_67
+  - first:
+      213: -1350063828144296644
+    second: RegenerationAuraIllustration_68
+  - first:
+      213: 4770875692767697564
+    second: RegenerationAuraIllustration_69
+  - first:
+      213: -1541477582488636432
+    second: RegenerationAuraIllustration_70
+  - first:
+      213: -3753479953226857831
+    second: RegenerationAuraIllustration_71
+  - first:
+      213: 7826923765300396244
+    second: RegenerationAuraIllustration_72
+  - first:
+      213: 1523641330309289515
+    second: RegenerationAuraIllustration_73
+  - first:
+      213: -561051270751495634
+    second: RegenerationAuraIllustration_74
+  - first:
+      213: -4740567715825846963
+    second: RegenerationAuraIllustration_75
+  - first:
+      213: -4284042293264006176
+    second: RegenerationAuraIllustration_76
+  - first:
+      213: -4556504909460659827
+    second: RegenerationAuraIllustration_77
+  - first:
+      213: -1582040644778283468
+    second: RegenerationAuraIllustration_78
+  - first:
+      213: -4801068843201225201
+    second: RegenerationAuraIllustration_79
+  - first:
+      213: -4879174779501280863
+    second: RegenerationAuraIllustration_80
+  - first:
+      213: 2019603285877157051
+    second: RegenerationAuraIllustration_81
+  - first:
+      213: -7311594107050036340
+    second: RegenerationAuraIllustration_82
+  - first:
+      213: -2218662844837498099
+    second: RegenerationAuraIllustration_83
+  - first:
+      213: 6036989887873773295
+    second: RegenerationAuraIllustration_84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 256
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1241
+        height: 1235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1d058f432e43970800000000000000
+      internalID: 8733854294510457260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_1
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 1233
+        width: 47
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0ce35b9a5f5f650800000000000000
+      internalID: 6266184565794980032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_2
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1233
+        width: 35
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880f0346b53063490800000000000000
+      internalID: -7767016816296005496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_3
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 1241
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4f5193521a26090800000000000000
+      internalID: -8042688803286682418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_4
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 1221
+        width: 43
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1f0e578b5c51a70800000000000000
+      internalID: 8797154843180462583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_5
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 1218
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705c54e3b41713870800000000000000
+      internalID: 8660828126391420167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_6
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 1179
+        width: 56
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9778ec955649dc20800000000000000
+      internalID: 3231691541133686684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_7
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1212
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c520e578d8944e4e0800000000000000
+      internalID: -1953355466161651108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_8
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 1188
+        width: 44
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b5878c5ae06f8e0800000000000000
+      internalID: -1660123307443725445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_9
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 1209
+        width: 80
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85293a1fe69a29510800000000000000
+      internalID: 1554491115361768024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 933
+        width: 63
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1591e65471dadee0800000000000000
+      internalID: -1235444850155743971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_11
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 951
+        width: 104
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd2b5dd4efc4d0f70800000000000000
+      internalID: 9155058272625341147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_12
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 948
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5c718bb5a3080450800000000000000
+      internalID: 6055093709349944410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_13
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 885
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63bcf4b1507e4d030800000000000000
+      internalID: 3518691218002266934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_14
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 897
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6023b6660a9cb0a0800000000000000
+      internalID: -6864442379735981971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_15
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 887
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07630e9e6ec3401d0800000000000000
+      internalID: -3385514057411840400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_16
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 867
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d176315211321760800000000000000
+      internalID: 7427052690229064144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_17
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 825
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a154bbcb3d30a1bb0800000000000000
+      internalID: -4964651431283178214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_18
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 859
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 115c5c61317c21c00800000000000000
+      internalID: 869976562836292881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_19
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 818
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89f55e2ce51ae4f0800000000000000
+      internalID: -798801879770990198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_20
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 833
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa34516f6fca62740800000000000000
+      internalID: 5126975402498409391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_21
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 801
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110a8e41eac177e10800000000000000
+      internalID: 2195254877367083025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_22
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 805
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238794e1c76cb4710800000000000000
+      internalID: 1678653522512017458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_23
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 801
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61432f2f9c8122950800000000000000
+      internalID: 6422723274227201046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_24
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 803
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41c626b19b290e10800000000000000
+      internalID: 2164309000754479436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_25
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 777
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef256ab4e971e950800000000000000
+      internalID: 6476591762422181864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_26
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 739
+        width: 26
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063e84cc1d4fa3680800000000000000
+      internalID: -8774431742065319072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_27
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 770
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc5140ea7967f8a0800000000000000
+      internalID: -6271427979620819761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_28
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 759
+        width: 30
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4baa16af21e6f3090800000000000000
+      internalID: -8052596580925986124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_29
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 755
+        width: 80
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab403eb0ddd7b9b0800000000000000
+      internalID: -5064335367341061204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_30
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 754
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ef575da062dab7c0800000000000000
+      internalID: -4054697201826832410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_31
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 744
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46282f7170528c780800000000000000
+      internalID: -8662633170850381212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_32
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 742
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612186dbac4a68670800000000000000
+      internalID: 8540694934022787606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_33
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 738
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab232b6e12c21ef0800000000000000
+      internalID: -138835202592789599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_34
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 726
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973ebf66814cb2b10800000000000000
+      internalID: 1957874072108655481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_35
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 718
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a1cb8a4c74f8c10800000000000000
+      internalID: 2057942464701667841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_36
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 714
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6156239062c69b90800000000000000
+      internalID: -7235382031282712209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_37
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 688
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f75dfdca9ba1020800000000000000
+      internalID: 2313365510748995475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_38
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 688
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d181e6fcb60adfff0800000000000000
+      internalID: -668040028088291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_39
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 644
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148085d378f3f5800800000000000000
+      internalID: 603270725173250113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_40
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 594
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63b9769b138a1690800000000000000
+      internalID: -7630642464113970326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_41
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 572
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3355b85c155057bb0800000000000000
+      internalID: -4939035567577148109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_42
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 487
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0c42bd3ecc55f80800000000000000
+      internalID: -8118357474259189553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_43
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 469
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd7bc437b6e6ccc0800000000000000
+      internalID: -3691009170044387891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_44
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 449
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 285a36862ce98a940800000000000000
+      internalID: 5307666718668334466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_45
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 457
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93bbe7a8b41712d50800000000000000
+      internalID: 6710769489018796857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_46
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 441
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e91df98c82fcc460800000000000000
+      internalID: 7263446984466176480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_47
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 411
+        width: 7
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 145cc4f055b5b5a40800000000000000
+      internalID: 5357976602574374209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_48
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 411
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5cac2802eb94e80800000000000000
+      internalID: -8193809000181348936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_49
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 387
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcaa2a2ba1b66cd20800000000000000
+      internalID: 3298441539505793743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_50
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 391
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5638d6fdefd02ecd0800000000000000
+      internalID: -2530444652307446939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_51
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 382
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ffdccf63e47f4c0800000000000000
+      internalID: -4253845324951584925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_52
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 357
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da17ce13370d8f250800000000000000
+      internalID: 5978757698511729069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_53
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 371
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798d22d3ed4e6e740800000000000000
+      internalID: 5181080064495900823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_54
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 262
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483686554d3757bc0800000000000000
+      internalID: -3785992555931868284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_55
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 136
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283684b4529970490800000000000000
+      internalID: -7780081445803367550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_56
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 122
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d25eeafb3b273e2d0800000000000000
+      internalID: -3250628389690743507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_57
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 136
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c8a9956df771560800000000000000
+      internalID: 7284431480898096202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_58
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 126
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101258025950cf320800000000000000
+      internalID: 2592953623512424705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_59
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 93
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50acc0caf374fd580800000000000000
+      internalID: -8800236808063628795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_60
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 119
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aaa19bdffbc79670800000000000000
+      internalID: 8545523117719661218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_61
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 109
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9692b2db303b03390800000000000000
+      internalID: -7840570122612037271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_62
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 111
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb692243e7cced610800000000000000
+      internalID: 1647979356076807867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_63
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 87
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6cbee4da993900e0800000000000000
+      internalID: -2303246397263135634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_64
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 99
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b64d8623bc3c5b0800000000000000
+      internalID: -5349208515018462433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_65
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6dd170443ed8e640800000000000000
+      internalID: 5109578093252697450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_66
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 75
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35454d99aa57c0760800000000000000
+      internalID: 7425439261212824659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_67
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 53
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77358d2bdd36ee270800000000000000
+      internalID: 8281666568620364663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_68
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 79
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3dea5be91c934de0800000000000000
+      internalID: -1350063828144296644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_69
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 48
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ad6f65a2e853240800000000000000
+      internalID: 4770875692767697564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_70
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 79
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3798a4e429b9ae0800000000000000
+      internalID: -1541477582488636432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_71
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 67
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9920d5c8ed5f8ebc0800000000000000
+      internalID: -3753479953226857831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_72
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 65
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d00bca12b1de9c60800000000000000
+      internalID: 7826923765300396244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_73
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 53
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b265032a7bf052510800000000000000
+      internalID: 1523641330309289515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_74
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 47
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a531287deb638f0800000000000000
+      internalID: -561051270751495634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_75
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 13
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45f38077ce163eb0800000000000000
+      internalID: -4740567715825846963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_76
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 39
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3cf3b6b360c84c0800000000000000
+      internalID: -4284042293264006176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_77
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 63
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81264e1dea04c0c0800000000000000
+      internalID: -4556504909460659827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_78
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 37
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ea2c36a667b0ae0800000000000000
+      internalID: -1582040644778283468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_79
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 47
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0e9bc2035d2f5db0800000000000000
+      internalID: -4801068843201225201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_80
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 15
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a108c69360b94cb0800000000000000
+      internalID: -4879174779501280863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_81
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 16
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbc6be9fc72170c10800000000000000
+      internalID: 2019603285877157051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_82
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 12
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c83717be5eff78a90800000000000000
+      internalID: -7311594107050036340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_83
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 17
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d037a19c5e9b531e0800000000000000
+      internalID: -2218662844837498099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RegenerationAuraIllustration_84
+      rect:
+        serializedVersion: 2
+        x: 701
+        y: 0
+        width: 56
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee67535152b7c350800000000000000
+      internalID: 6036989887873773295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RegenerationAuraIllustration_0: 8733854294510457260
+      RegenerationAuraIllustration_1: 6266184565794980032
+      RegenerationAuraIllustration_10: -1235444850155743971
+      RegenerationAuraIllustration_11: 9155058272625341147
+      RegenerationAuraIllustration_12: 6055093709349944410
+      RegenerationAuraIllustration_13: 3518691218002266934
+      RegenerationAuraIllustration_14: -6864442379735981971
+      RegenerationAuraIllustration_15: -3385514057411840400
+      RegenerationAuraIllustration_16: 7427052690229064144
+      RegenerationAuraIllustration_17: -4964651431283178214
+      RegenerationAuraIllustration_18: 869976562836292881
+      RegenerationAuraIllustration_19: -798801879770990198
+      RegenerationAuraIllustration_2: -7767016816296005496
+      RegenerationAuraIllustration_20: 5126975402498409391
+      RegenerationAuraIllustration_21: 2195254877367083025
+      RegenerationAuraIllustration_22: 1678653522512017458
+      RegenerationAuraIllustration_23: 6422723274227201046
+      RegenerationAuraIllustration_24: 2164309000754479436
+      RegenerationAuraIllustration_25: 6476591762422181864
+      RegenerationAuraIllustration_26: -8774431742065319072
+      RegenerationAuraIllustration_27: -6271427979620819761
+      RegenerationAuraIllustration_28: -8052596580925986124
+      RegenerationAuraIllustration_29: -5064335367341061204
+      RegenerationAuraIllustration_3: -8042688803286682418
+      RegenerationAuraIllustration_30: -4054697201826832410
+      RegenerationAuraIllustration_31: -8662633170850381212
+      RegenerationAuraIllustration_32: 8540694934022787606
+      RegenerationAuraIllustration_33: -138835202592789599
+      RegenerationAuraIllustration_34: 1957874072108655481
+      RegenerationAuraIllustration_35: 2057942464701667841
+      RegenerationAuraIllustration_36: -7235382031282712209
+      RegenerationAuraIllustration_37: 2313365510748995475
+      RegenerationAuraIllustration_38: -668040028088291
+      RegenerationAuraIllustration_39: 603270725173250113
+      RegenerationAuraIllustration_4: 8797154843180462583
+      RegenerationAuraIllustration_40: -7630642464113970326
+      RegenerationAuraIllustration_41: -4939035567577148109
+      RegenerationAuraIllustration_42: -8118357474259189553
+      RegenerationAuraIllustration_43: -3691009170044387891
+      RegenerationAuraIllustration_44: 5307666718668334466
+      RegenerationAuraIllustration_45: 6710769489018796857
+      RegenerationAuraIllustration_46: 7263446984466176480
+      RegenerationAuraIllustration_47: 5357976602574374209
+      RegenerationAuraIllustration_48: -8193809000181348936
+      RegenerationAuraIllustration_49: 3298441539505793743
+      RegenerationAuraIllustration_5: 8660828126391420167
+      RegenerationAuraIllustration_50: -2530444652307446939
+      RegenerationAuraIllustration_51: -4253845324951584925
+      RegenerationAuraIllustration_52: 5978757698511729069
+      RegenerationAuraIllustration_53: 5181080064495900823
+      RegenerationAuraIllustration_54: -3785992555931868284
+      RegenerationAuraIllustration_55: -7780081445803367550
+      RegenerationAuraIllustration_56: -3250628389690743507
+      RegenerationAuraIllustration_57: 7284431480898096202
+      RegenerationAuraIllustration_58: 2592953623512424705
+      RegenerationAuraIllustration_59: -8800236808063628795
+      RegenerationAuraIllustration_6: 3231691541133686684
+      RegenerationAuraIllustration_60: 8545523117719661218
+      RegenerationAuraIllustration_61: -7840570122612037271
+      RegenerationAuraIllustration_62: 1647979356076807867
+      RegenerationAuraIllustration_63: -2303246397263135634
+      RegenerationAuraIllustration_64: -5349208515018462433
+      RegenerationAuraIllustration_65: 5109578093252697450
+      RegenerationAuraIllustration_66: 7425439261212824659
+      RegenerationAuraIllustration_67: 8281666568620364663
+      RegenerationAuraIllustration_68: -1350063828144296644
+      RegenerationAuraIllustration_69: 4770875692767697564
+      RegenerationAuraIllustration_7: -1953355466161651108
+      RegenerationAuraIllustration_70: -1541477582488636432
+      RegenerationAuraIllustration_71: -3753479953226857831
+      RegenerationAuraIllustration_72: 7826923765300396244
+      RegenerationAuraIllustration_73: 1523641330309289515
+      RegenerationAuraIllustration_74: -561051270751495634
+      RegenerationAuraIllustration_75: -4740567715825846963
+      RegenerationAuraIllustration_76: -4284042293264006176
+      RegenerationAuraIllustration_77: -4556504909460659827
+      RegenerationAuraIllustration_78: -1582040644778283468
+      RegenerationAuraIllustration_79: -4801068843201225201
+      RegenerationAuraIllustration_8: -1660123307443725445
+      RegenerationAuraIllustration_80: -4879174779501280863
+      RegenerationAuraIllustration_81: 2019603285877157051
+      RegenerationAuraIllustration_82: -7311594107050036340
+      RegenerationAuraIllustration_83: -2218662844837498099
+      RegenerationAuraIllustration_84: 6036989887873773295
+      RegenerationAuraIllustration_9: 1554491115361768024
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

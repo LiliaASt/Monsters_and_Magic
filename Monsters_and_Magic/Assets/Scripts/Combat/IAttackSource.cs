@@ -7,3 +7,9 @@ public interface IAttackSource : IDamageable
     Health TargetHealth { get; }
     float DistanceToTarget { get; }
 }
+
+public interface ICastPresentation
+{
+    float GetReleaseDelay(float cooldown = float.PositiveInfinity);
+    Vector3 Release(Vector3 fallback);
+}

@@ -361,6 +361,28 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: tavern_portrait
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 908
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a519370cce1fe886becc86532d69c5b
+      internalID: 794531194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
@@ -393,6 +415,7 @@ TextureImporter:
       run_0: -1882347247711912902
       run_1: 7439426567979852956
       run_2: -2673560216460186399
+      tavern_portrait: 794531194
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

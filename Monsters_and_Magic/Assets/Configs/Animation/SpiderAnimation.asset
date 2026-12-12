@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15afbe0142464d5185abc6f86d3427cc, type: 3}
+  m_Name: SpiderAnimation
+  m_EditorClassIdentifier: Assembly-CSharp::SpriteAnimationProfile
+  idle:
+  - {fileID: -5968408157002310678, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  move:
+  - {fileID: -5968408157002310678, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: -3895185023105870815, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: 5642359832809854091, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: -1650555313166787556, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: 8628657403349127672, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: 6051542598135863729, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: 3669480487849252733, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: 7273308325860890345, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: -7498617142595726490, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: 5225181805698243401, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  windup:
+  - {fileID: 4598100369349106918, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: 9053113768968082384, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: 7869247078557700596, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  release:
+  - {fileID: 1181389955438695218, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  death:
+  - {fileID: 880058527927457802, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: 875221962664203483, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: 2266105135835601576, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: 7626957543436408643, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: -5023068529487814928, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: 6909828960291477253, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  - {fileID: 6499409145891345036, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  runFps: 12
+  castFps: 8
+  deathFps: 12

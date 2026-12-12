@@ -14,10 +14,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PeriodicWaveModifier
   firstWave: 5
   interval: 5
-  durationMultiplier: 1.15
+  durationMultiplier: 1
   spawnIntervalMultiplier: 1
   enemyCountMultiplier: 1.15
-  maxAliveMultiplier: 1.1
+  maxAliveMultiplier: 1
   groupChanceBonus: 0.1
   forcedGroups:
   - {fileID: 11400000, guid: 3b3d4233f51447dbbfee3a86347af3c8, type: 2}

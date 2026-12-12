@@ -1,3 +1,5 @@
+using System;
+
 public abstract class StageGoal
 {
     public abstract bool Reached(float elapsed, int kills);
@@ -12,6 +14,8 @@ public class KillGoal : StageGoal
     {
         this.quota = quota;
     }
+
+    public int Remaining(int kills) => (int)Math.Clamp((long)quota - kills, 0L, int.MaxValue);
 
     public override bool Reached(float elapsed, int kills)
     {
@@ -29,6 +33,8 @@ public class SurviveGoal : StageGoal
     {
         this.duration = duration;
     }
+
+    public float Remaining(float elapsed) => Math.Max(0f, duration - elapsed);
 
     public override bool Reached(float elapsed, int kills)
     {

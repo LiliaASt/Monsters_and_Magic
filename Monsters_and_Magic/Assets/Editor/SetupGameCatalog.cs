@@ -1,118 +1,125 @@
+using System;
 using System.IO;
 using System.Linq;
 using UnityEditor;
 using UnityEngine;
+using Object = UnityEngine.Object;
 
-/// <summary>
-/// Builds the central GameCatalog in Resources from the existing content
-/// (heroes, locations, presentation defaults) and offers a one-click
-/// "create new enemy" wizard. Idempotent.
-/// </summary>
 public static class SetupGameCatalog
 {
+    private const string CatalogPath = "Assets/Resources/GameCatalog.asset";
+
     [MenuItem("Tools/Monsters and Magic/Setup Game Catalog")]
     public static void Setup()
     {
         EnsureFolder("Assets/Resources");
-
-        GameCatalog catalog = AssetDatabase.LoadAssetAtPath<GameCatalog>(
-            "Assets/Resources/GameCatalog.asset");
-
+        GameCatalog catalog = GameCatalog.Load();
         if (catalog == null)
         {
             catalog = ScriptableObject.CreateInstance<GameCatalog>();
-            AssetDatabase.CreateAsset(catalog, "Assets/Resources/GameCatalog.asset");
+            AssetDatabase.CreateAsset(catalog, CatalogPath);
         }
 
-        catalog.heroes = AssetDatabase.FindAssets("t:HeroConfig")
-            .Select(AssetDatabase.GUIDToAssetPath)
-            .Select(AssetDatabase.LoadAssetAtPath<HeroConfig>)
-            .Where(hero => hero != null)
-            .ToArray();
+        if (catalog.enemyTemplate == null)
+            catalog.enemyTemplate = AssetDatabase.LoadAssetAtPath<EnemyActor>("Assets/Prefabs/Entities/Grunt.prefab");
+        if (catalog.presentation.shadowSprite == null)
+            catalog.presentation.shadowSprite = AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Art/Props/ShadowBlob.png");
+        if (catalog.presentation.xpOrbPrefab == null)
+            catalog.presentation.xpOrbPrefab = AssetDatabase.LoadAssetAtPath<XPOrb>("Assets/Prefabs/World/XPOrb.prefab");
 
-        // One location per existing stage: reuse its wave rules and the
-        // shared meadow map for now.
-        MapConfig map = AssetDatabase.LoadAssetAtPath<MapConfig>(
-            "Assets/Configs/World/DefaultMapConfig.asset");
-        var locations = new System.Collections.Generic.List<LocationConfig>();
-
-        foreach (string path in AssetDatabase.FindAssets("t:StageConfig"))
+        var locations = catalog.locations.Where(location => location != null).Distinct().ToList();
+        var defaultMap = AssetDatabase.LoadAssetAtPath<MapConfig>("Assets/Configs/World/DefaultMapConfig.asset");
+        foreach (string guid in AssetDatabase.FindAssets("t:StageConfig", new[] { "Assets/Configs" }))
         {
-            StageConfig stage = AssetDatabase.LoadAssetAtPath<StageConfig>(
-                AssetDatabase.GUIDToAssetPath(path));
-
+            string path = AssetDatabase.GUIDToAssetPath(guid);
+            var stage = AssetDatabase.LoadAssetAtPath<StageConfig>(path);
             if (stage == null)
                 continue;
 
-            string locationPath = Path.GetDirectoryName(path)
-                is string dir && !string.IsNullOrEmpty(dir) ? dir : "Assets/Configs";
-            locationPath = locationPath
-                + "/" + stage.name + "Location.asset";
-            LocationConfig location = AssetDatabase.LoadAssetAtPath<LocationConfig>(locationPath);
-
-            if (location == null)
+            if (stage.location == null && stage.waveRules != null)
             {
-                location = ScriptableObject.CreateInstance<LocationConfig>();
-                AssetDatabase.CreateAsset(location, locationPath);
+                string locationPath = Path.ChangeExtension(path, null) + "Location.asset";
+                LocationConfig location = AssetDatabase.LoadAssetAtPath<LocationConfig>(locationPath);
+                if (location == null)
+                {
+                    location = ScriptableObject.CreateInstance<LocationConfig>();
+                    location.locationName = stage.name;
+                    location.map = defaultMap;
+                    location.waves = stage.waveRules;
+                    AssetDatabase.CreateAsset(location, locationPath);
+                }
+
+                stage.location = location;
+                EditorUtility.SetDirty(stage);
             }
 
-            location.locationName = stage.name;
-            location.map = map;
-            location.waves = stage.waveRules;
-            stage.location = location;
-            EditorUtility.SetDirty(stage);
-            EditorUtility.SetDirty(location);
-            locations.Add(location);
+            if (stage.location != null && !locations.Contains(stage.location))
+                locations.Add(stage.location);
         }
 
         catalog.locations = locations.ToArray();
-        catalog.presentation.shadowSprite = AssetDatabase.LoadAssetAtPath<Sprite>(
-            "Assets/Art/Props/ShadowBlob.png");
-        catalog.presentation.shadowScale = 0.32f;
-        catalog.presentation.xpOrbPrefab = AssetDatabase.LoadAssetAtPath<XPOrb>(
-            "Assets/Prefabs/World/XPOrb.prefab");
         EditorUtility.SetDirty(catalog);
-
         AssetDatabase.SaveAssets();
-        AssetDatabase.Refresh();
-        Debug.Log("Game catalog ready: " + catalog.heroes.Length + " heroes, "
-                  + catalog.locations.Length + " locations.");
+        Debug.Log($"Game catalog ready: {catalog.heroes.Length} heroes, {catalog.locations.Length} locations.", catalog);
     }
 
     [MenuItem("Assets/Create/Monsters and Magic/New Enemy")]
     public static void CreateEnemy()
     {
-        string folder = AssetDatabase.GetAssetPath(Selection.activeObject);
+        EnemyActor template = GameCatalog.Load()?.enemyTemplate;
+        if (template == null || template.transform.parent != null || !PrefabUtility.IsPartOfPrefabAsset(template.gameObject))
+        {
+            Debug.LogError("Assign the root EnemyActor of a working prefab to GameCatalog.enemyTemplate.");
+            return;
+        }
 
-        if (string.IsNullOrEmpty(folder))
-            folder = "Assets/Configs";
+        var templateData = new SerializedObject(template);
+        if (templateData.FindProperty("enemies").objectReferenceValue == null ||
+            templateData.FindProperty("healthBar").objectReferenceValue == null)
+        {
+            Debug.LogError("The enemy template needs the shared enemy set and a health bar.", template);
+            return;
+        }
 
-        if (!AssetDatabase.IsValidFolder(folder))
-            folder = Path.GetDirectoryName(folder).Replace('\\', '/');
-
+        string selectedPath = AssetDatabase.GetAssetPath(Selection.activeObject);
+        string folder = string.IsNullOrEmpty(selectedPath) ? "Assets/Configs" :
+            AssetDatabase.IsValidFolder(selectedPath) ? selectedPath : Path.GetDirectoryName(selectedPath);
+        folder = folder.Replace('\\', '/');
         string configPath = AssetDatabase.GenerateUniqueAssetPath(folder + "/NewEnemy.asset");
-        EnemyConfig config = ScriptableObject.CreateInstance<EnemyConfig>();
-        AssetDatabase.CreateAsset(config, configPath);
-
-        GameObject root = new GameObject("NewEnemy");
-        root.AddComponent<Rigidbody2D>();
-        root.AddComponent<CircleCollider2D>();
-        SpriteRenderer sprite = root.AddComponent<SpriteRenderer>();
-        sprite.sprite = AssetDatabase.LoadAssetAtPath<Sprite>(
-            "Assets/Art/Props/ShadowBlob.png"); // placeholder, replace in inspector
-        root.AddComponent<EnemyActor>();
-        root.AddComponent<PaperCharacterPresentation>();
-
         string prefabPath = AssetDatabase.GenerateUniqueAssetPath(folder + "/NewEnemy.prefab");
-        GameObject prefab = PrefabUtility.SaveAsPrefabAsset(root, prefabPath);
-        Object.DestroyImmediate(root);
 
-        config.prefab = prefab.GetComponent<EnemyActor>();
-        EditorUtility.SetDirty(config);
+        GameObject instance = null;
+        EnemyConfig config = null;
+        try
+        {
+            instance = (GameObject)PrefabUtility.InstantiatePrefab(template.gameObject);
+            instance.name = Path.GetFileNameWithoutExtension(prefabPath);
+            GameObject prefab = PrefabUtility.SaveAsPrefabAsset(instance, prefabPath, out bool prefabSaved);
+            if (!prefabSaved || prefab == null || PrefabUtility.GetPrefabAssetType(prefab) != PrefabAssetType.Variant)
+                throw new InvalidOperationException($"Could not create an enemy variant at {prefabPath}.");
 
-        Selection.activeObject = config;
-        Debug.Log("New enemy created: " + configPath
-                  + " - assign a sprite and stats, everything else is automatic.");
+            config = ScriptableObject.CreateInstance<EnemyConfig>();
+            config.prefab = prefab.GetComponent<EnemyActor>();
+            AssetDatabase.CreateAsset(config, configPath);
+            if (!AssetDatabase.Contains(config))
+                throw new InvalidOperationException($"Could not create the enemy config at {configPath}.");
+
+            Selection.activeObject = config;
+            Debug.Log($"Created an enemy config and prefab variant in {folder}.", config);
+        }
+        catch
+        {
+            AssetDatabase.DeleteAsset(configPath);
+            AssetDatabase.DeleteAsset(prefabPath);
+            if (config != null && !AssetDatabase.Contains(config))
+                Object.DestroyImmediate(config);
+            throw;
+        }
+        finally
+        {
+            if (instance != null)
+                Object.DestroyImmediate(instance);
+        }
     }
 
     private static void EnsureFolder(string path)
@@ -121,11 +128,6 @@ public static class SetupGameCatalog
             return;
 
         string parent = Path.GetDirectoryName(path).Replace('\\', '/');
-        string leaf = Path.GetFileName(path);
-
-        if (!string.IsNullOrEmpty(parent) && !AssetDatabase.IsValidFolder(parent))
-            EnsureFolder(parent);
-
-        AssetDatabase.CreateFolder(parent, leaf);
+        AssetDatabase.CreateFolder(parent, Path.GetFileName(path));
     }
 }

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1b9b030980f4664ba81c359d532226a, type: 3}
+  m_Name: SpiderFlank
+  m_EditorClassIdentifier: Assembly-CSharp::MovementAttackDefinition
+  id: spider_flank
+  displayName: "Боковой манёвр"
+  description: "Уходит в сторону и возвращается к цели."
+  ranks:
+  - damage: 0
+    range: 8
+    cooldown: 6.5
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+  icon: {fileID: 21300000, guid: 5f712bf6cd8f4ae6a822a78a7b27c0c6, type: 3}
+  statusOnHit: {fileID: 0}
+  motion: 2
+  sidestep:
+    enabled: 1
+    cooldownRange: {x: 4, y: 9}
+    speed: 7.4
+    offscreenPadding: 0.09

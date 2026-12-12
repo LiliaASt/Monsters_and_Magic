@@ -1,0 +1,1508 @@
+fileFormatVersion: 2
+guid: e043952bf87c3155998409fb8e35aaa9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3068981555437689170
+    second: MiddleRuins_0
+  - first:
+      213: -348153235946710835
+    second: MiddleRuins_1
+  - first:
+      213: 7898398934675976502
+    second: MiddleRuins_2
+  - first:
+      213: -4321898346323963244
+    second: MiddleRuins_3
+  - first:
+      213: -1091560992166504971
+    second: MiddleRuins_4
+  - first:
+      213: -3137209592020969183
+    second: MiddleRuins_5
+  - first:
+      213: -8486204385017629635
+    second: MiddleRuins_6
+  - first:
+      213: -1244265516861493754
+    second: MiddleRuins_7
+  - first:
+      213: -8558445786650363250
+    second: MiddleRuins_8
+  - first:
+      213: -609709051012661187
+    second: MiddleRuins_9
+  - first:
+      213: 3316719465436708462
+    second: MiddleRuins_10
+  - first:
+      213: 8441038289565880598
+    second: MiddleRuins_11
+  - first:
+      213: -7923657385685382650
+    second: MiddleRuins_12
+  - first:
+      213: 6498943279514868235
+    second: MiddleRuins_13
+  - first:
+      213: 4560942954728148066
+    second: MiddleRuins_14
+  - first:
+      213: 692421151702601988
+    second: MiddleRuins_15
+  - first:
+      213: -3151019945417447932
+    second: MiddleRuins_16
+  - first:
+      213: 4820281723536290502
+    second: MiddleRuins_17
+  - first:
+      213: 4307223318049054190
+    second: MiddleRuins_18
+  - first:
+      213: 2504706557219754216
+    second: MiddleRuins_19
+  - first:
+      213: -7579233332804086308
+    second: MiddleRuins_20
+  - first:
+      213: -199201798908257684
+    second: MiddleRuins_21
+  - first:
+      213: -6286143299383968783
+    second: MiddleRuins_22
+  - first:
+      213: 6839351560289467197
+    second: MiddleRuins_23
+  - first:
+      213: -8297319187939024124
+    second: MiddleRuins_24
+  - first:
+      213: -7101466582009911682
+    second: MiddleRuins_25
+  - first:
+      213: 8738783684906322366
+    second: MiddleRuins_26
+  - first:
+      213: -4547230086971404278
+    second: MiddleRuins_27
+  - first:
+      213: -5656090939165307476
+    second: MiddleRuins_28
+  - first:
+      213: -7332326398884575149
+    second: MiddleRuins_29
+  - first:
+      213: -96221538668359
+    second: MiddleRuins_30
+  - first:
+      213: -7567668848069771642
+    second: MiddleRuins_31
+  - first:
+      213: 1312960233986724536
+    second: MiddleRuins_32
+  - first:
+      213: -5953382081022704582
+    second: MiddleRuins_33
+  - first:
+      213: -4749471249540663029
+    second: MiddleRuins_34
+  - first:
+      213: 5033538376236691835
+    second: MiddleRuins_35
+  - first:
+      213: -8012207038063447569
+    second: MiddleRuins_36
+  - first:
+      213: -6743885117360881802
+    second: MiddleRuins_37
+  - first:
+      213: -3580550113474483039
+    second: MiddleRuins_38
+  - first:
+      213: 4167532662095277819
+    second: MiddleRuins_39
+  - first:
+      213: 1452803756900522858
+    second: MiddleRuins_40
+  - first:
+      213: 4200819965499603083
+    second: MiddleRuins_41
+  - first:
+      213: 1291729386837968140
+    second: MiddleRuins_42
+  - first:
+      213: 5192678990375493367
+    second: MiddleRuins_43
+  - first:
+      213: 7947504389998874164
+    second: MiddleRuins_44
+  - first:
+      213: 6713694525370984195
+    second: MiddleRuins_45
+  - first:
+      213: -6799760812476619970
+    second: MiddleRuins_46
+  - first:
+      213: -6826165059335578822
+    second: MiddleRuins_47
+  - first:
+      213: 5281718248272586566
+    second: MiddleRuins_48
+  - first:
+      213: -6326301458258882379
+    second: MiddleRuins_49
+  - first:
+      213: 7889129465765899343
+    second: MiddleRuins_50
+  - first:
+      213: 7496891163341151145
+    second: MiddleRuins_51
+  - first:
+      213: 5714628809016774768
+    second: MiddleRuins_52
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MiddleRuins_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2172
+        height: 694
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 259d61ae676379a20800000000000000
+      internalID: 3068981555437689170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_1
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 599
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc85efbf97c1b2bf0800000000000000
+      internalID: -348153235946710835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_2
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 584
+        width: 176
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6317fabcbffbc9d60800000000000000
+      internalID: 7898398934675976502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_3
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 592
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49213083a588504c0800000000000000
+      internalID: -4321898346323963244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_4
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 592
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f51e3b9f0ff9d0f0800000000000000
+      internalID: -1091560992166504971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_5
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 528
+        width: 138
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12954a96f746674d0800000000000000
+      internalID: -3137209592020969183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_6
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 564
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3479abd212fa3a80800000000000000
+      internalID: -8486204385017629635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_7
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 571
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ee335da1b7bbee0800000000000000
+      internalID: -1244265516861493754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_8
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 576
+        width: 10
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8a3441d6ea4a3980800000000000000
+      internalID: -8558445786650363250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_9
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 576
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30cc0639d0e987f0800000000000000
+      internalID: -609709051012661187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_10
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 572
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e7af4f7ca570e20800000000000000
+      internalID: 3316719465436708462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_11
+      rect:
+        serializedVersion: 2
+        x: 2134
+        y: 558
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6119b011a97942570800000000000000
+      internalID: 8441038289565880598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_12
+      rect:
+        serializedVersion: 2
+        x: 2163
+        y: 562
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60a825cc693890290800000000000000
+      internalID: -7923657385685382650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_13
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 567
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a55e6da72e03a50800000000000000
+      internalID: 6498943279514868235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_14
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 556
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c4461d379bb4f30800000000000000
+      internalID: 4560942954728148066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_15
+      rect:
+        serializedVersion: 2
+        x: 2084
+        y: 564
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 401533e6e59fb9900800000000000000
+      internalID: 692421151702601988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_16
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 546
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 406e831fd045544d0800000000000000
+      internalID: -3151019945417447932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_17
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 548
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c230b840b415e240800000000000000
+      internalID: 4820281723536290502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_18
+      rect:
+        serializedVersion: 2
+        x: 2049
+        y: 544
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eedd79089c456cb30800000000000000
+      internalID: 4307223318049054190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_19
+      rect:
+        serializedVersion: 2
+        x: 2085
+        y: 550
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0dca1e75182c220800000000000000
+      internalID: 2504706557219754216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_20
+      rect:
+        serializedVersion: 2
+        x: 2105
+        y: 544
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd59968b07721d690800000000000000
+      internalID: -7579233332804086308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_21
+      rect:
+        serializedVersion: 2
+        x: 2116
+        y: 543
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a5471f40b4c3df0800000000000000
+      internalID: -199201798908257684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_22
+      rect:
+        serializedVersion: 2
+        x: 2146
+        y: 530
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb340189f123c8a0800000000000000
+      internalID: -6286143299383968783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_23
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 536
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b3115f1024aee50800000000000000
+      internalID: 6839351560289467197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_24
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 536
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403acded8200adc80800000000000000
+      internalID: -8297319187939024124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_25
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 535
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76edf2d4c5827d90800000000000000
+      internalID: -7101466582009911682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_26
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 536
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb902db1675664970800000000000000
+      internalID: 8738783684906322366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_27
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 514
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00d912045ef4e0c0800000000000000
+      internalID: -4547230086971404278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_28
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 530
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad0fb112478181b0800000000000000
+      internalID: -5656090939165307476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_29
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 530
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35804411df75e3a90800000000000000
+      internalID: -7332326398884575149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_30
+      rect:
+        serializedVersion: 2
+        x: 2073
+        y: 522
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b03e5dac78affff0800000000000000
+      internalID: -96221538668359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_31
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 514
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68ef205274d3af690800000000000000
+      internalID: -7567668848069771642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_32
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 520
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b21efe5062983210800000000000000
+      internalID: 1312960233986724536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_33
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 514
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3447782a86516da0800000000000000
+      internalID: -5953382081022704582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_34
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 514
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09b234ff0d761eb0800000000000000
+      internalID: -4749471249540663029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_35
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 514
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7172eefb78bad540800000000000000
+      internalID: 5033538376236691835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_36
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 504
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1f75d362ceec090800000000000000
+      internalID: -8012207038063447569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_37
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 513
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f39a56738e862a0800000000000000
+      internalID: -6743885117360881802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_38
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 522
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac6ed174a45f4ec0800000000000000
+      internalID: -3580550113474483039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_39
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 514
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfee60a20ec06d930800000000000000
+      internalID: 4167532662095277819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_40
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 525
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b9862d155692410800000000000000
+      internalID: 1452803756900522858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_41
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 474
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88f8f0708f4c4a30800000000000000
+      internalID: 4200819965499603083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_42
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 504
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05096098052de110800000000000000
+      internalID: 1291729386837968140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_43
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 502
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe17fd970a101840800000000000000
+      internalID: 5192678990375493367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_44
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 500
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e8db092253b4e60800000000000000
+      internalID: 7947504389998874164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_45
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 496
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307e833a995db2d50800000000000000
+      internalID: 6713694525370984195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_46
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 498
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33a5b6519562a1a0800000000000000
+      internalID: -6799760812476619970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_47
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 496
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b9e1c8b079441a0800000000000000
+      internalID: -6826165059335578822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_48
+      rect:
+        serializedVersion: 2
+        x: 1929
+        y: 482
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6476cf753ce6c4940800000000000000
+      internalID: 5281718248272586566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_49
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 492
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0917687567438a0800000000000000
+      internalID: -6326301458258882379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_50
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 490
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c2b026371db7d60800000000000000
+      internalID: 7889129465765899343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_51
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 482
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abd6b6face4a0860800000000000000
+      internalID: 7496891163341151145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MiddleRuins_52
+      rect:
+        serializedVersion: 2
+        x: 2065
+        y: 484
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07098a8df907e4f40800000000000000
+      internalID: 5714628809016774768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MiddleRuins_0: 3068981555437689170
+      MiddleRuins_1: -348153235946710835
+      MiddleRuins_10: 3316719465436708462
+      MiddleRuins_11: 8441038289565880598
+      MiddleRuins_12: -7923657385685382650
+      MiddleRuins_13: 6498943279514868235
+      MiddleRuins_14: 4560942954728148066
+      MiddleRuins_15: 692421151702601988
+      MiddleRuins_16: -3151019945417447932
+      MiddleRuins_17: 4820281723536290502
+      MiddleRuins_18: 4307223318049054190
+      MiddleRuins_19: 2504706557219754216
+      MiddleRuins_2: 7898398934675976502
+      MiddleRuins_20: -7579233332804086308
+      MiddleRuins_21: -199201798908257684
+      MiddleRuins_22: -6286143299383968783
+      MiddleRuins_23: 6839351560289467197
+      MiddleRuins_24: -8297319187939024124
+      MiddleRuins_25: -7101466582009911682
+      MiddleRuins_26: 8738783684906322366
+      MiddleRuins_27: -4547230086971404278
+      MiddleRuins_28: -5656090939165307476
+      MiddleRuins_29: -7332326398884575149
+      MiddleRuins_3: -4321898346323963244
+      MiddleRuins_30: -96221538668359
+      MiddleRuins_31: -7567668848069771642
+      MiddleRuins_32: 1312960233986724536
+      MiddleRuins_33: -5953382081022704582
+      MiddleRuins_34: -4749471249540663029
+      MiddleRuins_35: 5033538376236691835
+      MiddleRuins_36: -8012207038063447569
+      MiddleRuins_37: -6743885117360881802
+      MiddleRuins_38: -3580550113474483039
+      MiddleRuins_39: 4167532662095277819
+      MiddleRuins_4: -1091560992166504971
+      MiddleRuins_40: 1452803756900522858
+      MiddleRuins_41: 4200819965499603083
+      MiddleRuins_42: 1291729386837968140
+      MiddleRuins_43: 5192678990375493367
+      MiddleRuins_44: 7947504389998874164
+      MiddleRuins_45: 6713694525370984195
+      MiddleRuins_46: -6799760812476619970
+      MiddleRuins_47: -6826165059335578822
+      MiddleRuins_48: 5281718248272586566
+      MiddleRuins_49: -6326301458258882379
+      MiddleRuins_5: -3137209592020969183
+      MiddleRuins_50: 7889129465765899343
+      MiddleRuins_51: 7496891163341151145
+      MiddleRuins_52: 5714628809016774768
+      MiddleRuins_6: -8486204385017629635
+      MiddleRuins_7: -1244265516861493754
+      MiddleRuins_8: -8558445786650363250
+      MiddleRuins_9: -609709051012661187
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="glass" gradientUnits="userSpaceOnUse" x1="51" y1="59" x2="138" y2="167">
+      <stop offset="0%" stop-color="#d0efbf"/>
+      <stop offset="30%" stop-color="#78a899"/>
+      <stop offset="66%" stop-color="#244e56"/>
+      <stop offset="100%" stop-color="#132f3d"/>
+    </linearGradient>
+    <linearGradient id="sap" gradientUnits="userSpaceOnUse" x1="64" y1="100" x2="125" y2="163">
+      <stop offset="0%" stop-color="#c5ef8c"/>
+      <stop offset="43%" stop-color="#68ad6c"/>
+      <stop offset="100%" stop-color="#2a604e"/>
+    </linearGradient>
+    <linearGradient id="leaf" gradientUnits="userSpaceOnUse" x1="22" y1="49" x2="122" y2="154">
+      <stop offset="0%" stop-color="#e6f991"/>
+      <stop offset="39%" stop-color="#8ec77a"/>
+      <stop offset="100%" stop-color="#377560"/>
+    </linearGradient>
+    <linearGradient id="cap" gradientUnits="userSpaceOnUse" x1="76" y1="26" x2="121" y2="53">
+      <stop offset="0%" stop-color="#fbebbd"/>
+      <stop offset="54%" stop-color="#c0ac90"/>
+      <stop offset="100%" stop-color="#68727b"/>
+    </linearGradient>
+  </defs>
+  <path d="M74 54V38h44v17c1 18 6 22 17 31 16 13 25 28 25 48 0 27-23 42-64 42s-64-15-64-42c0-20 9-35 25-48 12-10 17-15 17-32z"
+        fill="url(#glass)" stroke="#192e36" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M44 130c5-12 17-21 34-21 17 0 20 9 37 8 9 0 16-3 24-7 19 24 10 54-43 54-33 0-52-10-52-34z"
+        fill="url(#sap)" stroke="#d1e6af" stroke-width="3"/>
+  <path d="M54 112c5-9 12-14 20-21 9-9 12-15 13-28" fill="none" stroke="#ecffe4" stroke-width="7" stroke-linecap="round"/>
+  <path d="M69 43c0-12 6-16 13-16h29c9 0 15 7 15 16v13H69z"
+        fill="url(#cap)" stroke="#394952" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M77 46h42v8H77z" fill="#cbdac1"/>
+  <path d="M89 111h14v11h11v14h-11v11H89v-11H78v-14h11z" fill="#f4ffd8" stroke="#48845d" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M33 140C12 126 11 99 23 80c15 14 25 34 10 60zm0-27C14 105 10 82 20 63c11 9 25 28 13 50zm105 49c24-3 43-21 40-45-21 8-35 20-40 45zm24-33c17-10 20-32 10-48-13 12-20 33-10 48z"
+        fill="url(#leaf)" stroke="#266050" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M24 91c-1 35 7 58 26 69m118-52c-1 26-11 45-29 55" fill="none" stroke="#bce3a2" stroke-width="3" stroke-linecap="round"/>
+  <path d="m144 52 4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#e0fac4"/>
+  <circle cx="55" cy="60" r="4" fill="#cde6a8"/>
+</svg>

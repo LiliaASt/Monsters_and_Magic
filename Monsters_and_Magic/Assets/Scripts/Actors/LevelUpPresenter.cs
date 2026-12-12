@@ -8,9 +8,16 @@ using UnityEngine;
 /// </summary>
 public class LevelUpPresenter : MonoBehaviour
 {
+    private const float InitialEmission = .82f;
+    private const float AfterChoiceEmission = .38f;
+
     [SerializeField] private GameObject effectPrefab;
 
     private Run run;
+    private VfxEffect effect;
+    private bool emitting;
+    private bool choiceOpen;
+    private float emissionRemaining;
 
     public void Bind(Run value)
     {
@@ -27,17 +34,51 @@ public class LevelUpPresenter : MonoBehaviour
             run.LevelUp -= HandleLevelUp;
     }
 
-    private void HandleLevelUp(int level)
+    private void Update()
     {
-        if (effectPrefab == null)
+        if (!emitting)
             return;
 
-        // Aura-style: parented to the hero so the emitter follows him;
-        // world-space simulation keeps the spiral vertical regardless of
-        // hero movement. VfxEffect (loop = false) removes it after ~1s.
-        GameObject aura = Instantiate(
-            effectPrefab, transform.position, Quaternion.identity);
-        aura.transform.SetParent(transform, false);
-        aura.transform.localPosition = Vector3.zero;
+        emissionRemaining -= Time.unscaledDeltaTime;
+        if (choiceOpen || emissionRemaining > 0f)
+            return;
+
+        if (effect != null)
+            effect.Stop();
+        emitting = false;
+    }
+
+    public void SetChoiceOpen(bool open)
+    {
+        if (choiceOpen == open)
+            return;
+
+        choiceOpen = open;
+        if (open)
+            PlayEffect();
+        else
+            emissionRemaining = Mathf.Max(emissionRemaining, AfterChoiceEmission);
+    }
+
+    private void HandleLevelUp(int level)
+    {
+        PlayEffect();
+        emissionRemaining = InitialEmission;
+    }
+
+    private void PlayEffect()
+    {
+        if (effectPrefab == null || (emitting && effect != null))
+            return;
+
+        // The emitter stays with the hero while the existing world-space ribbons trail behind him.
+        if (effect == null)
+            effect = VfxEffect.Attach(effectPrefab, transform).GetComponent<VfxEffect>();
+
+        if (effect != null)
+        {
+            effect.Play();
+            emitting = true;
+        }
     }
 }

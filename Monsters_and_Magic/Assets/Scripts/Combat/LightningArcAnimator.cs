@@ -10,6 +10,7 @@ using UnityEngine;
 public class LightningArcAnimator : MonoBehaviour
 {
     private const int BranchCount = 1;
+    private static readonly System.Func<float> SampleRandom = () => Random.value;
 
     private LineRenderer core;
     private LineRenderer glow;
@@ -19,7 +20,8 @@ public class LightningArcAnimator : MonoBehaviour
 
     private Vector3 from;
     private Vector3 to;
-    private int segments = 12;
+    private Vector3[] points = new Vector3[12];
+    private Vector3[] branch = new Vector3[4];
     private float jitter = 0.18f;
     private float timer;
 
@@ -27,7 +29,12 @@ public class LightningArcAnimator : MonoBehaviour
     {
         from = start;
         to = end;
-        segments = Mathf.Max(3, segmentCount);
+        int segments = Mathf.Max(3, segmentCount);
+        int branchSegments = Mathf.Max(3, segments / 3);
+        if (points.Length != segments)
+            points = new Vector3[segments];
+        if (branch.Length != branchSegments)
+            branch = new Vector3[branchSegments];
         jitter = arcJitter;
         CacheLines();
         Regenerate();
@@ -83,7 +90,8 @@ public class LightningArcAnimator : MonoBehaviour
 
     private void Regenerate()
     {
-        Vector3[] points = BuildArcPoints(from, to, segments, jitter);
+        DischargeLine.Fill(points, from, to, jitter, SampleRandom, -.3f);
+        int segments = points.Length;
         float distance = Vector3.Distance(from, to);
         float tiles = Mathf.Max(1f, distance * 0.9f);
         // Wider brightness swings make the arc read as superheated plasma
@@ -112,11 +120,7 @@ public class LightningArcAnimator : MonoBehaviour
             Vector2 fork = (Vector2)(direction * Random.Range(0.3f, 0.7f)
                 + (Vector3)(Perpendicular(direction) * side * Random.Range(0.6f, 1f))).normalized;
 
-            Vector3[] branch = BuildArcPoints(
-                origin,
-                origin + (Vector3)(fork * length),
-                Mathf.Max(3, segments / 3),
-                jitter * 0.6f);
+            DischargeLine.Fill(branch, origin, origin + (Vector3)(fork * length), jitter * .6f, SampleRandom, -.3f);
 
             float branchTiles = Mathf.Max(1f, length * 0.9f);
             float branchIntensity = intensity * Random.Range(0.45f, 0.75f);
@@ -133,34 +137,9 @@ public class LightningArcAnimator : MonoBehaviour
         if (line == null)
             return;
 
-        line.positionCount = points.Length;
-        line.SetPositions(points);
         line.textureScale = new Vector2(tiles, 1f);
-        line.startColor = new Color(1f, 1f, 1f, intensity);
-        line.endColor = new Color(1f, 1f, 1f, intensity * 0.7f);
-    }
-
-    private static Vector3[] BuildArcPoints(Vector3 start, Vector3 end, int count, float amount)
-    {
-        Vector3 direction = end - start;
-        Vector2 perpendicular = Perpendicular(direction.normalized);
-
-        Vector3[] points = new Vector3[count];
-        for (int i = 0; i < count; i++)
-        {
-            float t = i / (float)(count - 1);
-            Vector3 point = Vector3.Lerp(start, end, t);
-
-            // Pin both ends, jitter in between with a sine envelope.
-            float envelope = Mathf.Sin(t * Mathf.PI);
-            float offset = (Random.value * 2f - 1f) * amount * envelope;
-
-            point += (Vector3)(perpendicular * offset);
-            point.z = -0.3f;
-            points[i] = point;
-        }
-
-        return points;
+        DischargeLine.Apply(line, points, new Color(1f, 1f, 1f, intensity),
+            new Color(1f, 1f, 1f, intensity * .7f));
     }
 
     private static Vector2 Perpendicular(Vector2 direction)

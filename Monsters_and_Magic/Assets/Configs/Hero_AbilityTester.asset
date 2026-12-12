@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebe8e6316875ee7a3abf2c69ee7b885f, type: 3}
+  m_Name: Hero_AbilityTester
+  m_EditorClassIdentifier: Assembly-CSharp::HeroConfig
+  id: hero_ability_tester
+  displayName: "Испытатель"
+  portrait: {fileID: 21300000, guid: 4c11d7135620a87ccb023e82b18b83fb, type: 3}
+  availableFromStart: 1
+  maxHealth: 100
+  regenPerSec: 0
+  moveSpeed: 3
+  baseAttack: {fileID: 11400000, guid: e249278e09ae45b1a4d91a353f5d97d9, type: 2}
+  startingAttacks: []
+  chooseFromAllAttacks: 1
+  availableAttacks:
+  - {fileID: 11400000, guid: e249278e09ae45b1a4d91a353f5d97d9, type: 2}
+  - {fileID: 11400000, guid: 66e45559b0024b65aec7dc77cf71412a, type: 2}
+  - {fileID: 11400000, guid: f20d3c40af8d4a228f2caf6d77d5befe, type: 2}
+  - {fileID: 11400000, guid: 154ea80d08d8490dbafdb6eab270e21f, type: 2}
+  - {fileID: 11400000, guid: c619780b975cb793d9a0395072849281, type: 2}
+  - {fileID: 11400000, guid: 2cdf4ddc4f7d4a3db86db8c52264bf6f, type: 2}
+  - {fileID: 11400000, guid: 22c8a8cecef844b290b848b219b8a6dc, type: 2}
+  - {fileID: 11400000, guid: 2a940dc2071942edaf4d3b5bb1aa4a42, type: 2}
+  - {fileID: 11400000, guid: d2d63664055b556da73ebb7bb5aa4cac, type: 2}
+  - {fileID: 11400000, guid: a67639176f764b818c6165876eec3614, type: 2}
+  - {fileID: 11400000, guid: e23e356e7aef5044919e9fd0e00dc428, type: 2}
+  - {fileID: 11400000, guid: 155169dde8d249bbb340b2d15d067863, type: 2}
+  - {fileID: 11400000, guid: f6082ee0ab790a56ab0b11d71bbaf746, type: 2}
+  - {fileID: 11400000, guid: 8052301cd700eabb3b13740fe98f4a92, type: 2}
+  - {fileID: 11400000, guid: 1534770f863b49bf83d49880512a1ac5, type: 2}
+  - {fileID: 11400000, guid: 33a7352a220045e9a7ee385662ec0487, type: 2}
+  - {fileID: 11400000, guid: 26904b48f10c47cbbe1cbc93492d2489, type: 2}
+  - {fileID: 11400000, guid: 78fabb98946244b3b43a852b9fa15920, type: 2}
+  - {fileID: 11400000, guid: 1da9a4fb7d0c4cc1991ef3f0292143d2, type: 2}
+  - {fileID: 11400000, guid: b52e71636cbe4c388977dd09354a992a, type: 2}
+  animationProfile: {fileID: 11400000, guid: 4179f80319be4a08b4e7ef27d1a8637f, type: 2}
+  spriteExposure: 0.75
+  spriteMaterial: {fileID: 2100000, guid: 065845e03ae548f58a07d603dbe2a800, type: 2}

@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bd4b0ce275242a9bc909652cbcec4dc, type: 3}
+  m_Name: SpiderBrood
+  m_EditorClassIdentifier: Assembly-CSharp::BroodAttackDefinition
+  id: spider_brood
+  displayName: "Кладка яиц"
+  talents:
+  - id: brood_quick
+    displayName: "Быстрое вылупление"
+    description: "Вылупление происходит на 25% быстрее."
+    icon: {fileID: 21300000, guid: 3045201bc9e94c199f65946ba63dd6f3, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 16
+    amount: 0.25
+  - id: brood_many
+    displayName: "Большой выводок"
+    description: "Из каждой новой кладки вылупляются два дополнительных паучка."
+    icon: {fileID: 21300000, guid: 3045201bc9e94c199f65946ba63dd6f3, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 2
+    effect: 23
+    amount: 2
+  - id: brood_net
+    displayName: "Липкая кладка"
+    description: "При вылуплении паутина обездвиживает ближайших врагов."
+    icon: {fileID: 21300000, guid: 3045201bc9e94c199f65946ba63dd6f3, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 2
+    effect: 24
+    amount: 2.5
+  - id: brood_many_follow
+    displayName: "Полный выводок"
+    description: "В большой кладке появляется ещё один паучок."
+    icon: {fileID: 21300000, guid: 3045201bc9e94c199f65946ba63dd6f3, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: brood_many
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 1
+    effect: 23
+    amount: 1
+  - id: brood_net_follow
+    displayName: "Липкое поле"
+    description: "Паутина при вылуплении захватывает врагов ещё на одну единицу дальше."
+    icon: {fileID: 21300000, guid: 3045201bc9e94c199f65946ba63dd6f3, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: brood_net
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 1
+    effect: 24
+    amount: 1
+  ranks:
+  - damage: 0
+    range: 0
+    cooldown: 3
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+  - damage: 0
+    range: 0
+    cooldown: 2.6
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+  - damage: 0
+    range: 0
+    cooldown: 2.25
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+  icon: {fileID: 21300000, guid: 3045201bc9e94c199f65946ba63dd6f3, type: 3}
+  egg: {fileID: 11400000, guid: 3e524d4e14d54c99b25d736913392a22, type: 2}
+  hatchling: {fileID: 11400000, guid: ad3ec4c8bae655979b2c2e2dd88a3f9a, type: 2}
+  hatchSeconds: 4
+  hatchCount: 3
+  eggOffset: 0.95
+  hatchStatus: {fileID: 11400000, guid: d1968409ec9c5d5e89739586d2f6a0c4, type: 2}

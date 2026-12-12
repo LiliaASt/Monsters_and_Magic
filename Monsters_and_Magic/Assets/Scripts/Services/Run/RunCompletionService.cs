@@ -1,13 +1,9 @@
-using System;
-
 public class RunCompletionService
 {
-    private readonly Player player;
     private readonly ProfileService profile;
 
-    public RunCompletionService(Player player, ProfileService profile)
+    public RunCompletionService(ProfileService profile)
     {
-        this.player = player;
         this.profile = profile;
     }
 
@@ -16,9 +12,8 @@ public class RunCompletionService
         RunRewardProvider rewardProvider)
     {
         RunRewards rewards = rewardProvider.GetRewards(result);
-        string runId = Guid.NewGuid().ToString("N");
 
-        player.ApplyRun(result, rewards, runId);
+        profile.Player.ApplyRun(result, rewards, result.RunId);
         profile.Save();
         return rewards;
     }

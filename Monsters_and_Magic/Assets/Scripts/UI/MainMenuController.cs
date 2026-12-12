@@ -1,7 +1,6 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-using UnityEngine.SceneManagement;
 
 public class MainMenuController : MonoBehaviour
 {
@@ -18,7 +17,7 @@ public class MainMenuController : MonoBehaviour
 
     public void OpenShop()
     {
-        SceneManager.LoadScene("Shop");
+        GameContext.Instance.Flow.OpenShop();
     }
 
     public void Play()
@@ -38,6 +37,19 @@ public class MainMenuController : MonoBehaviour
 
     public void OpenProfile()
     {
-        SceneManager.LoadScene("Profile");
+        GameContext.Instance.Flow.OpenProfile();
+    }
+
+    public bool OpenDestination(WalkableMenu.Destination destination, GameFlowService.HubReturnState hubState)
+    {
+        GameFlowService flow = GameContext.Instance.Flow;
+        return destination switch
+        {
+            WalkableMenu.Destination.Shop => flow.OpenShop(hubState),
+            WalkableMenu.Destination.Profile => flow.OpenProfile(hubState),
+            WalkableMenu.Destination.Battle => flow.StartGame(hubState),
+            WalkableMenu.Destination.Tavern => flow.OpenTavern(hubState),
+            _ => false,
+        };
     }
 }

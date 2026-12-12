@@ -3,17 +3,18 @@ using UnityEngine;
 /// <summary>
 /// Single runtime driver for combat VFX prefabs. Effects are plain prefabs
 /// referenced from attack/enemy configs; this component only owns lifetime:
-/// one-shot effects self-destruct when their particles finish, looping
-/// effects live until Stop() or until their parent is destroyed.
+/// one-shot effects self-destruct when their particles finish. An attached
+/// looping effect stays alive for its owner to reuse or release.
 /// </summary>
 [DisallowMultipleComponent]
 public class VfxEffect : MonoBehaviour
 {
-    [Tooltip("Looping effects (flight trails, portals) stay alive until Stop() or parent destruction.")]
+    [Tooltip("Looping effects stay alive after emission stops so their owner can reuse them.")]
     public bool loop;
 
     private ParticleSystem[] particles;
     private float fixedLifetime = -1f;
+    private ParticleSystem[] Particles => particles ??= GetComponentsInChildren<ParticleSystem>(true);
 
     public static VfxEffect Spawn(GameObject prefab, Vector3 position, Quaternion rotation = default)
     {
@@ -28,38 +29,36 @@ public class VfxEffect : MonoBehaviour
         if (vfx == null)
             vfx = instance.AddComponent<VfxEffect>();
 
-        // Hovl one-shot parts do not always play on awake - start them
-        // explicitly so nothing spawns dead.
-        foreach (ParticleSystem particle in instance.GetComponentsInChildren<ParticleSystem>(true))
-            particle.Play();
-
+        vfx.Play();
         return vfx;
+    }
+
+    /// <summary>Attaches the prefab using its existing lifetime and play-on-awake settings.</summary>
+    public static GameObject Attach(GameObject prefab, Transform anchor, Vector3? worldPosition = null)
+    {
+        return worldPosition.HasValue
+            ? Instantiate(prefab, worldPosition.Value, Quaternion.identity, anchor)
+            : Instantiate(prefab, anchor, false);
     }
 
     /// <summary>Restarts every particle system (line renderers drive themselves).</summary>
     public void Play()
     {
-        foreach (ParticleSystem particle in particles)
+        foreach (ParticleSystem particle in Particles)
             particle.Play();
     }
 
-    /// <summary>Stops emission; live particles finish naturally, then the effect self-destructs.</summary>
+    /// <summary>Stops emission and lets live particles finish naturally.</summary>
     public void Stop()
     {
-        foreach (ParticleSystem particle in particles)
+        foreach (ParticleSystem particle in Particles)
             particle.Stop(true, ParticleSystemStopBehavior.StopEmitting);
     }
 
-    /// <summary>Fixed lifetime for effects without particles (lightning arcs).</summary>
-    public void PlayFor(float seconds)
+    /// <summary>Sets a scaled lifetime for effects such as lightning arcs.</summary>
+    public void ExpireAfter(float seconds)
     {
-        Play();
         fixedLifetime = Mathf.Max(0.01f, seconds);
-    }
-
-    private void Awake()
-    {
-        particles = GetComponentsInChildren<ParticleSystem>(true);
     }
 
     private void Update()
@@ -76,8 +75,8 @@ public class VfxEffect : MonoBehaviour
             return;
 
         // One-shot: die as soon as every particle system has finished.
-        // Effects without particles must use PlayFor() to get a lifetime.
-        foreach (ParticleSystem particle in particles)
+        // Effects without particles need an explicit lifetime.
+        foreach (ParticleSystem particle in Particles)
         {
             if (particle.IsAlive(true))
                 return;

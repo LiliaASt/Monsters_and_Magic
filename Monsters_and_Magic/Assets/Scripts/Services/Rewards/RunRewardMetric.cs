@@ -2,5 +2,6 @@ public enum RunRewardMetric
 {
     Kills,
     Xp,
-    Elapsed
+    Elapsed,
+    CrystalsCollected
 }

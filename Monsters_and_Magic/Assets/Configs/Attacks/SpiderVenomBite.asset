@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceeb3863909b412abcf3aa5405b787e8, type: 3}
+  m_Name: SpiderVenomBite
+  m_EditorClassIdentifier: Assembly-CSharp::MeleeAttackDefinition
+  id: spider_venom_bite
+  displayName: "Ядовитый укус"
+  description: "Отравляет до трёх врагов."
+  talents:
+  - id: bite_lasting
+    displayName: "Стойкий яд"
+    description: "Яд от укуса действует на 24% дольше."
+    icon: {fileID: 21300000, guid: e8325c1c82514f93964f0905b4eacaf1, type: 3}
+    cardArt: {fileID: 21300000, guid: f399b2a1b42e45e4b791a81f2c12163e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 13
+    amount: 0.24
+  - id: bite_spread
+    displayName: "Переносчик"
+    description: "При гибели цели остаток яда один раз переходит на соседнего врага."
+    icon: {fileID: 21300000, guid: f399b2a1b42e45e4b791a81f2c12163e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 2
+    effect: 10
+    amount: 2.5
+  - id: bite_consume
+    displayName: "Клыки"
+    description: "Повторный укус сразу наносит оставшийся урон своего яда."
+    icon: {fileID: 21300000, guid: 00f8be1fd6665c71b3efad5e65046774, type: 3}
+    cardArt: {fileID: 21300000, guid: f399b2a1b42e45e4b791a81f2c12163e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 2
+    effect: 11
+    amount: 1
+  - id: bite_spread_follow
+    displayName: "Дальний перенос"
+    description: "Яд ищет следующую цель на одну единицу дальше."
+    icon: {fileID: 21300000, guid: e8325c1c82514f93964f0905b4eacaf1, type: 3}
+    cardArt: {fileID: 21300000, guid: f399b2a1b42e45e4b791a81f2c12163e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: bite_spread
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 10
+    amount: 1
+    choiceGroup: bite_spread_follow
+  - id: bite_spread_persist
+    displayName: "Несмываемый яд"
+    description: "Яд от укуса держится на 15% дольше."
+    icon: {fileID: 21300000, guid: e8325c1c82514f93964f0905b4eacaf1, type: 3}
+    cardArt: {fileID: 21300000, guid: f399b2a1b42e45e4b791a81f2c12163e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: bite_spread
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 13
+    amount: 0.15
+    choiceGroup: bite_spread_follow
+  - id: bite_consume_follow
+    displayName: "Едкий укус"
+    description: "Срабатывание клыков наносит ещё 25% от остатка яда."
+    icon: {fileID: 21300000, guid: f399b2a1b42e45e4b791a81f2c12163e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: bite_consume
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 11
+    amount: 0.25
+    choiceGroup: bite_consume_follow
+  - id: bite_consume_tempo
+    displayName: "Скорый укус"
+    description: "Ядовитый укус восстанавливается на 8% быстрее."
+    icon: {fileID: 21300000, guid: f399b2a1b42e45e4b791a81f2c12163e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: bite_consume
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 32
+    amount: 0.08
+    choiceGroup: bite_consume_follow
+  - id: bite_spread_mastery
+    displayName: "Стойкий яд"
+    description: "Яд укуса держится ещё на 10% базовой длительности дольше за ранг."
+    icon: {fileID: 21300000, guid: f399b2a1b42e45e4b791a81f2c12163e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 22
+    maxRank: 2
+    rarity: 1
+    effect: 13
+    amount: 0.1
+    prerequisiteChoiceGroup: bite_spread_follow
+  - id: bite_consume_mastery
+    displayName: "Быстрые клыки"
+    description: "Скорость перезарядки укуса растёт на 8% за ранг."
+    icon: {fileID: 21300000, guid: f399b2a1b42e45e4b791a81f2c12163e, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 20
+    maxRank: 2
+    rarity: 1
+    effect: 32
+    amount: 0.08
+    prerequisiteChoiceGroup: bite_consume_follow
+  ranks:
+  - damage: 8
+    range: 1.25
+    cooldown: 1.1
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+  - damage: 10
+    range: 1.33
+    cooldown: 1.03
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1.15
+  - damage: 12
+    range: 1.41
+    cooldown: 0.96
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1.3
+  - damage: 14
+    range: 1.45
+    cooldown: 0.92
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1.42
+  - damage: 16
+    range: 1.5
+    cooldown: 0.88
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1.54
+  icon: {fileID: 21300000, guid: f399b2a1b42e45e4b791a81f2c12163e, type: 3}
+  statusOnHit: {fileID: 11400000, guid: a0ebd898191745879d36bbd5cf53bded, type: 2}
+  cleaveRadius: 0.95
+  cleaveTargets: 2
+  cleaveStrength: 0.6

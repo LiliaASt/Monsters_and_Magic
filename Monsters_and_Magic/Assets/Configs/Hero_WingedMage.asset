@@ -13,16 +13,168 @@ MonoBehaviour:
   m_Name: Hero_WingedMage
   m_EditorClassIdentifier: Assembly-CSharp::HeroConfig
   id: hero_winged_mage
-  displayName: "\u041A\u0440\u044B\u043B\u0430\u0442\u044B\u0439 \u043C\u0430\u0433"
+  displayName: "\u041C\u0430\u0433"
+  portrait: {fileID: -585709054, guid: 5756a20c3614e146fb48ce659c483a8c, type: 3}
+  availableFromStart: 1
   maxHealth: 100
   regenPerSec: 0
   moveSpeed: 3
-  startingAttacks:
+  baseAttack: {fileID: 11400000, guid: e249278e09ae45b1a4d91a353f5d97d9, type: 2}
+  startingAttacks: []
+  availableAttacks:
   - {fileID: 11400000, guid: e249278e09ae45b1a4d91a353f5d97d9, type: 2}
-  - {fileID: 11400000, guid: f20d3c40af8d4a228f2caf6d77d5befe, type: 2}
   - {fileID: 11400000, guid: 66e45559b0024b65aec7dc77cf71412a, type: 2}
+  - {fileID: 11400000, guid: f20d3c40af8d4a228f2caf6d77d5befe, type: 2}
   - {fileID: 11400000, guid: 154ea80d08d8490dbafdb6eab270e21f, type: 2}
-  spriteAtlas: {fileID: 4343727234628468602, guid: 4eb9453648c168dc9b7d8ca5cb250be6, type: 2}
-  idleFps: 4
-  runFps: 10
-  castFps: 6
+  classTalents:
+  - id: mage_speed
+    displayName: "Магический импульс"
+    description: "Стрела летит на 10% быстрее за ранг."
+    icon: {fileID: 21300000, guid: 979efbd38c855f692a2e83b376a8f13d, type: 3}
+    attack: {fileID: 11400000, guid: e249278e09ae45b1a4d91a353f5d97d9, type: 2}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 1
+    maxRank: 4
+    rarity: 0
+    effect: 7
+    amount: 0.1
+  - id: mage_conductor
+    displayName: "Проводник"
+    description: "Попадание молнии по замедленной цели даёт один лишний скачок."
+    icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+    attack: {fileID: 11400000, guid: f20d3c40af8d4a228f2caf6d77d5befe, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: 154ea80d08d8490dbafdb6eab270e21f, type: 2}
+    prerequisiteTalentId:
+    requiredAttackRank: 1
+    maxRank: 1
+    rarity: 0
+    effect: 8
+    amount: 1
+  - id: mage_conductor_follow
+    displayName: "Двойной разряд"
+    description: "Проводник добавляет ещё один скачок по замедленной цели."
+    icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+    attack: {fileID: 11400000, guid: f20d3c40af8d4a228f2caf6d77d5befe, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: 154ea80d08d8490dbafdb6eab270e21f, type: 2}
+    prerequisiteTalentId: mage_conductor
+    requiredAttackRank: 1
+    maxRank: 1
+    rarity: 0
+    effect: 8
+    amount: 1
+    choiceGroup: mage_conductor_follow
+  - id: mage_conductor_trap
+    displayName: "Цепкое оцепенение"
+    description: "Оцепенение от молнии длится на 12% дольше."
+    icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+    attack: {fileID: 11400000, guid: f20d3c40af8d4a228f2caf6d77d5befe, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: 154ea80d08d8490dbafdb6eab270e21f, type: 2}
+    prerequisiteTalentId: mage_conductor
+    requiredAttackRank: 1
+    maxRank: 1
+    rarity: 0
+    effect: 33
+    amount: 0.12
+    choiceGroup: mage_conductor_follow
+  - id: mage_thermal_shock
+    displayName: "Термошок"
+    description: "Взрыв огненного шара наносит на 35% больше урона врагам под замедлением новы."
+    icon: {fileID: 21300000, guid: 8f66eec7d60cec5869ed2fa1928db329, type: 3}
+    attack: {fileID: 11400000, guid: 66e45559b0024b65aec7dc77cf71412a, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: 154ea80d08d8490dbafdb6eab270e21f, type: 2}
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 0
+    effect: 22
+    amount: 0.35
+  - id: mage_thermal_shock_follow
+    displayName: "Резкий перепад"
+    description: "Термошок добавляет ещё 15% от базового урона взрыва."
+    icon: {fileID: 21300000, guid: 8f66eec7d60cec5869ed2fa1928db329, type: 3}
+    attack: {fileID: 11400000, guid: 66e45559b0024b65aec7dc77cf71412a, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: 154ea80d08d8490dbafdb6eab270e21f, type: 2}
+    prerequisiteTalentId: mage_thermal_shock
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 0
+    effect: 22
+    amount: 0.15
+    choiceGroup: mage_thermal_shock_follow
+  - id: mage_thermal_shock_wide
+    displayName: "Волна жара"
+    description: "Взрыв огненного шара расходится на 12% шире."
+    icon: {fileID: 21300000, guid: 8f66eec7d60cec5869ed2fa1928db329, type: 3}
+    attack: {fileID: 11400000, guid: 66e45559b0024b65aec7dc77cf71412a, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: 154ea80d08d8490dbafdb6eab270e21f, type: 2}
+    prerequisiteTalentId: mage_thermal_shock
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 0
+    effect: 20
+    amount: 0.12
+    choiceGroup: mage_thermal_shock_follow
+  - id: mage_fire_focus
+    displayName: "Огненная сосредоточенность"
+    description: "Скорость перезарядки огненного шара растёт на 7% за ранг."
+    icon: {fileID: 21300000, guid: 8f66eec7d60cec5869ed2fa1928db329, type: 3}
+    attack: {fileID: 11400000, guid: 66e45559b0024b65aec7dc77cf71412a, type: 2}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 15
+    maxRank: 2
+    rarity: 0
+    effect: 32
+    amount: 0.07
+  - id: mage_cold_focus
+    displayName: "Морозная сосредоточенность"
+    description: "Длительность замедления от новы растёт на 7% от базовой за ранг."
+    icon: {fileID: 21300000, guid: 3278163f35bda62649558d61b45943f2, type: 3}
+    attack: {fileID: 11400000, guid: 154ea80d08d8490dbafdb6eab270e21f, type: 2}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 15
+    maxRank: 2
+    rarity: 0
+    effect: 33
+    amount: 0.07
+  - id: mage_conductor_mastery
+    displayName: "Ритм проводника"
+    description: "Скорость перезарядки цепной молнии растёт на 8% за ранг."
+    icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+    attack: {fileID: 11400000, guid: f20d3c40af8d4a228f2caf6d77d5befe, type: 2}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 22
+    maxRank: 2
+    rarity: 0
+    effect: 32
+    amount: 0.08
+    prerequisiteChoiceGroup: mage_conductor_follow
+  - id: mage_thermal_shock_mastery
+    displayName: "Тепловой перепад"
+    description: "Урон огненного шара растёт на 9% за ранг."
+    icon: {fileID: 21300000, guid: 8f66eec7d60cec5869ed2fa1928db329, type: 3}
+    attack: {fileID: 11400000, guid: 66e45559b0024b65aec7dc77cf71412a, type: 2}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 22
+    maxRank: 2
+    rarity: 0
+    effect: 34
+    amount: 0.09
+    prerequisiteChoiceGroup: mage_thermal_shock_follow
+  animationProfile: {fileID: 11400000, guid: 4179f80319be4a08b4e7ef27d1a8637f, type: 2}
+  spriteExposure: 0.75
+  spriteMaterial: {fileID: 2100000, guid: 2a78cf188ad459feb54a828fc500dda7, type: 2}

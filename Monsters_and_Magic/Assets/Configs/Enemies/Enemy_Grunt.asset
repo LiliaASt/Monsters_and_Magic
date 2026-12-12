@@ -12,10 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6486be88abf39cdfdbd447392a76410c, type: 3}
   m_Name: Enemy_Grunt
   m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
-  displayName: Grunt
+  displayName: "Гоблин"
+  dangerLevel: 1
+  description: "Гоблин с дубинкой. Заходит по дуге, затем сближается по прямой и бьёт в упор."
   prefab: {fileID: 114000000000000000, guid: 8b498a05deab4cafbc7ba4b1b87346c2, type: 3}
   maxHealth: 20
   moveSpeed: 1
+  movement: 5
+  leadSeconds: 2
+  approachDirectDistance: 1.65
+  approachOuterDistance: 8
+  interceptionSpeedMultiplier: 1.65
+  approachSideways: 1.25
   attack: {fileID: 11400000, guid: 1534770f863b49bf83d49880512a1ac5, type: 2}
-  xpReward: 2
+  xpReward: 3
   deathEffect: {fileID: 8059247459767824252, guid: e3097d4434777b7beb3f0fb2e0ed7552, type: 3}

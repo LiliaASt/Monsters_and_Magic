@@ -1,4 +1,23 @@
+using System;
 using UnityEngine;
+
+public enum ProjectileAim
+{
+    Target,
+    Predictive
+}
+
+[Serializable]
+public sealed class PredictiveAimSettings
+{
+    [Min(.05f)] public float windup = .54f;
+    [Min(0f)] public float minimumRange;
+    [Min(0f)] public float initialCooldownJitter;
+    [Min(0f)] public float spawnAdvance;
+    public Vector3 visualOffset;
+    [Tooltip("Allow the projectile to travel its full Max Distance after a target enters casting range.")]
+    public bool useFullTravelDistance;
+}
 
 public enum ProjectileMotion
 {
@@ -21,6 +40,9 @@ public class ProjectileAttackDefinition : AttackDefinition
     public Projectile prefab;
     public ProjectileMotion motion;
     public ProjectileImpact impact;
+    [Tooltip("Predictive aim leads target movement and locks the firing heading during preparation.")]
+    public ProjectileAim aim;
+    public PredictiveAimSettings prediction = new();
 
     [Min(0.01f)] public float duration = 3f;
     [Min(0f)] public float speed = 8f;
@@ -33,7 +55,7 @@ public class ProjectileAttackDefinition : AttackDefinition
     public AnimationCurve lateralOffset =
         AnimationCurve.Constant(0f, 1f, 0f);
 
-    [Tooltip("Curve projectiles blend into a direct homing push near the target (missiles: yes, fireballs: no).")]
+    [Tooltip("Curve projectiles can blend into direct tracking near the target.")]
     public bool curveHoming;
 
     public AnimationCurve homingTurnSpeed =
@@ -47,13 +69,21 @@ public class ProjectileAttackDefinition : AttackDefinition
     [Tooltip("TimedExplosion: damage dealt when flying through an enemy.")]
     [Min(0f)] public float pierceDamage = 8f;
 
-    [Tooltip("TimedExplosion: damage dealt by the final explosion.")]
-    [Min(0f)] public float explosionDamage = 10f;
     public GameObject flightEffect;
     public GameObject hitEffect;
 
+    [Tooltip("Target status that activates a Projectile Status Duration On Marked talent.")]
+    public StatusEffectConfig statusDurationTrigger;
+
+    internal float GetSpeedMultiplier(AttackInstance attack) =>
+        1f + (attack?.Talents.Get(TalentEffect.ProjectileSpeed, this) ?? 0f);
+
+    internal virtual float GetStatusDurationMultiplier(CombatTeam team) => 1f;
+
     public override IAttack Create()
     {
-        return new ProjectileAttack(this);
+        return aim == ProjectileAim.Predictive
+            ? new PredictiveProjectileAttack(this, prediction)
+            : new ProjectileAttack(this);
     }
 }

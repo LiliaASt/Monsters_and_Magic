@@ -18,3 +18,7 @@ MonoBehaviour:
   location: {fileID: 11400000, guid: e58ad6c8a2ec1770a8d888a9300ecbfb, type: 2}
   waveRules: {fileID: 11400000, guid: fadc2badd75140feae29c717c4c4c33d, type: 2}
   waveCount: 10
+  levelBaseXp: 12
+  levelGrowth: 1.35
+  levelLinearGrowthAfter: 7
+  levelLinearXpPerLevel: 6.5

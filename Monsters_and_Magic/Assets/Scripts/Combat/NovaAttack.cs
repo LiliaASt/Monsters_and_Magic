@@ -1,18 +1,18 @@
-using System.Collections.Generic;
 using UnityEngine;
 
 public class NovaAttack : IAttack
 {
     private readonly float radius;
     private readonly GameObject castEffect;
+    private readonly GameObject groundEffect;
     private IAttackSource source;
     private AttackInstance attack;
-    private float cooldownTimer;
 
-    public NovaAttack(float radius, GameObject castEffect)
+    public NovaAttack(float radius, GameObject castEffect, GameObject groundEffect = null)
     {
         this.radius = radius;
         this.castEffect = castEffect;
+        this.groundEffect = groundEffect;
     }
 
     public void Initialize(IAttackSource source, AttackInstance attack)
@@ -23,31 +23,41 @@ public class NovaAttack : IAttack
 
     public bool Tick()
     {
-        cooldownTimer -= Time.deltaTime;
+        attack.TickCooldown(Time.deltaTime);
         AttackStats stats = attack.Stats;
-
-        if (cooldownTimer > 0f || source.TargetHealth == null || source.DistanceToTarget > radius)
+        if (!attack.CanCast(source))
             return false;
 
-        var hit = new HashSet<IDamageable>();
+        float baseRange = attack.Definition.GetStats(attack.Rank).range;
+        float scale = baseRange > 0f ? stats.range / baseRange : 1f;
+        float castRadius = radius * scale;
+        if (!(castRadius > 0f) || !float.IsFinite(castRadius) || source.DistanceToTarget > castRadius)
+            return false;
 
-        foreach (Collider2D collider in Physics2D.OverlapCircleAll(source.Origin.position, radius))
+        AttackImpact impact = attack.Impact;
+        bool hit = false;
+
+        foreach (var target in CombatTargets.InCircle(source.Origin.position, castRadius, source.Team))
         {
-            IDamageable target = CombatTargets.Get(collider, source.Team);
-
-            if (target == null || !hit.Add(target))
-                continue;
-
-            target.Health.TakeDamage(stats.damage);
+            hit = true;
+            ShowGroundEffect(target.Position);
+            impact.Apply(target.Health, stats.damage);
         }
 
-        if (hit.Count == 0)
+        if (!hit)
             return false;
 
         if (castEffect != null)
-            VfxEffect.Spawn(castEffect, source.Origin.position);
+            VfxEffect.Spawn(castEffect, source.Origin.position).transform.localScale *= scale;
+        ShowGroundEffect(source.Origin.position);
 
-        cooldownTimer = stats.cooldown;
+        attack.StartCooldown(stats.cooldown);
         return true;
+    }
+
+    private void ShowGroundEffect(Vector3 position)
+    {
+        if (groundEffect != null)
+            VfxEffect.Spawn(groundEffect, new Vector3(position.x, position.y, 0f));
     }
 }

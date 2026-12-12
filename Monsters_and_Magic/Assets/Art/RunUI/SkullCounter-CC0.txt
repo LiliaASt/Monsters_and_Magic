@@ -1,0 +1,5 @@
+Small Skull by Nikoichu, from 1-bit Pixel Icons.
+Source: https://nikoichu.itch.io/pixel-icons
+Sprite: https://simplepixelart.com/art/small-skull-1-bit-icon
+License: CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/).
+The original pixel art is trimmed and resized for the HUD.

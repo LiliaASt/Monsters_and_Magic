@@ -12,5 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 079bfe99501c41e0b164dc29470d1294, type: 3}
   m_Name: Crystal
   m_EditorClassIdentifier: Assembly-CSharp::ResourceConfig
-  id: 1
-  displayName: Gems
+  id: crystals
+  displayName: "\u041A\u0440\u0438\u0441\u0442\u0430\u043B\u043B\u044B"
+  kind: 1
+  icon: {fileID: 21300000, guid: b3f52a7aafa030244be987f0f5403cc1, type: 3}

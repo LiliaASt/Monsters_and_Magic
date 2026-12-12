@@ -14,19 +14,154 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HeroConfig
   id: hero_default
   displayName: "\u042D\u043B\u044C\u0444"
+  portrait: {fileID: 794531194, guid: e400c24c433464081b5dc12cc9e5484b, type: 3}
+  availableFromStart: 1
   maxHealth: 100
   regenPerSec: 0
   moveSpeed: 3
-  startingAttacks:
-  - {fileID: 11400000, guid: e249278e09ae45b1a4d91a353f5d97d9, type: 2}
-  - {fileID: 11400000, guid: f20d3c40af8d4a228f2caf6d77d5befe, type: 2}
-  - {fileID: 11400000, guid: 66e45559b0024b65aec7dc77cf71412a, type: 2}
-  - {fileID: 11400000, guid: 154ea80d08d8490dbafdb6eab270e21f, type: 2}
+  baseAttack: {fileID: 11400000, guid: c619780b975cb793d9a0395072849281, type: 2}
+  startingAttacks: []
   availableAttacks:
-  - {fileID: 11400000, guid: 66e45559b0024b65aec7dc77cf71412a, type: 2}
-  - {fileID: 11400000, guid: e249278e09ae45b1a4d91a353f5d97d9, type: 2}
-  - {fileID: 11400000, guid: 154ea80d08d8490dbafdb6eab270e21f, type: 2}
-  spriteAtlas: {fileID: 4343727234628468602, guid: 4eb9453648c168dc9b7d8ca5cb250be6, type: 2}
-  idleFps: 4
-  runFps: 10
-  castFps: 6
+  - {fileID: 11400000, guid: c619780b975cb793d9a0395072849281, type: 2}
+  - {fileID: 11400000, guid: 2cdf4ddc4f7d4a3db86db8c52264bf6f, type: 2}
+  - {fileID: 11400000, guid: 22c8a8cecef844b290b848b219b8a6dc, type: 2}
+  classTalents:
+  - id: warrior_reach
+    displayName: "Размах"
+    description: "Дальность взмаха растёт на 4% от базовой за ранг."
+    icon: {fileID: 21300000, guid: 1c3c1fcd7bfd3442882b1cc813bcaf3a, type: 3}
+    attack: {fileID: 11400000, guid: c619780b975cb793d9a0395072849281, type: 2}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 0
+    effect: 0
+    amount: 0.04
+  - id: warrior_counter
+    displayName: "Отпор"
+    description: "После срабатывания щита следующий взмах за 2,5 с бьёт вокруг."
+    icon: {fileID: 21300000, guid: cdb90613229c4de0a666d7e375fc9f9f, type: 3}
+    cardArt: {fileID: 21300000, guid: 1c3c1fcd7bfd3442882b1cc813bcaf3a, type: 3}
+    attack: {fileID: 11400000, guid: c619780b975cb793d9a0395072849281, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: 22c8a8cecef844b290b848b219b8a6dc, type: 2}
+    prerequisiteTalentId:
+    requiredAttackRank: 1
+    maxRank: 1
+    rarity: 0
+    effect: 3
+    amount: 2.5
+  - id: warrior_counter_follow
+    displayName: "Выдержка"
+    description: "Время для ответного взмаха увеличивается на 1,5 с."
+    icon: {fileID: 21300000, guid: cdb90613229c4de0a666d7e375fc9f9f, type: 3}
+    cardArt: {fileID: 21300000, guid: 1c3c1fcd7bfd3442882b1cc813bcaf3a, type: 3}
+    attack: {fileID: 11400000, guid: c619780b975cb793d9a0395072849281, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: 22c8a8cecef844b290b848b219b8a6dc, type: 2}
+    prerequisiteTalentId: warrior_counter
+    requiredAttackRank: 1
+    maxRank: 1
+    rarity: 0
+    effect: 3
+    amount: 1.5
+    choiceGroup: warrior_counter_follow
+  - id: warrior_counter_riposte
+    displayName: "Сильный отпор"
+    description: "Ответный взмах после блока наносит на 25% больше урона."
+    icon: {fileID: 21300000, guid: cdb90613229c4de0a666d7e375fc9f9f, type: 3}
+    cardArt: {fileID: 21300000, guid: 1c3c1fcd7bfd3442882b1cc813bcaf3a, type: 3}
+    attack: {fileID: 11400000, guid: c619780b975cb793d9a0395072849281, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: 22c8a8cecef844b290b848b219b8a6dc, type: 2}
+    prerequisiteTalentId: warrior_counter
+    requiredAttackRank: 1
+    maxRank: 1
+    rarity: 0
+    effect: 36
+    amount: 0.25
+    choiceGroup: warrior_counter_follow
+  - id: warrior_guard_blades
+    displayName: "Разгон клинков"
+    description: "После блока щитом орбитальные клинки вращаются на 75% быстрее в течение 2,4 с."
+    icon: {fileID: 21300000, guid: a5755300507547db8a17f7c7e71544e4, type: 3}
+    attack: {fileID: 11400000, guid: 2cdf4ddc4f7d4a3db86db8c52264bf6f, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: 22c8a8cecef844b290b848b219b8a6dc, type: 2}
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 0
+    effect: 19
+    amount: 0.75
+  - id: warrior_guard_blades_follow
+    displayName: "Стальной вихрь"
+    description: "Разгон после блока добавляет ещё 35% базовой скорости вращения."
+    icon: {fileID: 21300000, guid: a5755300507547db8a17f7c7e71544e4, type: 3}
+    attack: {fileID: 11400000, guid: 2cdf4ddc4f7d4a3db86db8c52264bf6f, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: 22c8a8cecef844b290b848b219b8a6dc, type: 2}
+    prerequisiteTalentId: warrior_guard_blades
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 0
+    effect: 19
+    amount: 0.35
+    choiceGroup: warrior_guard_blades_follow
+  - id: warrior_guard_blades_guard
+    displayName: "Широкая стража"
+    description: "Клинки проходят на 8% дальше от героя."
+    icon: {fileID: 21300000, guid: a5755300507547db8a17f7c7e71544e4, type: 3}
+    attack: {fileID: 11400000, guid: 2cdf4ddc4f7d4a3db86db8c52264bf6f, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: 22c8a8cecef844b290b848b219b8a6dc, type: 2}
+    prerequisiteTalentId: warrior_guard_blades
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 0
+    effect: 17
+    amount: 0.08
+    choiceGroup: warrior_guard_blades_follow
+  - id: warrior_temper
+    displayName: "Закалённое лезвие"
+    description: "Взмах наносит на 8% больше урона за ранг."
+    icon: {fileID: 21300000, guid: 1c3c1fcd7bfd3442882b1cc813bcaf3a, type: 3}
+    attack: {fileID: 11400000, guid: c619780b975cb793d9a0395072849281, type: 2}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 15
+    maxRank: 2
+    rarity: 0
+    effect: 34
+    amount: 0.08
+  - id: warrior_counter_mastery
+    displayName: "Ответный темп"
+    description: "Скорость перезарядки взмаха после изучения контратаки растёт на 8% за ранг."
+    icon: {fileID: 21300000, guid: 1c3c1fcd7bfd3442882b1cc813bcaf3a, type: 3}
+    attack: {fileID: 11400000, guid: c619780b975cb793d9a0395072849281, type: 2}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 22
+    maxRank: 2
+    rarity: 0
+    effect: 32
+    amount: 0.08
+    prerequisiteChoiceGroup: warrior_counter_follow
+  - id: warrior_guard_blades_mastery
+    displayName: "Закалённый круг"
+    description: "Урон контакта клинков растёт на 7% за ранг."
+    icon: {fileID: 21300000, guid: a5755300507547db8a17f7c7e71544e4, type: 3}
+    attack: {fileID: 11400000, guid: 2cdf4ddc4f7d4a3db86db8c52264bf6f, type: 2}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 22
+    maxRank: 2
+    rarity: 0
+    effect: 34
+    amount: 0.07
+    prerequisiteChoiceGroup: warrior_guard_blades_follow
+  animationProfile: {fileID: 11400000, guid: d2fdb49c9a724936a9c77b8c9404ecf9, type: 2}

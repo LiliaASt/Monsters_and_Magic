@@ -13,10 +13,145 @@ MonoBehaviour:
   m_Name: Hero1_MagicMissile
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileAttackDefinition
   id: hero1_magicmissile
+  displayName: "Магическая стрела"
+  damageType: 1
+  talents:
+  - id: missile_quick
+    displayName: "Быстрая стрела"
+    description: "Стрела летит на 18% быстрее."
+    icon: {fileID: 21300000, guid: 979efbd38c855f692a2e83b376a8f13d, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 7
+    amount: 0.18
+  - id: missile_pierce
+    displayName: "Пробой"
+    description: "Стрела проходит ещё через двух врагов."
+    icon: {fileID: 21300000, guid: 979efbd38c855f692a2e83b376a8f13d, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 2
+    effect: 4
+    amount: 2
+  - id: missile_split
+    displayName: "Осколки"
+    description: "Первое попадание выпускает два осколка в соседние цели."
+    icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+    cardArt: {fileID: 21300000, guid: 979efbd38c855f692a2e83b376a8f13d, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 2
+    effect: 5
+    amount: 2
+  - id: missile_pierce_follow
+    displayName: "Сквозной выстрел"
+    description: "Пробой достаёт ещё одну цель на линии."
+    icon: {fileID: 21300000, guid: 979efbd38c855f692a2e83b376a8f13d, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: missile_pierce
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 4
+    amount: 1
+    choiceGroup: missile_pierce_follow
+  - id: missile_pierce_tempo
+    displayName: "Беглая стрельба"
+    description: "Пробивающая стрела восстанавливается на 9% быстрее."
+    icon: {fileID: 21300000, guid: 979efbd38c855f692a2e83b376a8f13d, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: missile_pierce
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 32
+    amount: 0.09
+    choiceGroup: missile_pierce_follow
+  - id: missile_split_follow
+    displayName: "Острые осколки"
+    description: "Осколки получают ещё 15% урона исходной стрелы."
+    icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+    cardArt: {fileID: 21300000, guid: 979efbd38c855f692a2e83b376a8f13d, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: missile_split
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 6
+    amount: 0.15
+    choiceGroup: missile_split_follow
+  - id: missile_split_spray
+    displayName: "Ещё один осколок"
+    description: "При попадании вылетает дополнительный осколок."
+    icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+    cardArt: {fileID: 21300000, guid: 979efbd38c855f692a2e83b376a8f13d, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: missile_split
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 5
+    amount: 1
+    choiceGroup: missile_split_follow
+  - id: missile_pierce_mastery
+    displayName: "Ритм пробоя"
+    description: "Скорость перезарядки стрелы растёт на 8% за ранг."
+    icon: {fileID: 21300000, guid: 979efbd38c855f692a2e83b376a8f13d, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 20
+    maxRank: 2
+    rarity: 1
+    effect: 32
+    amount: 0.08
+    prerequisiteChoiceGroup: missile_pierce_follow
+  - id: missile_split_mastery
+    displayName: "Сильные осколки"
+    description: "Стрела и её осколки наносят на 6% больше урона за ранг."
+    icon: {fileID: 21300000, guid: 979efbd38c855f692a2e83b376a8f13d, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 20
+    maxRank: 2
+    rarity: 1
+    effect: 34
+    amount: 0.06
+    prerequisiteChoiceGroup: missile_split_follow
   ranks:
   - damage: 5
     range: 14
     cooldown: 1
+  - damage: 7
+    range: 14
+    cooldown: 0.95
+  - damage: 9
+    range: 14
+    cooldown: 0.9
+  - damage: 12
+    range: 14
+    cooldown: 0.85
+  - damage: 15
+    range: 14
+    cooldown: 0.8
+  icon: {fileID: 21300000, guid: 979efbd38c855f692a2e83b376a8f13d, type: 3}
   prefab: {fileID: 1140000000000000000, guid: d73efb33c93a4defb5c73b931e1515ff, type: 3}
   motion: 0
   impact: 0
@@ -119,5 +254,6 @@ MonoBehaviour:
   returnSpeed: 43.3
   maxHits: 1
   explosionRadius: 2
+  pierceDamage: 8
   flightEffect: {fileID: 1285828763246683243, guid: 06a03d5008c9cdc27b6ac602ae6ea8e2, type: 3}
   hitEffect: {fileID: 6777336083360735392, guid: 89d38f03845a3db3490efc2f5676875c, type: 3}

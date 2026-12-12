@@ -1,5 +1,5 @@
+using System;
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 [RequireComponent(typeof(ShopView))]
 public class ShopController : MonoBehaviour
@@ -7,6 +7,7 @@ public class ShopController : MonoBehaviour
     [SerializeField] private ShopConfig shopConfig;
 
     private ShopView view;
+    private Offer[] offers;
 
     private void Awake()
     {
@@ -21,9 +22,18 @@ public class ShopController : MonoBehaviour
             return;
         }
 
-        view.SetDamageButtonClick(BuyDamage);
-        view.SetHealthButtonClick(BuyHealth);
-        view.SetSpeedButtonClick(BuySpeed);
+        offers = new[]
+        {
+            new Offer(view.DamageUpgrade, shopConfig.damageUpgradeCosts, shopConfig.maxDamageLevel,
+                hero => hero.DamageLevel, hero => hero.UpgradeDamage()),
+            new Offer(view.HealthUpgrade, shopConfig.healthUpgradeCosts, shopConfig.maxHealthLevel,
+                hero => hero.HealthLevel, hero => hero.UpgradeHealth()),
+            new Offer(view.SpeedUpgrade, shopConfig.attackSpeedUpgradeCosts, shopConfig.maxAttackSpeedLevel,
+                hero => hero.AttackSpeedLevel, hero => hero.UpgradeAttackSpeed())
+        };
+
+        foreach (Offer offer in offers)
+            offer.Row.Bind(() => Buy(offer));
         view.SetBackButtonClick(GoBack);
 
         Refresh();
@@ -33,73 +43,60 @@ public class ShopController : MonoBehaviour
     {
         var player = GameContext.Instance.Player;
         var hero = player.SelectedHero;
-        int crystals = player.Resources.Get("crystals");
+        int crystals = player.Resources.Get(CurrencyIds.Crystals);
 
         view.SetCrystals(crystals);
 
-        int dmgCost = GetCost(shopConfig.damageUpgradeCosts, hero.DamageLevel);
-        view.SetDamageUpgrade(hero.DamageLevel, shopConfig.maxDamageLevel, dmgCost, crystals >= dmgCost);
-
-        int hpCost = GetCost(shopConfig.healthUpgradeCosts, hero.HealthLevel);
-        view.SetHealthUpgrade(hero.HealthLevel, shopConfig.maxHealthLevel, hpCost, crystals >= hpCost);
-
-        int spdCost = GetCost(shopConfig.attackSpeedUpgradeCosts, hero.AttackSpeedLevel);
-        view.SetSpeedUpgrade(hero.AttackSpeedLevel, shopConfig.maxAttackSpeedLevel, spdCost, crystals >= spdCost);
+        foreach (Offer offer in offers)
+        {
+            int level = offer.GetLevel(hero);
+            offer.Row.Show(level, offer.MaxLevel, offer.GetPrice(level), crystals);
+        }
     }
 
-    private int GetCost(int[] costs, int level)
+    private void Buy(Offer offer)
     {
-        if (level >= costs.Length) return int.MaxValue;
-        return costs[level];
-    }
-
-    private void BuyDamage()
-    {
-        var player = GameContext.Instance.Player;
+        var context = GameContext.Instance;
+        var player = context.Player;
         var hero = player.SelectedHero;
-        if (hero.DamageLevel >= shopConfig.maxDamageLevel) return;
+        if (offer.GetPrice(offer.GetLevel(hero)) is not int price || !player.Resources.Spend(CurrencyIds.Crystals, price))
+            return;
 
-        int cost = GetCost(shopConfig.damageUpgradeCosts, hero.DamageLevel);
-        if (player.Resources.Get("crystals") < cost) return;
-
-        player.Resources.Spend("crystals", cost);
-        hero.UpgradeDamage();
-        GameContext.Instance.Save();
-        Refresh();
-    }
-
-    private void BuyHealth()
-    {
-        var player = GameContext.Instance.Player;
-        var hero = player.SelectedHero;
-        if (hero.HealthLevel >= shopConfig.maxHealthLevel) return;
-
-        int cost = GetCost(shopConfig.healthUpgradeCosts, hero.HealthLevel);
-        if (player.Resources.Get("crystals") < cost) return;
-
-        player.Resources.Spend("crystals", cost);
-        hero.UpgradeHealth();
-        GameContext.Instance.Save();
-        Refresh();
-    }
-
-    private void BuySpeed()
-    {
-        var player = GameContext.Instance.Player;
-        var hero = player.SelectedHero;
-        if (hero.AttackSpeedLevel >= shopConfig.maxAttackSpeedLevel) return;
-
-        int cost = GetCost(shopConfig.attackSpeedUpgradeCosts, hero.AttackSpeedLevel);
-        if (player.Resources.Get("crystals") < cost) return;
-
-        player.Resources.Spend("crystals", cost);
-        hero.UpgradeAttackSpeed();
-        GameContext.Instance.Save();
+        offer.Upgrade(hero);
+        context.Profile.MarkChanged();
+        context.Save();
         Refresh();
     }
 
     private void GoBack()
     {
-        SceneManager.LoadScene("MainMenu");
+        GameContext.Instance.Flow.OpenMenu();
+    }
+
+    private readonly struct Offer
+    {
+        private readonly int[] prices;
+
+        public readonly ShopView.UpgradeRow Row;
+        public readonly int MaxLevel;
+        public readonly Func<Hero, int> GetLevel;
+        public readonly Action<Hero> Upgrade;
+
+        public Offer(ShopView.UpgradeRow row, int[] prices, int maxLevel, Func<Hero, int> getLevel, Action<Hero> upgrade)
+        {
+            Row = row;
+            this.prices = prices;
+            MaxLevel = maxLevel;
+            GetLevel = getLevel;
+            Upgrade = upgrade;
+        }
+
+        public int? GetPrice(int level)
+        {
+            if (level < 0 || level >= MaxLevel || prices == null || level >= prices.Length || prices[level] < 0)
+                return null;
+
+            return prices[level];
+        }
     }
 }

@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: 85c5a608356b51f4bb22b3c4bdcebf04
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5968408157002310678
+    second: Spider_01
+  - first:
+      213: -3895185023105870815
+    second: Spider_02
+  - first:
+      213: 5642359832809854091
+    second: Spider_03
+  - first:
+      213: -1650555313166787556
+    second: Spider_04
+  - first:
+      213: 8628657403349127672
+    second: Spider_05
+  - first:
+      213: 6051542598135863729
+    second: Spider_06
+  - first:
+      213: 3669480487849252733
+    second: Spider_07
+  - first:
+      213: 7273308325860890345
+    second: Spider_08
+  - first:
+      213: -7498617142595726490
+    second: Spider_09
+  - first:
+      213: 5225181805698243401
+    second: Spider_10
+  - first:
+      213: 4598100369349106918
+    second: Spider_11
+  - first:
+      213: 9053113768968082384
+    second: Spider_12
+  - first:
+      213: 7869247078557700596
+    second: Spider_13
+  - first:
+      213: 2302461382197665764
+    second: Spider_14
+  - first:
+      213: -6432830494365229266
+    second: Spider_15
+  - first:
+      213: 8210739729954460994
+    second: Spider_16
+  - first:
+      213: 7116967643230655326
+    second: Spider_17
+  - first:
+      213: 7122578550192494247
+    second: Spider_18
+  - first:
+      213: -4676743587213715683
+    second: Spider_19
+  - first:
+      213: 2893408215678604292
+    second: Spider_20
+  - first:
+      213: 1181389955438695218
+    second: Spider_21
+  - first:
+      213: 880058527927457802
+    second: Spider_22
+  - first:
+      213: 875221962664203483
+    second: Spider_23
+  - first:
+      213: 2266105135835601576
+    second: Spider_24
+  - first:
+      213: 7626957543436408643
+    second: Spider_25
+  - first:
+      213: -5023068529487814928
+    second: Spider_26
+  - first:
+      213: 6909828960291477253
+    second: Spider_27
+  - first:
+      213: 6499409145891345036
+    second: Spider_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 2
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 184
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Spider_01
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 83
+        width: 406
+        height: 317
+      alignment: 9
+      pivot: {x: 0.45320197, y: 0.00630915}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb55573764fb2da0800000000000000
+      internalID: -5968408157002310678
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_02
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 454
+        width: 411
+        height: 323
+      alignment: 9
+      pivot: {x: 0.48418491, y: 0.02167183}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1245a5bebd581f9c0800000000000000
+      internalID: -3895185023105870815
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_03
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 96
+        width: 368
+        height: 302
+      alignment: 9
+      pivot: {x: 0.57336957, y: 0.00662252}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8450999f50bd4e40800000000000000
+      internalID: 5642359832809854091
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_04
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 1681
+        width: 353
+        height: 298
+      alignment: 9
+      pivot: {x: 0.51274788, y: 0.01006711}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1c5f8c00bc0819e0800000000000000
+      internalID: -1650555313166787556
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_05
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1662
+        width: 379
+        height: 317
+      alignment: 9
+      pivot: {x: 0.41160950, y: 0.00630915}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f15b2711362fb770800000000000000
+      internalID: 8628657403349127672
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_06
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 456
+        width: 376
+        height: 339
+      alignment: 9
+      pivot: {x: 0.43617021, y: 0.04129794}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b958093ee56bf350800000000000000
+      internalID: 6051542598135863729
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_07
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2449
+        width: 375
+        height: 339
+      alignment: 9
+      pivot: {x: 0.44533333, y: 0.04719764}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d775b7cdf0d9ce230800000000000000
+      internalID: 3669480487849252733
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_08
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 1249
+        width: 371
+        height: 336
+      alignment: 9
+      pivot: {x: 0.46630728, y: 0.03869048}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e654d0036bffe460800000000000000
+      internalID: 7273308325860890345
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_09
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 1638
+        width: 370
+        height: 331
+      alignment: 9
+      pivot: {x: 0.46756757, y: 0.03625378}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6635dec207f8fe790800000000000000
+      internalID: -7498617142595726490
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_10
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 2068
+        width: 369
+        height: 325
+      alignment: 9
+      pivot: {x: 0.47425474, y: 0.03076923}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b5a770b23938840800000000000000
+      internalID: 5225181805698243401
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_11
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 2024
+        width: 367
+        height: 322
+      alignment: 9
+      pivot: {x: 0.47411444, y: 0.02795031}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec55a49cebbfcf30800000000000000
+      internalID: 4598100369349106918
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_12
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 1260
+        width: 367
+        height: 322
+      alignment: 9
+      pivot: {x: 0.47411444, y: 0.02795031}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d35a86e10f13ad70800000000000000
+      internalID: 9053113768968082384
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_13
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 1641
+        width: 367
+        height: 327
+      alignment: 9
+      pivot: {x: 0.47411444, y: 0.02446483}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1563f568e253d60800000000000000
+      internalID: 7869247078557700596
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_14
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 1255
+        width: 378
+        height: 327
+      alignment: 9
+      pivot: {x: 0.46031746, y: 0.02752294}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef52fa9d6cf3ff10800000000000000
+      internalID: 2302461382197665764
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_15
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1280
+        width: 474
+        height: 326
+      alignment: 9
+      pivot: {x: 0.36919831, y: 0.02760736}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f5f0b7fbef9b6a0800000000000000
+      internalID: -6432830494365229266
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_16
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 458
+        width: 476
+        height: 337
+      alignment: 9
+      pivot: {x: 0.36764706, y: 0.02967359}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2455f13384862f170800000000000000
+      internalID: 8210739729954460994
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_17
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 63
+        width: 476
+        height: 339
+      alignment: 9
+      pivot: {x: 0.36764706, y: 0.02949853}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5356bc3d5c84c260800000000000000
+      internalID: 7116967643230655326
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_18
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 851
+        width: 477
+        height: 348
+      alignment: 9
+      pivot: {x: 0.36687631, y: 0.03448276}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a65a01547b78d260800000000000000
+      internalID: 7122578550192494247
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_19
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 833
+        width: 477
+        height: 360
+      alignment: 9
+      pivot: {x: 0.36687631, y: 0.03333333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d175a826c7ed81fb0800000000000000
+      internalID: -4676743587213715683
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_20
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 2035
+        width: 475
+        height: 352
+      alignment: 9
+      pivot: {x: 0.36842105, y: 0.03977273}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40458b53173772820800000000000000
+      internalID: 2893408215678604292
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_21
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 2025
+        width: 368
+        height: 321
+      alignment: 9
+      pivot: {x: 0.48097826, y: 0.04672897}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233532bb7e3256010800000000000000
+      internalID: 1181389955438695218
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_22
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 874
+        width: 368
+        height: 319
+      alignment: 9
+      pivot: {x: 0.47826087, y: 0.04702194}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a085ba28198963c00800000000000000
+      internalID: 880058527927457802
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_23
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 484
+        width: 367
+        height: 307
+      alignment: 9
+      pivot: {x: 0.46866485, y: 0.04885993}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd45838ecb9652c00800000000000000
+      internalID: 875221962664203483
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_24
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 2447
+        width: 372
+        height: 341
+      alignment: 9
+      pivot: {x: 0.46774194, y: 0.03225806}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa5b2d5d92d27f10800000000000000
+      internalID: 2266105135835601576
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_25
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 2443
+        width: 368
+        height: 345
+      alignment: 9
+      pivot: {x: 0.48641304, y: 0.00579710}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3475385f97568d960800000000000000
+      internalID: 7626957543436408643
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_26
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 2402
+        width: 357
+        height: 386
+      alignment: 9
+      pivot: {x: 0.50140056, y: 0.00518135}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe5f6929c97a4ab0800000000000000
+      internalID: -5023068529487814928
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_27
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 46
+        width: 328
+        height: 382
+      alignment: 9
+      pivot: {x: 0.53658537, y: 0.00523560}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50751ec54d4a4ef50800000000000000
+      internalID: 6909828960291477253
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Spider_28
+      rect:
+        serializedVersion: 2
+        x: 1525
+        y: 847
+        width: 283
+        height: 357
+      alignment: 9
+      pivot: {x: 0.62544170, y: 0.00560224}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData:
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8257cece2a823a50800000000000000
+      internalID: 6499409145891345036
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Spider_01: -5968408157002310678
+      Spider_02: -3895185023105870815
+      Spider_03: 5642359832809854091
+      Spider_04: -1650555313166787556
+      Spider_05: 8628657403349127672
+      Spider_06: 6051542598135863729
+      Spider_07: 3669480487849252733
+      Spider_08: 7273308325860890345
+      Spider_09: -7498617142595726490
+      Spider_10: 5225181805698243401
+      Spider_11: 4598100369349106918
+      Spider_12: 9053113768968082384
+      Spider_13: 7869247078557700596
+      Spider_14: 2302461382197665764
+      Spider_15: -6432830494365229266
+      Spider_16: 8210739729954460994
+      Spider_17: 7116967643230655326
+      Spider_18: 7122578550192494247
+      Spider_19: -4676743587213715683
+      Spider_20: 2893408215678604292
+      Spider_21: 1181389955438695218
+      Spider_22: 880058527927457802
+      Spider_23: 875221962664203483
+      Spider_24: 2266105135835601576
+      Spider_25: 7626957543436408643
+      Spider_26: -5023068529487814928
+      Spider_27: 6909828960291477253
+      Spider_28: 6499409145891345036
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: https://spritesheetgenerator.online/share/tb8wjqcs52159xn
+  assetBundleName: 
+  assetBundleVariant: 

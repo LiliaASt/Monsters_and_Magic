@@ -17,9 +17,9 @@ public class Player
         IReadOnlyDictionary<string, HeroConfig> heroConfigs)
     {
         this.state = state;
-        heroes = state.heroes.ToDictionary(
-            heroState => heroState.id,
-            heroState => new Hero(heroConfigs[heroState.id], heroState));
+        heroes = state.heroes
+            .Where(heroState => heroConfigs.ContainsKey(heroState.id))
+            .ToDictionary(heroState => heroState.id, heroState => new Hero(heroConfigs[heroState.id], heroState));
         Resources = new ResourceWallet(state.resources);
     }
 
@@ -28,9 +28,15 @@ public class Player
         state.playerName = value;
     }
 
-    public void SelectHero(string id)
+    public bool SelectHero(string id)
     {
+        if (string.IsNullOrEmpty(id) || id == state.selectedHeroId || !heroes.ContainsKey(id))
+            return false;
+
         state.selectedHeroId = id;
+        state.sync.pending = true;
+        state.sync.revision++;
+        return true;
     }
 
     public bool ApplyRun(RunResult result, RunRewards rewards, string runId)

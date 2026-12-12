@@ -4,7 +4,7 @@ using System.Collections.Generic;
 [Serializable]
 public class ProfileState
 {
-    public const int CurrentVersion = 3;
+    public const int CurrentVersion = 5;
 
     public int version = CurrentVersion;
     public string playerName = "";
@@ -14,14 +14,20 @@ public class ProfileState
     public PlayerStatsState stats = new();
     public SyncState sync = new();
 
-    public void Migrate()
+    public bool Migrate()
     {
+        bool changed = version < CurrentVersion || resources == null;
         if (version < 3)
         {
             stats = new PlayerStatsState();
             sync = new SyncState();
-            version = 3;
         }
+
+        if (version < CurrentVersion)
+            version = CurrentVersion;
+
+        resources ??= new List<ResourceState>();
+        return changed;
     }
 }
 

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="wing" gradientUnits="userSpaceOnUse" x1="43" y1="41" x2="112" y2="98">
+      <stop offset="0%" stop-color="#fbfcdb"/>
+      <stop offset="29%" stop-color="#b8e3ed"/>
+      <stop offset="68%" stop-color="#69a7c7"/>
+      <stop offset="100%" stop-color="#456089"/>
+    </linearGradient>
+    <linearGradient id="leather" gradientUnits="userSpaceOnUse" x1="84" y1="69" x2="148" y2="151">
+      <stop offset="0%" stop-color="#b1d5e0"/>
+      <stop offset="38%" stop-color="#608aa7"/>
+      <stop offset="72%" stop-color="#3b587c"/>
+      <stop offset="100%" stop-color="#202e52"/>
+    </linearGradient>
+    <linearGradient id="steel" gradientUnits="userSpaceOnUse" x1="90" y1="91" x2="160" y2="140">
+      <stop offset="0%" stop-color="#f9f8d7"/>
+      <stop offset="48%" stop-color="#a0c6d9"/>
+      <stop offset="100%" stop-color="#6587a7"/>
+    </linearGradient>
+  </defs>
+  <path d="M18 146h43l-18 7H11zm3 14h80l-33 8H8zm18-32h42l-16 7H30z" fill="#5b9bc4" opacity=".82"/>
+  <path d="M33 142h42l-15 6H21zm-4 17h37l-12 5H17z" fill="#c9f1fb"/>
+  <path d="M115 77C83 69 57 53 24 25c-8 18 2 38 23 51l-19-4c3 15 15 25 37 33l-19 1c10 12 25 17 49 17l-13 6c20 8 40-7 52-28z"
+        fill="url(#wing)" stroke="#233955" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 34c16 23 40 37 70 52M42 77c14 13 32 21 52 26m-37 5c11 8 25 12 39 11"
+        fill="none" stroke="#f1fbf2" stroke-width="4" stroke-linecap="round" opacity=".89"/>
+  <path d="m104 69 37 12-4 32c5 11 13 14 27 16 16 2 18 16 12 25-18 8-40 12-70 11l-33-2-2-23 17-47z"
+        fill="url(#leather)" stroke="#242b49" stroke-width="8" stroke-linejoin="round"/>
+  <path d="m84 108 15-32 41 8-5 16-35-9-7 20z" fill="url(#steel)" stroke="#485e7f" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m90 122 39-12 8 12-39 16z" fill="#253b60" stroke="#7499b2" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m109 119 13-5 6 13-14 5zm-10 3 6 10-9 3-5-10z" fill="#d5e0d6" stroke="#506c8c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M80 149c17 3 35 3 54 0 12-2 23-8 38-9l2 13c-28 11-68 13-96 7z" fill="url(#steel)"/>
+  <path d="M140 130c7 5 17 5 25 6m-76 9 7 1" fill="none" stroke="#edf9f4" stroke-width="4" stroke-linecap="round"/>
+  <path d="m160 71 4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#d4f1ed"/>
+</svg>

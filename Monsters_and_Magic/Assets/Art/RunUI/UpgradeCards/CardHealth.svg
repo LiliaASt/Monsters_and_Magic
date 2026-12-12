@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <defs>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="52" y1="31" x2="146" y2="158">
+      <stop offset="0" stop-color="#fff1c9"/>
+      <stop offset=".48" stop-color="#ec566e"/>
+      <stop offset="1" stop-color="#601330"/>
+    </linearGradient>
+    <radialGradient id="fromShadow" gradientUnits="userSpaceOnUse" cx="105" cy="93" r="115">
+      <stop offset="0%" stop-color="#6f2360"/>
+      <stop offset="56%" stop-color="#1b103e"/>
+      <stop offset="100%" stop-color="#090617"/>
+    </radialGradient>
+  </defs>
+  <rect width="192" height="192" fill="url(#fromShadow)"/>
+  <path d="M0 151C36 127 49 103 83 92c-31 31-37 47-83 70zM75 186c39-30 70-34 117-88v23c-25 34-66 50-117 65zM58 31c28-12 57-23 95-28l-39 16z" fill="#35126b" opacity=".34"/>
+  <path d="M-5 161c40-10 55-47 80-53-27 21-40 48-80 62zM109 179c32-21 56-46 83-67v13c-22 33-55 43-83 54zM118 55c29-7 54-25 74-43v13c-21 24-37 28-74 30z" fill="#cc427d" opacity=".21"/>
+  <path d="M-4 118c22-8 43-30 75-38-31 20-46 36-75 41zm1 61c26-3 52-14 66-26-14 16-45 33-66 33zm117-15c31-17 53-32 78-59-22 32-48 54-78 59z" fill="#7145b4" opacity=".19"/>
+  <path d="M96 151 42 105c-40-35 2-82 35-61 8 4 14 10 19 17 10-13 22-21 36-21 33 0 46 37 19 63z" fill="url(#face)" stroke="#321f31" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M96 145 43 102c-8-7-13-17-12-25 16 24 42 29 65 26 19-2 42-11 60-27-1 9-7 19-15 25z" fill="#7e3b52" opacity=".56"/>
+  <path d="M46 69c5-12 17-17 29-11" fill="none" stroke="#f9d1c5" stroke-width="5" stroke-linecap="round"/>
+  <path d="M91 80h10v13h13v10h-13v13H91v-13H78V93h13z" fill="#ffe1ce"/>
+</svg>

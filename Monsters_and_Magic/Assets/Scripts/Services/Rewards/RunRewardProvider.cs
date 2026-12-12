@@ -9,10 +9,13 @@ using UnityEngine;
 public class RunRewardProvider : ScriptableObject
 {
     [SerializeField] private RunRewardRule[] rules = Array.Empty<RunRewardRule>();
+    [SerializeField] private string defeatHint;
 
     public RunRewards GetRewards(RunResult result)
     {
         Dictionary<ResourceConfig, int> amounts = new();
+        var lines = new List<(ResourceAmount Reward, string Reason)>();
+        bool hasReasons = false;
 
         foreach (RunRewardRule rule in rules)
         {
@@ -20,6 +23,9 @@ public class RunRewardProvider : ScriptableObject
 
             if (amount <= 0)
                 continue;
+
+            lines.Add((new ResourceAmount(rule.Resource, amount), rule.Reason));
+            hasReasons |= !string.IsNullOrEmpty(rule.Reason);
 
             if (amounts.TryGetValue(rule.Resource, out int current))
                 amounts[rule.Resource] = current + amount;
@@ -31,6 +37,6 @@ public class RunRewardProvider : ScriptableObject
             .Select(item => new ResourceAmount(item.Key, item.Value))
             .ToArray();
 
-        return new RunRewards(rewards);
+        return new RunRewards(rewards, hasReasons ? lines : null, defeatHint);
     }
 }

@@ -14,6 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawnTable
   entries:
   - enemy: {fileID: 11400000, guid: 95966a3e9c4b4917b314b282e8bfde42, type: 2}
+    packSize: 3
+    packSpacing: 0.63
+    splitAcrossEdges: 1
     weight:
       serializedVersion: 2
       m_Curve:
@@ -62,8 +65,8 @@ MonoBehaviour:
         weightedMode: 0
         inWeight: 0.33333334
         outWeight: 0.33333334
-      m_PreInfinity: 8
-      m_PostInfinity: 8
+      m_PreInfinity: 2
+      m_PostInfinity: 2
       m_RotationOrder: 4
   - enemy: {fileID: 11400000, guid: 6e35d4f867244ca1b5dd1d33fc3d2b23, type: 2}
     weight:
@@ -71,9 +74,9 @@ MonoBehaviour:
       m_Curve:
       - serializedVersion: 3
         time: 1
-        value: 0
-        inSlope: 0.25
-        outSlope: 0.25
+        value: 0.15
+        inSlope: 0.1
+        outSlope: 0.1
         tangentMode: 0
         weightedMode: 0
         inWeight: 0.33333334
@@ -81,7 +84,7 @@ MonoBehaviour:
       - serializedVersion: 3
         time: 2
         value: 0.25
-        inSlope: 0.25
+        inSlope: 0.1
         outSlope: 0.2
         tangentMode: 0
         weightedMode: 0
@@ -114,8 +117,8 @@ MonoBehaviour:
         weightedMode: 0
         inWeight: 0.33333334
         outWeight: 0.33333334
-      m_PreInfinity: 8
-      m_PostInfinity: 8
+      m_PreInfinity: 2
+      m_PostInfinity: 2
       m_RotationOrder: 4
   - enemy: {fileID: 11400000, guid: 862d9a6fc75940ef804c310f38f25cd6, type: 2}
     weight:
@@ -124,8 +127,60 @@ MonoBehaviour:
       - serializedVersion: 3
         time: 1
         value: 0
-        inSlope: 0.0
-        outSlope: 0.0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 4
+        value: 0
+        inSlope: 0
+        outSlope: 0.035
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 5
+        value: 0.035
+        inSlope: 0.035
+        outSlope: 0.00666667
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 8
+        value: 0.055
+        inSlope: 0.00666667
+        outSlope: 0.0075
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 10
+        value: 0.07
+        inSlope: 0.0075
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  - enemy: {fileID: 11400000, guid: c8e908f1a8a159f26ac95cd2659df182, type: 2}
+    weight:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
         tangentMode: 0
         weightedMode: 0
         inWeight: 0.33333334
@@ -133,7 +188,104 @@ MonoBehaviour:
       - serializedVersion: 3
         time: 2
         value: 0
-        inSlope: 0.0
+        inSlope: 0
+        outSlope: 0.04
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 3
+        value: 0.04
+        inSlope: 0.04
+        outSlope: 0.00666667
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 6
+        value: 0.06
+        inSlope: 0.00666667
+        outSlope: 0.005
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 10
+        value: 0.08
+        inSlope: 0.005
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  - enemy: {fileID: 11400000, guid: e7e8623785eeb71c2af84909c074550f, type: 2}
+    weight:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 2
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 3
+        value: 0.32
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 5
+        value: 0.45
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 10
+        value: 0.58
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  - enemy: {fileID: 11400000, guid: ad3ec4c8bae655979b2c2e2dd88a3f9a, type: 2}
+    packSize: 4
+    packSpacing: 0.55
+    weight:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 1
+        value: 0.46
+        inSlope: 0
         outSlope: 0.05
         tangentMode: 0
         weightedMode: 0
@@ -141,31 +293,83 @@ MonoBehaviour:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 3
-        value: 0.05
+        value: 0.56
         inSlope: 0.05
-        outSlope: 0.15000000000000002
-        tangentMode: 0
-        weightedMode: 0
-        inWeight: 0.33333334
-        outWeight: 0.33333334
-      - serializedVersion: 3
-        time: 4
-        value: 0.2
-        inSlope: 0.15000000000000002
-        outSlope: 0.125
+        outSlope: 0.0233333
         tangentMode: 0
         weightedMode: 0
         inWeight: 0.33333334
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 6
-        value: 0.45
-        inSlope: 0.125
-        outSlope: 0.125
+        value: 0.63
+        inSlope: 0.0233333
+        outSlope: 0.0125
         tangentMode: 0
         weightedMode: 0
         inWeight: 0.33333334
         outWeight: 0.33333334
-      m_PreInfinity: 8
-      m_PostInfinity: 8
+      - serializedVersion: 3
+        time: 10
+        value: 0.68
+        inSlope: 0.0125
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  - enemy: {fileID: 11400000, guid: 416d0d06dff745ba80fd15cb3c06d5d4, type: 2}
+    weight:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0.08
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 2
+        value: 0.08
+        inSlope: 0.08
+        outSlope: 0.015
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 4
+        value: 0.11
+        inSlope: 0.015
+        outSlope: 0.01
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 7
+        value: 0.14
+        inSlope: 0.01
+        outSlope: 0.0133333
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 10
+        value: 0.18
+        inSlope: 0.0133333
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
       m_RotationOrder: 4

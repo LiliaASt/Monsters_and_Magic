@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6486be88abf39cdfdbd447392a76410c, type: 3}
+  m_Name: Enemy_SpiderEgg
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  displayName: "Паучье яйцо"
+  dangerLevel: 1
+  description: "Уязвимая кладка Матери пауков."
+  prefab: {fileID: 2967719575439786096, guid: 7fe508b71e764edbbcd4f13e2755959a, type: 3}
+  maxHealth: 7
+  moveSpeed: 0
+  movement: 8
+  attacks: []
+  xpReward: 0

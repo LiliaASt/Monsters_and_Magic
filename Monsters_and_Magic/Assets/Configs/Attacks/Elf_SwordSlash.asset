@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0927896bbf4b494ca0d22e32bffd5f07, type: 3}
+  m_Name: Elf_SwordSlash
+  m_EditorClassIdentifier: Assembly-CSharp::SlashAttackDefinition
+  id: sword_slash
+  displayName: "\u0412\u0437\u043C\u0430\u0445 \u043C\u0435\u0447\u0430"
+  talents:
+  - id: sword_wide
+    displayName: "Широкий взмах"
+    description: "Увеличивает сектор взмаха на 22 градуса."
+    icon: {fileID: 21300000, guid: 1c3c1fcd7bfd3442882b1cc813bcaf3a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 1
+    maxRank: 1
+    rarity: 1
+    effect: 15
+    amount: 22
+  - id: sword_lunge
+    displayName: "Пронзающий выпад"
+    description: "Узкий выпад пробивает ряд врагов. Дальность +20%, урон +30%."
+    icon: {fileID: 21300000, guid: 882b604b55f24170b574446edaa59987, type: 3}
+    cardArt: {fileID: 21300000, guid: 1c3c1fcd7bfd3442882b1cc813bcaf3a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 2
+    effect: 0
+    amount: 0.2
+  - id: sword_echo
+    displayName: "Обратный взмах"
+    description: "Через миг воин бьёт позади себя."
+    icon: {fileID: 21300000, guid: a5755300507547db8a17f7c7e71544e4, type: 3}
+    cardArt: {fileID: 21300000, guid: 1c3c1fcd7bfd3442882b1cc813bcaf3a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 2
+    effect: 1
+    amount: 0.55
+  - id: sword_lunge_follow
+    displayName: "Волна клинка"
+    description: "После попадания с острия идёт узкая волна. Она наносит 45% базового урона и бьёт на 0,4 ед. дальше за ранг."
+    icon: {fileID: 21300000, guid: 1c3c1fcd7bfd3442882b1cc813bcaf3a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: sword_lunge
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 37
+    amount: 0.4
+    choiceGroup: sword_lunge_follow
+  - id: sword_lunge_tempo
+    displayName: "Ритм выпада"
+    description: "Если выпад ранил хотя бы двух врагов, его следующий откат сокращается на 18% за ранг."
+    icon: {fileID: 21300000, guid: 1c3c1fcd7bfd3442882b1cc813bcaf3a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: sword_lunge
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 38
+    amount: 0.18
+    choiceGroup: sword_lunge_follow
+  - id: sword_echo_follow
+    displayName: "Третий взмах"
+    description: "После удара сзади воин ещё раз бьёт вперёд. Третий взмах наносит 25% базового урона за ранг."
+    icon: {fileID: 21300000, guid: a5755300507547db8a17f7c7e71544e4, type: 3}
+    cardArt: {fileID: 21300000, guid: 1c3c1fcd7bfd3442882b1cc813bcaf3a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: sword_echo
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 39
+    amount: 0.25
+    choiceGroup: sword_echo_follow
+  - id: sword_echo_sweep
+    displayName: "Размашистое эхо"
+    description: "Сектор первого и обратного взмаха становится шире на 14° за ранг."
+    icon: {fileID: 21300000, guid: a5755300507547db8a17f7c7e71544e4, type: 3}
+    cardArt: {fileID: 21300000, guid: 1c3c1fcd7bfd3442882b1cc813bcaf3a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: sword_echo
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 15
+    amount: 14
+    choiceGroup: sword_echo_follow
+  - id: sword_lunge_mastery
+    displayName: "Темп выпада"
+    description: "Скорость перезарядки взмаха растёт на 10% за ранг."
+    icon: {fileID: 21300000, guid: 1c3c1fcd7bfd3442882b1cc813bcaf3a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 20
+    maxRank: 2
+    rarity: 1
+    effect: 32
+    amount: 0.1
+    prerequisiteChoiceGroup: sword_lunge_follow
+  - id: sword_echo_mastery
+    displayName: "Тяжёлое эхо"
+    description: "Обратный взмах наносит ещё 10% от основного урона за ранг."
+    icon: {fileID: 21300000, guid: 1c3c1fcd7bfd3442882b1cc813bcaf3a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 20
+    maxRank: 2
+    rarity: 1
+    effect: 2
+    amount: 0.1
+    prerequisiteChoiceGroup: sword_echo_follow
+  ranks:
+  - damage: 12
+    range: 1.7
+    cooldown: 0.9
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+    statusChanceBonus: 0
+  - damage: 15
+    range: 1.74
+    cooldown: 0.86
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+    statusChanceBonus: 0
+  - damage: 18
+    range: 1.78
+    cooldown: 0.82
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+    statusChanceBonus: 0
+  - damage: 21
+    range: 1.82
+    cooldown: 0.78
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+    statusChanceBonus: 0
+  - damage: 24
+    range: 1.86
+    cooldown: 0.74
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+    statusChanceBonus: 0
+  icon: {fileID: 21300000, guid: 1c3c1fcd7bfd3442882b1cc813bcaf3a, type: 3}
+  statusOnHit: {fileID: 0}
+  arcDegrees: 110
+  targetLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  castEffect: {fileID: 5471280326446268507, guid: 5ab07cb779fc03f1796ca078a4762a9e, type: 3}
+  thrustTalentId: sword_lunge
+  thrustHalfWidth: 0.3
+  thrustDamageMultiplier: 1.3

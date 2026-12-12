@@ -1,69 +1,81 @@
+using TMPro;
 using UnityEngine;
 
-/// <summary>
-/// Animated damage number: pops up with a small punch, floats upward and
-/// fades out. Plain TextMesh in world space - no canvas dependencies.
-/// </summary>
 public class DamagePopup : MonoBehaviour
 {
+    private const float Lifetime = 0.64f;
+    private const float Drift = 0.45f;
+
+    private static readonly Color32 Light = new(250, 239, 218, 255);
+    private static readonly Color32 Gold = new(255, 197, 110, 255);
+    private static Material fallbackMaterial;
+
+    [SerializeField] private TextMeshPro label;
+
     private float age;
-    private TextMesh label;
-    private Vector3 baseScale;
+    private Vector3 origin;
+    private Vector3 up;
 
-    public static DamagePopup Spawn(Vector3 position, float amount)
+    public static DamagePopup Spawn(Vector3 position, float amount, DamagePopup prefab = null)
     {
-        GameObject popup = new GameObject("DamagePopup");
-        popup.transform.position = position + new Vector3(
-            Random.Range(-0.25f, 0.25f), 0.5f, 0f);
+        DamagePopup popup = prefab != null && prefab.label != null
+            ? Instantiate(prefab)
+            : CreateFallback();
 
-        DamagePopup component = popup.AddComponent<DamagePopup>();
-        component.label = popup.AddComponent<TextMesh>();
-        component.label.text = Mathf.RoundToInt(amount).ToString();
-        component.label.fontSize = 64;
-        component.label.characterSize = 0.052f;
-        component.label.anchor = TextAnchor.MiddleCenter;
-        component.label.richText = false;
-
-        component.label.color = amount >= 20f
-            ? new Color(2.2f, 1.4f, 0.4f, 1f)
-            : new Color(2.0f, 2.0f, 2.4f, 1f);
-
-        MeshRenderer renderer = popup.GetComponent<MeshRenderer>();
-        renderer.sortingLayerName = "VFX";
-        renderer.sortingOrder = 900;
-
-        // Face the tilted camera so the digits stand upright on screen.
         Camera camera = Camera.main;
+        popup.up = camera != null ? camera.transform.up : Vector3.up;
+        Vector3 right = camera != null ? camera.transform.right : Vector3.right;
+        Quaternion rotation = camera != null ? camera.transform.rotation : Quaternion.identity;
+        popup.origin = position + popup.up * 0.54f + right * Random.Range(-0.15f, 0.15f);
+        popup.transform.SetPositionAndRotation(popup.origin, rotation);
 
-        if (camera != null)
-            popup.transform.rotation = camera.transform.rotation;
-
-        component.baseScale = Vector3.one;
-        return component;
+        popup.label.SetText("{0}", Mathf.RoundToInt(amount));
+        popup.label.color = amount >= 20f ? Gold : Light;
+        popup.label.alpha = 0f;
+        return popup;
     }
 
-    private void Awake()
+    private static DamagePopup CreateFallback()
     {
-        label = GetComponent<TextMesh>();
-        baseScale = transform.localScale;
+        GameObject popup = new("DamagePopup");
+        DamagePopup component = popup.AddComponent<DamagePopup>();
+        TextMeshPro text = popup.AddComponent<TextMeshPro>();
+        component.label = text;
+
+        text.fontSize = 4.2f;
+        text.fontStyle = FontStyles.Bold;
+        text.alignment = TextAlignmentOptions.Center;
+        text.richText = false;
+        text.textWrappingMode = TextWrappingModes.NoWrap;
+        text.renderer.sortingLayerName = "VFX";
+        text.renderer.sortingOrder = 900;
+
+        Material sourceMaterial = text.fontSharedMaterial;
+        if (fallbackMaterial == null && sourceMaterial != null && sourceMaterial.HasProperty(ShaderUtilities.ID_OutlineWidth))
+        {
+            fallbackMaterial = new Material(sourceMaterial);
+            fallbackMaterial.SetColor(ShaderUtilities.ID_OutlineColor, new Color32(22, 16, 23, 255));
+            fallbackMaterial.SetFloat(ShaderUtilities.ID_OutlineWidth, 0.22f);
+        }
+
+        if (fallbackMaterial != null)
+            text.fontSharedMaterial = fallbackMaterial;
+
+        return component;
     }
 
     private void Update()
     {
-        age += Time.deltaTime;
+        age += Time.unscaledDeltaTime;
+        float progress = Mathf.Clamp01(age / Lifetime);
+        float eased = 1f - (1f - progress) * (1f - progress);
+        transform.position = origin + up * (Drift * eased);
 
-        transform.position += Vector3.up * (1.6f * Time.deltaTime);
+        float fadeIn = Mathf.Clamp01(age / 0.055f);
+        float fadeOut = Mathf.Clamp01((Lifetime - age) / 0.23f);
+        label.alpha = Mathf.Min(fadeIn, fadeOut);
 
-        float punch = age < 0.12f
-            ? Mathf.Lerp(1.6f, 1f, age / 0.12f)
-            : 1f;
-        transform.localScale = baseScale * punch;
-
-        Color color = label.color;
-        color.a = Mathf.Clamp01(1f - (age - 0.45f) / 0.4f);
-        label.color = color;
-
-        if (age >= 0.85f)
+        if (age >= Lifetime)
             Destroy(gameObject);
     }
 }

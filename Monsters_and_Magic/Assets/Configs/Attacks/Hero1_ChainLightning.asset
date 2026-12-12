@@ -13,10 +13,164 @@ MonoBehaviour:
   m_Name: Hero1_ChainLightning
   m_EditorClassIdentifier: Assembly-CSharp::ChainLightningAttackDefinition
   id: hero1_chainlightning
+  displayName: "Цепная молния"
+  damageType: 1
+  talents:
+  - id: lightning_jump
+    displayName: "Длинная цепь"
+    description: "Цепная молния получает один дополнительный скачок."
+    icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 1
+    effect: 9
+    amount: 1
+  - id: lightning_fork
+    displayName: "Разветвлённый разряд"
+    description: "Молния добавляет один скачок по очередной цели."
+    icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    minimumLevel: 1
+    maxRank: 1
+    rarity: 2
+    effect: 9
+    amount: 1
+  - id: lightning_charge
+    displayName: "Грозовой заряд"
+    description: "Оцепенение от молнии действует на 26% дольше."
+    icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    minimumLevel: 1
+    maxRank: 1
+    rarity: 2
+    effect: 33
+    amount: 0.26
+  - id: lightning_fork_follow
+    displayName: "Сильная цепь"
+    description: "Каждый скачок молнии наносит на 9% больше урона."
+    icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: lightning_fork
+    requiredAttackRank: 2
+    minimumLevel: 1
+    maxRank: 1
+    rarity: 1
+    effect: 34
+    amount: 0.09
+    choiceGroup: lightning_fork_follow
+  - id: lightning_fork_tempo
+    displayName: "Частые разряды"
+    description: "Цепная молния восстанавливается на 8% быстрее."
+    icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: lightning_fork
+    requiredAttackRank: 2
+    minimumLevel: 1
+    maxRank: 1
+    rarity: 1
+    effect: 32
+    amount: 0.08
+    choiceGroup: lightning_fork_follow
+  - id: lightning_charge_follow
+    displayName: "Долгий разряд"
+    description: "Молния получает ещё 14% базовой длительности оцепенения."
+    icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: lightning_charge
+    requiredAttackRank: 2
+    minimumLevel: 1
+    maxRank: 1
+    rarity: 1
+    effect: 33
+    amount: 0.14
+    choiceGroup: lightning_charge_follow
+  - id: lightning_charge_damage
+    displayName: "Удар грома"
+    description: "Цепная молния наносит на 8% больше урона."
+    icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId: lightning_charge
+    requiredAttackRank: 2
+    minimumLevel: 1
+    maxRank: 1
+    rarity: 1
+    effect: 34
+    amount: 0.08
+    choiceGroup: lightning_charge_follow
+  - id: lightning_fork_mastery
+    displayName: "Повторный разряд"
+    description: "Скорость перезарядки молнии растёт на 8% за ранг."
+    icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 20
+    maxRank: 2
+    rarity: 1
+    effect: 32
+    amount: 0.08
+    prerequisiteChoiceGroup: lightning_fork_follow
+  - id: lightning_charge_mastery
+    displayName: "Устойчивая гроза"
+    description: "Молния получает ещё 12% базовой длительности оцепенения за ранг."
+    icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+    attack: {fileID: 11400000}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 20
+    maxRank: 2
+    rarity: 1
+    effect: 33
+    amount: 0.12
+    prerequisiteChoiceGroup: lightning_charge_follow
   ranks:
   - damage: 6
     range: 4.8
     cooldown: 2.8
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+    statusChanceBonus: 0
+  - damage: 8
+    range: 4.8
+    cooldown: 2.65
+    statusDurationMultiplier: 1.04
+    statusAmountMultiplier: 1.13
+    statusChanceBonus: 0.03
+  - damage: 11
+    range: 4.8
+    cooldown: 2.5
+    statusDurationMultiplier: 1.09
+    statusAmountMultiplier: 1.26
+    statusChanceBonus: 0.06
+  - damage: 14
+    range: 4.8
+    cooldown: 2.35
+    statusDurationMultiplier: 1.14
+    statusAmountMultiplier: 1.38
+    statusChanceBonus: 0.09
+  - damage: 18
+    range: 4.8
+    cooldown: 2.2
+    statusDurationMultiplier: 1.2
+    statusAmountMultiplier: 1.5
+    statusChanceBonus: 0.12
+  icon: {fileID: 21300000, guid: 13ba735215fdb157cb8252482c0b945a, type: 3}
+  statusOnHit: {fileID: 11400000, guid: fe95273448d95e7a58df47dcef38894f, type: 2}
   chainTargets: 3
   chainRadius: 3.8
   hitEffect: {fileID: 4998398277161605213, guid: 1f6c7b549d8cb3507b656cf0fc9d9834, type: 3}

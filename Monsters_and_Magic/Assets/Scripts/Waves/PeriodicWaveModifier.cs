@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "PeriodicWaveModifier", menuName = "Monsters and Magic/Waves/Modifiers/Periodic")]
@@ -17,25 +18,20 @@ public class PeriodicWaveModifier : WaveModifier
     public float groupChanceBonus;
     public SpawnGroupConfig[] forcedGroups = Array.Empty<SpawnGroupConfig>();
 
+    public override IReadOnlyList<SpawnGroupConfig> ForcedGroups => forcedGroups;
+
     public override bool Applies(int waveNumber)
     {
         return waveNumber >= firstWave
             && (waveNumber - firstWave) % interval == 0;
     }
 
-    public override void Apply(WaveState wave)
+    protected override void Adjust(WaveState wave)
     {
         wave.Duration *= durationMultiplier;
         wave.SpawnInterval *= spawnIntervalMultiplier;
         wave.EnemyCount = Mathf.CeilToInt(wave.EnemyCount * enemyCountMultiplier);
         wave.MaxAlive = Mathf.CeilToInt(wave.MaxAlive * maxAliveMultiplier);
         wave.GroupChance = Mathf.Clamp01(wave.GroupChance + groupChanceBonus);
-
-        foreach (SpawnGroupConfig group in forcedGroups)
-        {
-            wave.ForcedGroups.Add(group);
-            wave.EnemyCount = Mathf.Max(wave.EnemyCount, group.TotalCount);
-            wave.MaxAlive = Mathf.Max(wave.MaxAlive, group.TotalCount);
-        }
     }
 }

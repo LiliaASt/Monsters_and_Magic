@@ -19,13 +19,21 @@ public class StageConfig : ScriptableObject
 
     public WaveRules waveRules;
 
+    public WaveRules Waves => location != null ? location.waves : waveRules;
+
     [Min(0)]
     public int waveCount = 6;
 
     [Header("Этапное развитие")]
-    [Tooltip("Опыт до первого уровня.")]
+    [Min(1f), Tooltip("Опыт для перехода с первого уровня на второй.")]
     public float levelBaseXp = 12f;
 
-    [Tooltip("Экспоненциальный рост порога опыта (обычно 1.3-1.5).")]
+    [Min(1f), Tooltip("Множитель порога опыта на ранних уровнях.")]
     public float levelGrowth = 1.35f;
+
+    [Min(0), Tooltip("Последний уровень с экспоненциальным порогом. Ноль оставляет экспоненциальный рост на весь забег.")]
+    public int levelLinearGrowthAfter;
+
+    [Min(0f), Tooltip("На сколько растёт порог опыта за каждый уровень после перехода к линейному росту.")]
+    public float levelLinearXpPerLevel;
 }

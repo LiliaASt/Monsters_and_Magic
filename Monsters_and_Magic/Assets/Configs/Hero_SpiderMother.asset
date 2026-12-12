@@ -1,0 +1,252 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebe8e6316875ee7a3abf2c69ee7b885f, type: 3}
+  m_Name: Hero_SpiderMother
+  m_EditorClassIdentifier: Assembly-CSharp::HeroConfig
+  id: hero_spider_mother
+  displayName: "Мать пауков"
+  portrait: {fileID: -5968408157002310678, guid: 85c5a608356b51f4bb22b3c4bdcebf04, type: 3}
+  availableFromStart: 1
+  maxHealth: 115
+  regenPerSec: 0.55
+  moveSpeed: 3.24
+  baseAttack: {fileID: 11400000, guid: a67639176f764b818c6165876eec3614, type: 2}
+  startingAttacks:
+  - {fileID: 11400000, guid: 4379ac1773d240b6978c8ca30ddb5f65, type: 2}
+  availableAttacks:
+  - {fileID: 11400000, guid: a67639176f764b818c6165876eec3614, type: 2}
+  - {fileID: 11400000, guid: e23e356e7aef5044919e9fd0e00dc428, type: 2}
+  - {fileID: 11400000, guid: 4379ac1773d240b6978c8ca30ddb5f65, type: 2}
+  classTalents:
+  - id: spider_fangs
+    displayName: "Длинные клыки"
+    description: "Дальность укуса растёт на 8% за ранг."
+    icon: {fileID: 21300000, guid: 00f8be1fd6665c71b3efad5e65046774, type: 3}
+    cardArt: {fileID: 21300000, guid: f399b2a1b42e45e4b791a81f2c12163e, type: 3}
+    attack: {fileID: 11400000, guid: a67639176f764b818c6165876eec3614, type: 2}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 1
+    maxRank: 4
+    rarity: 0
+    effect: 12
+    amount: 0.08
+  - id: spider_hunt
+    displayName: "Охота по паутине"
+    description: "Новые паучки предпочитают ближайших обездвиженных врагов."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    cardArt: {fileID: 21300000, guid: 3045201bc9e94c199f65946ba63dd6f3, type: 3}
+    attack: {fileID: 11400000, guid: 4379ac1773d240b6978c8ca30ddb5f65, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: e23e356e7aef5044919e9fd0e00dc428, type: 2}
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 0
+    effect: 14
+    amount: 5
+  - id: spider_hunt_follow
+    displayName: "Дальний дозор"
+    description: "Паучки замечают обездвиженные цели на 3 единицы дальше."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    cardArt: {fileID: 21300000, guid: 3045201bc9e94c199f65946ba63dd6f3, type: 3}
+    attack: {fileID: 11400000, guid: 4379ac1773d240b6978c8ca30ddb5f65, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: e23e356e7aef5044919e9fd0e00dc428, type: 2}
+    prerequisiteTalentId: spider_hunt
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 0
+    effect: 14
+    amount: 3
+    choiceGroup: spider_hunt_follow
+  - id: spider_hunt_pack
+    displayName: "Резвый выводок"
+    description: "Скорость атак паучат растёт ещё на 15%."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    cardArt: {fileID: 21300000, guid: 3045201bc9e94c199f65946ba63dd6f3, type: 3}
+    attack: {fileID: 11400000, guid: 4379ac1773d240b6978c8ca30ddb5f65, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: e23e356e7aef5044919e9fd0e00dc428, type: 2}
+    prerequisiteTalentId: spider_hunt
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 0
+    effect: 29
+    amount: 0.15
+    choiceGroup: spider_hunt_follow
+  - id: spider_web_bite
+    displayName: "Охотница"
+    description: "Укус наносит на 45% больше прямого урона опутанным врагам."
+    icon: {fileID: 21300000, guid: f399b2a1b42e45e4b791a81f2c12163e, type: 3}
+    attack: {fileID: 11400000, guid: a67639176f764b818c6165876eec3614, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: e23e356e7aef5044919e9fd0e00dc428, type: 2}
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 0
+    effect: 25
+    amount: 0.45
+  - id: spider_web_bite_follow
+    displayName: "Верная добыча"
+    description: "Прямой урон укуса по опутанным врагам увеличивается ещё на 20% от базового."
+    icon: {fileID: 21300000, guid: f399b2a1b42e45e4b791a81f2c12163e, type: 3}
+    attack: {fileID: 11400000, guid: a67639176f764b818c6165876eec3614, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: e23e356e7aef5044919e9fd0e00dc428, type: 2}
+    prerequisiteTalentId: spider_web_bite
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 0
+    effect: 25
+    amount: 0.2
+    choiceGroup: spider_web_bite_follow
+  - id: spider_web_bite_venom
+    displayName: "Неслабый яд"
+    description: "Яд от укуса держится на 15% дольше."
+    icon: {fileID: 21300000, guid: f399b2a1b42e45e4b791a81f2c12163e, type: 3}
+    attack: {fileID: 11400000, guid: a67639176f764b818c6165876eec3614, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: e23e356e7aef5044919e9fd0e00dc428, type: 2}
+    prerequisiteTalentId: spider_web_bite
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 0
+    effect: 13
+    amount: 0.15
+    choiceGroup: spider_web_bite_follow
+  - id: spider_hatchling_fangs
+    displayName: "Клыки выводка"
+    description: "Все паучата наносят на 35% больше урона за ранг."
+    icon: {fileID: 21300000, guid: 3045201bc9e94c199f65946ba63dd6f3, type: 3}
+    attack: {fileID: 11400000, guid: 4379ac1773d240b6978c8ca30ddb5f65, type: 2}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 1
+    maxRank: 3
+    rarity: 0
+    effect: 27
+    amount: 0.35
+  - id: spider_hatchling_frenzy
+    displayName: "Голодный выводок"
+    description: "Скорость атак всех паучат растёт на 25% за ранг."
+    icon: {fileID: 21300000, guid: 3045201bc9e94c199f65946ba63dd6f3, type: 3}
+    attack: {fileID: 11400000, guid: 4379ac1773d240b6978c8ca30ddb5f65, type: 2}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 1
+    maxRank: 2
+    rarity: 0
+    effect: 29
+    amount: 0.25
+  - id: spider_poison_web
+    displayName: "Ядовитая паутина"
+    description: "На отравленных врагах паутина держится вдвое дольше."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    attack: {fileID: 11400000, guid: e23e356e7aef5044919e9fd0e00dc428, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: a67639176f764b818c6165876eec3614, type: 2}
+    prerequisiteTalentId:
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 0
+    effect: 31
+    amount: 1
+  - id: spider_poison_web_follow
+    displayName: "Едкие нити"
+    description: "Паутина добавляет ещё 50% базовой длительности на отравленных врагах."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    attack: {fileID: 11400000, guid: e23e356e7aef5044919e9fd0e00dc428, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: a67639176f764b818c6165876eec3614, type: 2}
+    prerequisiteTalentId: spider_poison_web
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 0
+    effect: 31
+    amount: 0.5
+    choiceGroup: spider_poison_web_follow
+  - id: spider_poison_web_wide
+    displayName: "Ядовитое полотно"
+    description: "Паутина захватывает соседей цели в радиусе 0,65."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    attack: {fileID: 11400000, guid: e23e356e7aef5044919e9fd0e00dc428, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: a67639176f764b818c6165876eec3614, type: 2}
+    prerequisiteTalentId: spider_poison_web
+    requiredAttackRank: 2
+    maxRank: 1
+    rarity: 0
+    effect: 30
+    amount: 0.65
+    choiceGroup: spider_poison_web_follow
+  - id: spider_web_weaving
+    displayName: "Быстрая плетельщица"
+    description: "Скорость перезарядки паутины растёт на 8% за ранг."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    attack: {fileID: 11400000, guid: e23e356e7aef5044919e9fd0e00dc428, type: 2}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 15
+    maxRank: 2
+    rarity: 0
+    effect: 32
+    amount: 0.08
+  - id: spider_web_bite_mastery
+    displayName: "Последний укус"
+    description: "Прямой урон укуса растёт на 8% за ранг."
+    icon: {fileID: 21300000, guid: f399b2a1b42e45e4b791a81f2c12163e, type: 3}
+    attack: {fileID: 11400000, guid: a67639176f764b818c6165876eec3614, type: 2}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 22
+    maxRank: 2
+    rarity: 0
+    effect: 34
+    amount: 0.08
+    prerequisiteChoiceGroup: spider_web_bite_follow
+  - id: spider_hunt_mastery
+    displayName: "Охота роем"
+    description: "Скорость атак всех паучат растёт ещё на 8% за ранг."
+    icon: {fileID: 21300000, guid: 3045201bc9e94c199f65946ba63dd6f3, type: 3}
+    attack: {fileID: 11400000, guid: 4379ac1773d240b6978c8ca30ddb5f65, type: 2}
+    requiredAttacks: []
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    minimumLevel: 22
+    maxRank: 2
+    rarity: 0
+    effect: 29
+    amount: 0.08
+    prerequisiteChoiceGroup: spider_hunt_follow
+  - id: spider_poison_web_mastery
+    displayName: "Ритм паутины"
+    description: "Паутина восстанавливается на 8% быстрее."
+    icon: {fileID: 21300000, guid: 37908f56786e4d5a83a9ea9fdc16482e, type: 3}
+    attack: {fileID: 11400000, guid: e23e356e7aef5044919e9fd0e00dc428, type: 2}
+    requiredAttacks:
+    - {fileID: 11400000, guid: a67639176f764b818c6165876eec3614, type: 2}
+    prerequisiteTalentId:
+    requiredAttackRank: 3
+    maxRank: 1
+    rarity: 0
+    effect: 32
+    amount: 0.08
+    choiceGroup:
+    prerequisiteChoiceGroup: spider_poison_web_follow
+    minimumLevel: 22
+  animationProfile: {fileID: 11400000, guid: d5a2b2b10bd24475bf746dac72623d66, type: 2}
+  spriteExposure: 0
+  spriteMaterial: {fileID: 2100000, guid: 4abc4087acbb41d8b7c300450690d028, type: 2}

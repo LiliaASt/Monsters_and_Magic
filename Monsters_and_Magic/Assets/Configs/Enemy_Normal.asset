@@ -13,6 +13,8 @@ MonoBehaviour:
   m_Name: Enemy_Normal
   m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
   displayName: "\u041E\u0431\u044B\u0447\u043D\u044B\u0439"
+  dangerLevel: 1
+  description: "Преследует героя и наносит удар дубинкой вблизи."
   maxHealth: 20
   moveSpeed: 1
   attack: {fileID: 11400000, guid: 1534770f863b49bf83d49880512a1ac5, type: 2}

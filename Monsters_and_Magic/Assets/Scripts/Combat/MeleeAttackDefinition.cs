@@ -4,6 +4,9 @@ using UnityEngine;
 public class MeleeAttackDefinition : AttackDefinition
 {
     public GameObject hitEffect;
+    [Min(0f)] public float cleaveRadius;
+    [Min(0)] public int cleaveTargets;
+    [Range(0f, 1f)] public float cleaveStrength = .6f;
 
     public override IAttack Create()
     {

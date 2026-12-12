@@ -9,7 +9,38 @@ public class ResourceWallet
     public ResourceWallet(List<ResourceState> states)
     {
         this.states = states;
+        NormalizeCurrency(CurrencyIds.Crystals);
+        NormalizeCurrency(CurrencyIds.Aether);
         resources = states.ToDictionary(state => state.id);
+    }
+
+    private void NormalizeCurrency(string currencyId)
+    {
+        int first = -1;
+        long balance = 0;
+        for (int i = 0; i < states.Count; i++)
+        {
+            if (CurrencyIds.Canonicalize(states[i].id) != currencyId)
+                continue;
+
+            if (first < 0)
+                first = i;
+
+            balance += states[i].amount;
+        }
+
+        if (first < 0)
+        {
+            states.Add(new ResourceState { id = currencyId });
+            return;
+        }
+
+        ResourceState canonical = states[first];
+        canonical.amount = checked((int)balance);
+        canonical.id = currencyId;
+        for (int i = states.Count - 1; i > first; i--)
+            if (CurrencyIds.Canonicalize(states[i].id) == currencyId)
+                states.RemoveAt(i);
     }
 
     public int Get(ResourceConfig resource)
@@ -19,7 +50,7 @@ public class ResourceWallet
 
     public int Get(string id)
     {
-        return resources.TryGetValue(id, out ResourceState state)
+        return resources.TryGetValue(CurrencyIds.Canonicalize(id), out ResourceState state)
             ? state.amount
             : 0;
     }
@@ -31,6 +62,7 @@ public class ResourceWallet
 
     public void Add(string id, int amount)
     {
+        id = CurrencyIds.Canonicalize(id);
         if (!resources.TryGetValue(id, out ResourceState state))
         {
             state = new ResourceState { id = id };
@@ -48,7 +80,7 @@ public class ResourceWallet
 
     public bool Spend(string id, int amount)
     {
-        if (!resources.TryGetValue(id, out ResourceState state) ||
+        if (!resources.TryGetValue(CurrencyIds.Canonicalize(id), out ResourceState state) ||
             state.amount < amount)
         {
             return false;

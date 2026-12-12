@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1b9b030980f4664ba81c359d532226a, type: 3}
+  m_Name: OgreCharge
+  m_EditorClassIdentifier: Assembly-CSharp::MovementAttackDefinition
+  id: ogre_charge
+  displayName: "Таран"
+  description: "Раздвигает строй. В рывке неуязвим."
+  ranks:
+  - damage: 12
+    range: 5.2
+    cooldown: 4
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+  icon: {fileID: 21300000, guid: 1d2bff9de7dd4e0ea9e940ef4baa7128, type: 3}
+  statusOnHit: {fileID: 11400000, guid: b54008abba364b1cbffed0c38ec365e9, type: 2}
+  motion: 1
+  knockbackSpeed: 8
+  accelerationMaterial: {fileID: 2100000, guid: f2607be144bb5e2eea3ea7efeb8c6334, type: 2}
+  charge:
+    minRange: 2.1
+    maxRange: 5.2
+    anticipation: 0.38
+    duration: 0.9
+    speed: 5.4
+    recovery: 0.68
+    warningHalfWidth: 0.6
+    warningMaterial: {fileID: 2100000, guid: 328c556bb2d95648eb2632828e5dbafc, type: 2}

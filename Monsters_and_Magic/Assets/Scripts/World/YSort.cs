@@ -37,12 +37,15 @@ public class YSort : MonoBehaviour
 
     private void LateUpdate()
     {
-        if (sprite == null)
-            return;
+        if (sprite != null)
+            sprite.sortingOrder = OrderAt(transform.position.y);
+    }
 
+    internal int OrderAt(float groundY)
+    {
         // Order is biased up so sprites never sink under the ground tilemaps
         // (which sit at -32000); the Y step of 10 keeps enough precision.
-        int order = orderBias + 1000 - Mathf.RoundToInt(transform.position.y * 10f);
-        sprite.sortingOrder = Mathf.Clamp(order, -30000, 30000);
+        int order = orderBias + 1000 - Mathf.RoundToInt(groundY * 10f);
+        return Mathf.Clamp(order, -30000, 30000);
     }
 }

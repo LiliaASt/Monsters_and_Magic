@@ -12,10 +12,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6486be88abf39cdfdbd447392a76410c, type: 3}
   m_Name: Enemy_Runner
   m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
-  displayName: Runner
+  displayName: "Бегун"
+  dangerLevel: 2
+  isSpecial: 1
+  description: "Отмечает полосу рывка и пробегает сквозь существ. После короткой передышки снова атакует вблизи."
   prefab: {fileID: 114000000000000000, guid: f54dc2ad0b934ce9a791848e953ab18c, type: 3}
   maxHealth: 12
-  moveSpeed: 2
-  attack: {fileID: 11400000, guid: 33a7352a220045e9a7ee385662ec0487, type: 2}
-  xpReward: 2
+  moveSpeed: 2.4
+  movement: 6
+  leadSeconds: 0.35
+  approachDirectDistance: 1.9
+  approachOuterDistance: 7
+  approachFlankWidth: 0.95
+  attacks:
+  - definition: {fileID: 11400000, guid: 78fabb98946244b3b43a852b9fa15920, type: 2}
+    rank: 1
+  - definition: {fileID: 11400000, guid: 33a7352a220045e9a7ee385662ec0487, type: 2}
+    rank: 1
+  xpReward: 5
   deathEffect: {fileID: 8059247459767824252, guid: e3097d4434777b7beb3f0fb2e0ed7552, type: 3}

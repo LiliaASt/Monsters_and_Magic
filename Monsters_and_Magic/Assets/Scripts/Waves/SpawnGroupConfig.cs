@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.Serialization;
 
 [Serializable]
 public class SpawnGroupEntry
@@ -16,6 +17,10 @@ public class SpawnGroupConfig : ScriptableObject
     public SpawnGroupEntry[] entries;
     public AnimationCurve weight = AnimationCurve.Constant(1f, 100f, 1f);
     public float spread = 1f;
+    [Tooltip("Distribute the group evenly around its portal.")]
+    [FormerlySerializedAs("crossScreenLeftToRight")]
+    [FormerlySerializedAs("repeatScreenCrossing")]
+    public bool evenSpacing;
 
     public int TotalCount
     {

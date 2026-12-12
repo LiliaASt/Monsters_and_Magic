@@ -1,75 +1,76 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class ChainLightningAttack : IAttack
+internal sealed class ChainLightningAttack : AimedSpellAttack
 {
     private readonly ChainLightningAttackDefinition definition;
-    private IAttackSource source;
-    private AttackInstance attack;
-    private float cooldownTimer;
 
     public ChainLightningAttack(ChainLightningAttackDefinition definition)
     {
         this.definition = definition;
     }
 
-    public void Initialize(IAttackSource source, AttackInstance attack)
+    protected override void Cast(Transform target, AttackStats stats, AttackImpact impact, Vector3 emitter)
     {
-        this.source = source;
-        this.attack = attack;
-    }
+        IDamageable current = target.GetComponentInParent<IDamageable>();
+        if (current?.Health is not { IsDead: false })
+            return;
 
-    public bool Tick()
-    {
-        cooldownTimer -= Time.deltaTime;
-        AttackStats stats = attack.Stats;
+        var visited = new HashSet<Health>();
+        Vector3 previous = emitter;
+        int extraTargets = Mathf.Max(0, Mathf.RoundToInt(Attack.Talents.Get(TalentEffect.ChainTargets, definition)));
+        int bonusOnSlowed = Mathf.Max(0, Mathf.RoundToInt(Attack.Talents.Get(TalentEffect.ChainOnSlowed, definition)));
+        int targetCount = definition.chainTargets + extraTargets;
 
-        if (cooldownTimer > 0f || source.TargetHealth == null || source.DistanceToTarget > stats.range)
-            return false;
-
-        IDamageable current = source.TargetOrigin.GetComponentInParent<IDamageable>();
-        var visited = new HashSet<IDamageable>();
-        Vector3 previous = source.Origin.position;
-
-        for (int i = 0; i < definition.chainTargets; i++)
+        for (int i = 0; i < targetCount; i++)
         {
-            visited.Add(current);
+            visited.Add(current.Health);
             Vector3 position = ((Component)current).transform.position;
 
             ShowArc(previous, position);
             if (definition.hitEffect != null)
                 VfxEffect.Spawn(definition.hitEffect, position);
 
-            current.Health.TakeDamage(stats.damage);
+            bool slowed = bonusOnSlowed > 0 && IsSlowed(current.Health);
+            if (impact.Apply(current.Health, stats.damage) && slowed)
+            {
+                targetCount += bonusOnSlowed;
+                bonusOnSlowed = 0;
+            }
+
             previous = position;
             current = FindNext(position, visited);
 
             if (current == null)
                 break;
         }
-
-        cooldownTimer = stats.cooldown;
-        return true;
     }
 
-    private IDamageable FindNext(Vector3 position, HashSet<IDamageable> visited)
+    private static bool IsSlowed(Health health)
+    {
+        foreach (ActiveStatusEffect status in health.Statuses.Active)
+            if (status.Kind == StatusEffectKind.MovementSlow && status.MovementSpeedMultiplier < 1f)
+                return true;
+
+        return false;
+    }
+
+    private IDamageable FindNext(Vector3 position, HashSet<Health> visited)
     {
         IDamageable nearest = null;
         float best = definition.chainRadius * definition.chainRadius;
 
-        foreach (Collider2D collider in Physics2D.OverlapCircleAll(position, definition.chainRadius))
+        foreach (var candidate in CombatTargets.InCircle(position, definition.chainRadius, Source.Team))
         {
-            IDamageable candidate = CombatTargets.Get(collider, source.Team);
-
-            if (candidate == null || visited.Contains(candidate))
+            if (visited.Contains(candidate.Health))
                 continue;
 
-            float distance = (((Component)candidate).transform.position - position).sqrMagnitude;
+            float distance = (candidate.Position - position).sqrMagnitude;
 
             if (distance >= best)
                 continue;
 
-            nearest = candidate;
+            nearest = candidate.Actor;
             best = distance;
         }
 
@@ -86,6 +87,6 @@ public class ChainLightningAttack : IAttack
         if (animator != null)
             animator.Initialize(from, to, definition.arcSegments, definition.arcJitter);
 
-        arc.PlayFor(definition.arcLifetime);
+        arc.ExpireAfter(definition.arcLifetime);
     }
 }

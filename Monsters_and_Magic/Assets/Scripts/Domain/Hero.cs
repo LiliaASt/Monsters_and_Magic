@@ -1,5 +1,5 @@
+using System;
 using System.Collections.Generic;
-using UnityEngine;
 using UnityEngine.U2D;
 
 public class Hero
@@ -16,22 +16,35 @@ public class Hero
     public float BaseMaxHealth => config.maxHealth;
     public float RegenPerSec => config.regenPerSec;
     public float MoveSpeed => config.moveSpeed;
+    public float Armor => config.armor;
 
     public float MaxHealth => BaseMaxHealth * (1f + state.healthLevel * 0.1f);
     public float DamageMultiplier => 1f + state.damageLevel * 0.1f;
     public float AttackSpeedMultiplier => 1f + state.attackSpeedLevel * 0.08f;
 
-    public IReadOnlyList<AttackDefinition> StartingAttacks => config.startingAttacks;
+    public IEnumerable<AttackDefinition> StartingAttacks
+    {
+        get
+        {
+            if (config.baseAttack != null)
+                yield return config.baseAttack;
+
+            foreach (AttackDefinition attack in config.startingAttacks ?? Array.Empty<AttackDefinition>())
+                yield return attack;
+        }
+    }
+
     public HeroConfig Config => config;
 
     public int DamageLevel => state.damageLevel;
     public int HealthLevel => state.healthLevel;
     public int AttackSpeedLevel => state.attackSpeedLevel;
 
-    public SpriteAtlas SpriteAtlas => config.spriteAtlas;
-    public float IdleFps => config.idleFps;
-    public float RunFps => config.runFps;
-    public float CastFps => config.castFps;
+    public SpriteAtlas SpriteAtlas => config.animationProfile != null ? config.animationProfile.atlas : config.spriteAtlas;
+    public float IdleFps => config.animationProfile != null ? config.animationProfile.idleFps : config.idleFps;
+    public float RunFps => config.animationProfile != null ? config.animationProfile.runFps : config.runFps;
+    public float CastFps => config.animationProfile != null ? config.animationProfile.castFps : config.castFps;
+    public float DeathFps => config.animationProfile != null ? config.animationProfile.deathFps : config.deathFps;
 
     public Hero(HeroConfig config, HeroState state)
     {

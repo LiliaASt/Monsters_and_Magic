@@ -15,12 +15,91 @@ MonoBehaviour:
   heroes:
   - {fileID: 11400000, guid: 5eeedc2af99b4a37eac2e73e666e1454, type: 2}
   - {fileID: 11400000, guid: 607703200b3cf241e98f06b4073f95a8, type: 2}
+  - {fileID: 11400000, guid: df4e5495c1884fa5b3b9ad170bfb1ebd, type: 2}
+  - {fileID: 11400000, guid: 9b0f336f8b634dd484344d37d90a6a22, type: 2}
   locations:
   - {fileID: 11400000, guid: e58ad6c8a2ec1770a8d888a9300ecbfb, type: 2}
+  enemyTemplate: {fileID: 114000000000000000, guid: 8b498a05deab4cafbc7ba4b1b87346c2, type: 3}
+  resources:
+  - {fileID: 11400000, guid: ab52b41d99555ca8db2654122cccabf7, type: 2}
+  - {fileID: 11400000, guid: 5fede3ab6c3dd4bbb923f284623a07a7, type: 2}
+  - {fileID: 11400000, guid: cb19ed3fb5065559be69242a9ebfca47, type: 2}
+  - {fileID: 11400000, guid: 37f9fbb299e15b7c846e86668e0c46aa, type: 2}
+  - {fileID: 11400000, guid: 8dbd4850e97d5de38e4da130edd01da7, type: 2}
+  - {fileID: 11400000, guid: 68c2c81f409d57ffbe21e500926ffacc, type: 2}
+  - {fileID: 11400000, guid: 25a047d9f4ae53a889212edc81c7b958, type: 2}
+  - {fileID: 11400000, guid: ea0bfdfaf9b852c3995834b650c4fd25, type: 2}
+  runStatUpgrades:
+  - stat: 0
+    percent: 0.08
+    icon: {fileID: 3286163911610860551, guid: a015a64bb6e5502abc2d2ae2a7c4e938, type: 3}
+    cardArt: {fileID: 3286163911610860551, guid: 6aa22f26618052b3bdbf1885e630e2d8, type: 3}
+    branches:
+    - displayName: "Запас сил"
+      primaryMultiplier: 1.25
+      secondaryStat: 0
+      secondaryPercent: 0
+    - displayName: "Живучесть"
+      primaryMultiplier: 0.75
+      secondaryStat: 1
+      secondaryPercent: 0.001
+  - stat: 1
+    percent: 0.0025
+    icon: {fileID: 3286163911610860551, guid: 210503dbb6a558a6aa1966f580739875, type: 3}
+    cardArt: {fileID: 3286163911610860551, guid: 6bc790853a735dcdaa20eb33c04bd03f, type: 3}
+    branches:
+    - displayName: "Восстановление"
+      primaryMultiplier: 1.25
+      secondaryStat: 0
+      secondaryPercent: 0
+    - displayName: "Второе дыхание"
+      primaryMultiplier: 0.75
+      secondaryStat: 0
+      secondaryPercent: 0.04
+  - stat: 2
+    percent: 0.04
+    icon: {fileID: 3286163911610860551, guid: f19932d8e7205354a9df7f902a72e4cb, type: 3}
+    cardArt: {fileID: 3286163911610860551, guid: c39a80c0c4bd5d919c43370589601f6c, type: 3}
+    branches:
+    - displayName: "Проворство"
+      primaryMultiplier: 1.25
+      secondaryStat: 0
+      secondaryPercent: 0
+    - displayName: "Боевой темп"
+      primaryMultiplier: 0.75
+      secondaryStat: 3
+      secondaryPercent: 0.04
+  - stat: 3
+    percent: 0.08
+    icon: {fileID: 3286163911610860551, guid: 5544387895015e58a4d195614b015549, type: 3}
+    cardArt: {fileID: 3286163911610860551, guid: f8d4f3eebf205f64b87e3efec41fe9b9, type: 3}
+    branches:
+    - displayName: "Серия ударов"
+      primaryMultiplier: 1.25
+      secondaryStat: 0
+      secondaryPercent: 0
+    - displayName: "Стойка"
+      primaryMultiplier: 0.75
+      secondaryStat: 4
+      secondaryPercent: 0.04
+  - stat: 4
+    percent: 0.08
+    icon: {fileID: 3286163911610860551, guid: aa915719f49654f689a102db04e98b59, type: 3}
+    cardArt: {fileID: 3286163911610860551, guid: 755d5dc2e086578fba7bde99f76cf417, type: 3}
+    branches:
+    - displayName: "Тяжёлая броня"
+      primaryMultiplier: 1.25
+      secondaryStat: 0
+      secondaryPercent: 0
+    - displayName: "Лёгкая броня"
+      primaryMultiplier: 0.75
+      secondaryStat: 2
+      secondaryPercent: 0.02
   presentation:
     shadowSprite: {fileID: 21300000, guid: 7a582b1f407a77bbaa40c980aebb685e, type: 3}
     shadowScale: 0.32
     xpOrbPrefab: {fileID: 5432337723455302052, guid: 8ed0934c3084867a9b5228c9c498fe53, type: 3}
+    enemyAttackWarningMaterial: {fileID: 2100000, guid: 328c556bb2d95648eb2632828e5dbafc, type: 2}
   orbs:
     smallXp: 1
     mediumXp: 8

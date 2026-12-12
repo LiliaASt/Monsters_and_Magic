@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0ebe7afe6404bd2a58efb526b8265e6, type: 3}
+  m_Name: RegenerationAura
+  m_EditorClassIdentifier: Assembly-CSharp::RegenerationAuraAttackDefinition
+  id: regeneration_aura
+  displayName: "\u0410\u0443\u0440\u0430 \u0440\u0435\u0433\u0435\u043D\u0435\u0440\u0430\u0446\u0438\u0438"
+  ranks:
+  - damage: 0
+    range: 3.25
+    cooldown: 5.8
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1
+    statusChanceBonus: 0
+  - damage: 0
+    range: 3.4
+    cooldown: 5.55
+    statusDurationMultiplier: 1
+    statusAmountMultiplier: 1.18
+    statusChanceBonus: 0
+  - damage: 0
+    range: 3.55
+    cooldown: 5.3
+    statusDurationMultiplier: 1.12
+    statusAmountMultiplier: 1.36
+    statusChanceBonus: 0
+  - damage: 0
+    range: 3.7
+    cooldown: 5.05
+    statusDurationMultiplier: 1.18
+    statusAmountMultiplier: 1.56
+    statusChanceBonus: 0
+  - damage: 0
+    range: 3.9
+    cooldown: 4.8
+    statusDurationMultiplier: 1.25
+    statusAmountMultiplier: 1.8
+    statusChanceBonus: 0
+  icon: {fileID: 21300000, guid: d544ca7c97914d48873865bd5f2adcfe, type: 3}
+  statusOnHit: {fileID: 0}
+  regeneration: {fileID: 11400000, guid: 8a74156aed0b87b9babf8149c2393a01, type: 2}
+  castEffect: {fileID: 5002101292914151740, guid: a621746447b198de0950bdac758f58e0, type: 3}

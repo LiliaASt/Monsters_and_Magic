@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6486be88abf39cdfdbd447392a76410c, type: 3}
+  m_Name: Enemy_Cinderbreath
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
+  displayName: "\u0423\u0433\u043B\u0435\u0434\u044B\u0448"
+  dangerLevel: 5
+  isSpecial: 1
+  description: "Держит дистанцию и движется вбок. Показывает область атаки, затем выдыхает конус огня, который оставляет горение."
+  prefab: {fileID: 2967719575439786096, guid: a2848cdeb2c4abeb498237668ce0fa3a, type: 3}
+  maxHealth: 34
+  regenPerSec: 0
+  moveSpeed: 1.15
+  movement: 1
+  preferredDistance: 3.1
+  rangedStrafe: 0.65
+  leadSeconds: 0.9
+  approachDirectDistance: 3.1
+  approachOuterDistance: 7.5
+  approachFlankWidth: 2.9
+  attack: {fileID: 0}
+  attacks:
+  - definition: {fileID: 11400000, guid: 8052301cd700eabb3b13740fe98f4a92, type: 2}
+    rank: 1
+  xpReward: 18
+  deathEffect: {fileID: 8059247459767824252, guid: e3097d4434777b7beb3f0fb2e0ed7552, type: 3}
